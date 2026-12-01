@@ -7,7 +7,7 @@ Inventory agent I2, phase 16. Ranges in `nowaproj/nowa`:
 
 Every PR title and description in both ranges was read, the commits in between were skimmed, and the string literals added and removed in `git diff <range> -- '*.dart'` were compared. Each change was checked in `/home/user/nowa-3180` (3.18.0, `e649485ea`); refs below are relative to that folder. Docs refs are relative to `/home/user/docs/docs`.
 
-The 3.14.1 and 3.15.0 changelog sections and What's new pages (`whats-new/2026-10-15-3-14-1.md`, `whats-new/2026-10-20-3-15.md`) are accurate for 3.15.0, with the exceptions noted in the table (state in 3.18.0 differs for rows 8, 12, 47, 70, 84).
+The 3.14.1 and 3.15.0 changelog sections and What's new pages (`whats-new/2026-10-15-3-14-1.md`, `whats-new/2026-10-20-3-15.md`) match the code as it shipped. Later releases changed rows 8, 12, 56, 70, 74, 75 and 84 again: the table gives the 3.18.0 state.
 
 | # | version | change, in user terms | type | 3.18.0 ref | docs impact | details for the writer |
 |---|---|---|---|---|---|---|
@@ -110,18 +110,23 @@ User-visible changes in these two releases that the 3.14.1 and 3.15.0 changelog 
 7. **Empty → Child** (3.15.0, row 50): an empty widget's row in **Details** reads **Child**, not **Empty**.
 8. **Right-click menu removals** (3.15.0, row 55): **Edit component** and **Add gradient** left the widget menu, and **Bring forward**/**Send backward** moved into an **Order** submenu.
 9. **Git panel details** (3.15.0, row 77): branch menu groups **Local**/**Remote**, footer **New branch**.
-10. **Esc deselects** (3.14.1, row 2): Esc at the top layer clears the selection (the changelog says "goes up a layer and then deselects", the What's new omits the deselect).
-11. **Phone layout / Nowa Go** (3.14.1, row 35): **Run app** in the chat page opens the real-app page outside the in-app preview, and **Launch App** opens the app in the browser.
-12. **Play experiments** (3.15.0, row 84): behind a debug flag, invisible to users.
-13. **Credit limit pause** (3.15.0, row 70) is in the changelog but no longer in the product: removed in 3.17.x.
-14. **AdMob check** (3.14.1, row 12) is in the changelog as "Android or iOS App ID isn't set"; 3.16.0 relaxed it to "neither is set".
-15. **Sealed box warning** (3.14.1, row 8) is in the changelog but was removed in 3.16.0.
+10. **Phone layout / Nowa Go** (3.14.1, row 35): **Run app** in the chat page opens the real-app page outside the in-app preview, and **Launch App** opens the app in the browser.
+11. **Play experiments** (3.15.0, row 84): behind a debug flag, invisible to users.
+
+In the changelog, but different in 3.18.0 (don't copy these from the changelog):
+
+- **Credit limit pause** (3.15.0, row 70): removed in 3.17.x.
+- **AdMob App ID check** (3.14.1, row 12): 3.16.0 relaxed "Android or iOS App ID isn't set" to "neither is set".
+- **Sealed box warning** (3.14.1, row 8): removed in 3.16.0.
+- **Restart button** (3.15.0, row 74): 3.18.0 has separate **Hot reload** and **Hot restart** buttons.
+- **Ctrl/Cmd + 6 opens Api** (3.15.0, row 56): in 3.18.0 the sixth sidebar panel is **Data**.
 
 ## Counts
 
-85 rows: 20 NEW (one of them NEW then REMOVED: row 70), 42 CHANGED, 2 REMOVED, 10 FIX, 6 MINOR, 5 INVISIBLE.
+85 rows: **NEW 27**, **CHANGED 42**, **REMOVED 2**, **FIX 7**, **MINOR 4**, **INVISIBLE 3**. (Row 70, the credit limit pause, is counted as NEW: it shipped in 3.15.0 and was gone by 3.18.0, so it needs no docs. The FIX rows group about 80 changelog fixes.)
 
-- 3.14.1: rows 1-35 (35 rows): NEW 11, CHANGED 14, FIX 5, MINOR 3, INVISIBLE 1, plus row 85 shared.
-- 3.15.0: rows 36-84 (49 rows): NEW 9 (incl. row 70), CHANGED 28, REMOVED 2, FIX 5, MINOR 3, INVISIBLE 1, plus row 85 shared.
+- 3.14.1, rows 1-35: NEW 12, CHANGED 16, FIX 4, MINOR 2, INVISIBLE 1.
+- 3.15.0, rows 36-84: NEW 15, CHANGED 26, REMOVED 2, FIX 3, MINOR 2, INVISIBLE 1.
+- Both, row 85: INVISIBLE 1.
 
-Docs impact: **57 rows need UPDATE or ADD** (43 UPDATE-led, 14 ADD-led; many touch several pages), 28 rows NONE.
+Docs impact: **66 rows need UPDATE or ADD** (46 UPDATE, 20 ADD; 3.14.1: 21 UPDATE + 5 ADD, 3.15.0: 25 UPDATE + 15 ADD), and 19 rows are NONE. Many UPDATE rows are one sentence; the biggest jobs are a new "shape widgets on the board" section in `design/select-and-edit.md` (rows 36-45), `design/themes.md` (rows 57-61), `ai/chat.md` and the Design-mode card in `ai/modes.md`, `get-started/first-app.md` and `guides/complete-app.md` (rows 65-66), `test/devices.md` (rows 73-75), `design/outline.md` and the editor tour (row 56), and a new Organizations section in `account/workspaces.md` (row 72).

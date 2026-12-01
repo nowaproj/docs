@@ -23,6 +23,8 @@ The warning icon in the play controls says it too: "In board preview is not 100%
 | A light blue panel with a blue crossed box and a widget's name in large letters | A widget of yours that Nowa keeps as code. Nowa couldn't read it, or you imported it as custom code. | Select it. If Nowa couldn't read it, **Details** shows **Kept as code** and the reason. |
 | A small crossed box with no name | A widget that Nowa has no value for, shown as a small slot so it doesn't take over your layout. | Give it a value, or click **Run**. |
 
+![A custom OrderStatus widget on the home screen, below the Order now button, drawn as a light blue placeholder with a blue crossed box and its name in large letters, and selected on the board. In Details, the Kept as code box (highlighted) gives the reason, Unsupported mixin: RouteAware, and lists the supported mixins for State classes.](/img/docs/code/code-limitations-1.png)
+
 Functions that Nowa doesn't run return a stand-in value, such as `[...]` for text, `0` for a number or `false` for a true/false value. That covers a function marked [`@CustomFunction`](custom-code.md#custom-function), a method Nowa couldn't read, and any function from a package on placeholders. Each call is written to **Logs**: "calling: `<name>`" for your own code and "Calling `<name>`" for package functions.
 
 Where a value is empty, the board fills in a stand-in so the design isn't blank. See [Design with realistic content](../design/responsive.md#design-with-realistic-content). A value that may be empty, such as an optional number, true/false value, color or enum, stays empty instead, so the widget's own default shows.

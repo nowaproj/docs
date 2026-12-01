@@ -19,7 +19,7 @@ There's nothing else to set up. Nowa registers your files with your app as soon 
 
 Give files short, clear names, such as `app_logo.png` or `hero_beach.jpg`. You'll find them faster in the Library and in the pickers. If you rename a file later, Nowa updates the widgets that use it.
 
-![The Library with the Project and Assets chips on and its Add menu open from the + button in the header (highlighted): New Widget..., New Folder..., New Model..., New Global State..., Generate Models From Json..., API Collection..., Import Dart code... and Upload Assets... (highlighted). Under the chips, the Project group lists the pages folder with HomePage and the Assets group lists avatar.png, hero.jpg and logo.png.](/img/docs/design/design-assets-1.png)
+![The Library with its Add menu open from the + button in the header (highlighted): New Widget..., New Folder..., New Model..., New Global State..., Generate Models From Json..., API Collection..., Import Dart code... and Upload Assets... (highlighted). Beside the menu, the Project group lists the pages folder with HomePage and the DrinkCard component, and the Assets group lists latte.jpg, logo.png and matcha.jpg.](/img/docs/design/design-assets-1.png)
 
 Nowa recognizes these file types:
 

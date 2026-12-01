@@ -76,6 +76,8 @@ Spotted something that's off? Fix it without leaving your app.
 3. Open **Details** beside your app and change the text, color or spacing.
 4. Press <kbd>Esc</kbd>, or click **Select** again, to go back to using your app.
 
+![Instant play with Select on (the Select button in the top bar is highlighted). In the app, the heading What are you craving today? is outlined with its size, 280.5 × 31, and Details beside the app shows its Text settings, with Font Weight Bold and Font Size 22.](/img/docs/test/test-instant-play-2.png)
+
 Nowa AI sees what you pick, too. With **Select** on, ask it to "make this button bigger", and it knows exactly which button you mean.
 
 ## Know what Play can't show {#know-what-instant-play-cant-show}

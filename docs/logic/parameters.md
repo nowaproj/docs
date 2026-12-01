@@ -57,7 +57,7 @@ To go back to the param's default on a copy, right-click its field in **Details*
 
 An empty param is fine on the board, which shows a placeholder. In the running app, though, a widget that needs the value can show an error instead of your content. So give each param a **Default Value**, or make sure every copy and every screen that opens it passes a value.
 
-![A copy of a PageTitle component selected in the home screen's app bar, showing the text Welcome on the board. In Details, the Page Title section with its Title param field (set to Welcome) is highlighted, above the Add Wrapper button. The Variables tile above Details is collapsed.](/img/docs/logic/logic-parameters-1.png)
+![A copy of a SectionTitle component selected on the home screen, showing Cold drinks above the Iced Matcha card. Another copy above the Caramel Latte card shows Hot drinks. In Details, headed SectionTitle with an Edit button, the Section Title section with its Title param field, set to Cold drinks, is highlighted, above the Add Wrapper button.](/img/docs/logic/logic-parameters-1.png)
 
 To preview a screen or component on the board with sample data, select its title and fill in its param fields in **Details**. These values are saved with the board for previewing only. Your app doesn't use them.
 

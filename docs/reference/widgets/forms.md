@@ -55,7 +55,7 @@ Nowa checks the rules from top to bottom and shows the message of the first one 
 
 Validators run only when your logic asks the form to check, as [Check the whole form](#form) shows.
 
-![The bottom of Details for a selected Text Field, scrolled down. The text validator block is highlighted: the Required rule's Message (Field is required), a Regex rule with its Message (Invalid input) and Regex field, and the + Add validator button. The Add Wrapper button is below.](/img/docs/reference/reference-forms-1.png)
+![The bottom of Details for a selected Text Field whose controller is name, scrolled down. The name validator block is highlighted: the Required rule's Message (Field is required), a Min length rule with its Message (Too short) and Min (2), and the + Add validator button. The Add Wrapper button is below.](/img/docs/reference/reference-forms-1.png)
 
 ## Check the whole form {#form}
 
@@ -72,7 +72,7 @@ A **Form** groups fields so one step can check all of them, for example when som
 
 `validate` checks every field and answers true when they all pass. Fields that fail show their messages. Press **Play**, leave a field empty and tap the button to see them.
 
-![Variables and Details for a group of two Text Fields wrapped in a Form: Variables lists text, text1 and formKey (highlighted). The Form section of Details (highlighted) has a text validator and a text1 validator row, each open with its Message (Field is required) and + Add validator.](/img/docs/reference/reference-forms-2.png)
+![Variables and Details for a group of two Text Fields wrapped in a Form: Variables lists name, phone and formKey (highlighted). The Form section of Details (highlighted) has a name validator row, with its Message (Field is required) and a Min length rule (Too short, Min 2), and a phone validator row with its Message (Field is required), each with + Add validator.](/img/docs/reference/reference-forms-2.png)
 
 ## Add a dropdown {#dropdown-menu}
 

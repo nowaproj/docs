@@ -13,7 +13,7 @@ The **Outline** floats at the top left of every board, and of a screen or compon
 
 ![The Outline panel with HomePage expanded: the home icon, the appBar slot row, the selected Button row (highlighted, with the layers icon) and the loose Container row.](/img/docs/design/design-outline-1.png)
 
-![The home screen opened on its own: the floating Outline box at the top left (highlighted, open, with the HomePage row), Variables and Details at the top right, and in the top bar the Back and Forward arrows, the Boards chip (showing Boards, not dimmed) and the HomePage chip, highlighted together.](/img/docs/design/design-outline-2.png)
+![The home screen opened on its own: the floating Outline at the top left of the board (highlighted, open, with the HomePage row), the Details card at the top right with the Variables icon in its header, and in the top bar the Back and Forward arrows, the Boards chip (showing Boards) and the HomePage chip, highlighted together.](/img/docs/design/design-outline-2.png)
 
 Every row starts collapsed. When you select a widget on the board, the Outline opens the rows above it and scrolls to it, so you can see right away where it sits in your design. A component you use stays collapsed when you select it: click its chevron to see what's inside.
 

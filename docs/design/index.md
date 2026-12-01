@@ -22,6 +22,8 @@ Screens and components have a title bar above them with their name. Hover it to 
 
 ## The tools you work with
 
+![The whole editor with the Caramel Latte card selected on the home screen: the Library panel on the left, the Outline open at the top left of the board and the Details card at the top right, with the Variables icon in its header (both highlighted). The top bar shows the Back and Forward arrows, the Boards chip, code mode, Run and Save, and the toolbar sits at the bottom of the board.](/img/docs/design/design-index-1.png)
+
 | Where | What it does |
 |---|---|
 | **Library** panel, left sidebar | Lists your screens, components and assets, Nowa's own widgets and your packages. Search it, or drag a row onto the board. See [Find and add things with the Library](library.md). |

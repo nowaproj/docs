@@ -52,7 +52,7 @@ When you turn a Stack into a Row or Column, Nowa lines the widgets up in the ord
 
 On the board, <kbd>Shift</kbd> + <kbd>A</kbd> (**Add auto layout** in the right-click menu) puts the selected widgets in a Row or Column the same way, whichever way they're spread out, or turns a selected Stack into one. <kbd>Shift</kbd> + <kbd>Alt</kbd>/<kbd>Option</kbd> + <kbd>A</kbd> (**Remove auto layout**) turns a Row or Column back into a Stack, every widget staying where it is.
 
-![The Group section of Details for the home screen after switching to a Row: the three layout buttons (Stack, Row, Column) are highlighted with the Row arrow on, and below them the Alignment grid, Main Axis Size (max), Spacing (Fixed), Gap, Children and Padding.](/img/docs/design/design-layout-1.png)
+![The Group section of Details for the home screen after switching to a Row: the three layout buttons (Stack, Row, Column) are highlighted with the Row arrow on, and below them the Alignment grid, Main Axis Size (max), Spacing (Fixed), Gap (16) and Children (4).](/img/docs/design/design-layout-1.png)
 
 To add space inside the group, between its edges and its widgets, click **Add Wrapper** and choose [**Padding**](../reference/wrappers.md#padding). On a screen, the new section lands below **Screen**, around the whole screen, so drag it up to just below **Group**. You can then also drag the padding's edge on the board (see [Shape widgets on the board](select-and-edit.md#shape-widgets-on-the-board)).
 

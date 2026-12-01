@@ -22,7 +22,7 @@ If the board doesn't seem to show a change, click **Refresh** to redraw your app
 
 **Open in New Tab** opens your themes as code. Working in the code? See [What Nowa adds to your code](../code/generated-code.md#themes).
 
-![The Themes panel with lightTheme active (the Active label and a menu arrow): the header with the Refresh and Open in New Tab buttons, the Colors tiles (Primary, Secondary, Tertiary and Surface, highlighted), Add Color, the Brightness (Light, Dark) and Mode (Fixed, Seed) switches, and the start of Typography with the Default Font button.](/img/docs/design/design-themes-1.png)
+![The Themes panel with lightTheme active: the header with the Refresh and Open in New Tab buttons, the theme list (lightTheme with its Active label, darkTheme, Create New Theme), the Colors tiles (Primary, Secondary, Tertiary and Surface, highlighted), Add color, the Brightness (Light, Dark) and Mode (Fixed, Seed) switches, and the start of Typography with the Default Font button (Roboto).](/img/docs/design/design-themes-1.png)
 
 ## Create a theme
 
@@ -59,7 +59,7 @@ A theme colors your app by role. Instead of painting each widget, you decide wha
   <source src="/videos/docs/design/design-themes-video.mp4" type="video/mp4" />
 </video>
 
-![The Themes panel next to the Edit Primary popup: its header with a back arrow and a reset icon, the Primary role tile with its on-color, the color picker with hue and opacity sliders, the HEX (6200EE) and OP (100%) fields (highlighted) and the Preview swatch.](/img/docs/design/design-themes-2.png)
+![The Themes panel next to the Edit "Primary" popup: its title with the reset icon, the Primary role on the left of the top bar and its on-color on the right, the color area with the hue and opacity sliders, the eyedropper with the HEX (6F4E37) and OP (100%) fields (highlighted), and the Primary swatch at the bottom.](/img/docs/design/design-themes-2.png)
 
 Not sure which role is which? Here's what each one is for.
 

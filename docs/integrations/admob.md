@@ -35,6 +35,8 @@ To copy the IDs later: the **App ID** is in **Apps** → **View all apps**, and 
 
 Your app doesn't run on a platform whose App ID is empty, so an Android-only app can leave **iOS App ID** empty, and the other way round. With neither ID set, **Problems** lists `"Android App ID" or "iOS App ID" is required by AdMob but not set.` Click **Fix** to open the **AdMob** page. Nowa puts each ID where its platform needs it.
 
+![The AdMob page in Settings, with its note to add the App ID of each platform you publish to. Enabled is on, and under Configuration the Android App ID and iOS App ID fields, showing the ca-app-pub placeholder, are highlighted.](/img/docs/integrations/integrations-admob-1.png)
+
 ## Add a banner
 
 A banner is a small ad strip that stays on the screen, usually at the top or bottom.

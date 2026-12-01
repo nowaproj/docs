@@ -53,7 +53,7 @@ If you have a sample of the data, such as an answer from an API, Nowa can build 
 2. In **Content**, paste your JSON. The editor's three-dots menu has **Wrap**, **Compress** and **Prettify**, to make long JSON easier to read. Click **Next**. The button stays disabled while the JSON isn't valid.
 3. In **Select Data**, tick the fields to keep. For long data, use the **Select all** checkbox or the **Collapse all** and **Expand all** icons. Click **Next**.
 
-   ![The Select Data step of the Generate Models dialog: Select All is unticked and only content is ticked on the left, so the preview on the right shows a DeepseekModel that keeps just choices, choicesItem and content.](/img/api2/post/model-select-data.jpg)
+   ![The Select Data step of the Generate Models dialog for a sample coffee order. The Select all checkbox, partly ticked, and the Collapse all and Expand all icons above the lists are highlighted. On the left, pickupTime and the customer object with its name and points are unticked, so the preview on the right keeps id, status and items, whose itemsItem has name, size and price.](/img/docs/logic/logic-models-3.png)
 
 4. In **Generated Models**, set the **Name** of the main model, such as `Product` (it starts as `Root`). Leave **Path** as it is: it starts as `lib/models` and must stay inside `lib`. Click **Save and Open**.
 

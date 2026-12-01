@@ -22,7 +22,7 @@ A few other things also wait for your account: running the real app in the edito
 
 The chip next to the Nowa logo shows the app you're on. Click it to switch to another one.
 
-![The top bar with the starting-point chip menu open (highlighted): Playgrounds with Starter app (checked), Simple app and Empty app, then Templates and See all projects. The greyed Back and Forward arrows and the Boards chip sit to the right of the menu, and the Save button at the top right is highlighted too.](/img/docs/get-started/get-started-playground-1.png)
+![The top of the editor with the starting-point chip menu open (highlighted): Playgrounds with Starter app (checked, "Routing, theme and a home page"), Simple app and Empty app, then Templates ("No templates to show") and See all projects. The Back and Forward arrows and the Boards chip sit to the right of the chip, and Run and Save at the top right are highlighted too.](/img/docs/get-started/get-started-playground-1.png)
 
 | Playground | What you get |
 |---|---|

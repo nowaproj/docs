@@ -36,7 +36,7 @@ Click **Save**. A restricted key only works on its platform, so you end up with 
 
 Nowa puts each key where its platform needs it, so you don't have to touch any project files.
 
-![The Google Maps page in Settings with its description. The Enabled switch (on) and, under Configuration, the Android API Key, iOS API Key and Web API Key fields showing the AIza placeholder are highlighted.](/img/docs/integrations/integrations-google-maps-1.png)
+![The Google Maps page in Settings with its description, and Enabled on. Under Configuration, the Android API Key, iOS API Key and Web API Key fields, showing the AIza placeholder, are highlighted.](/img/docs/integrations/integrations-google-maps-1.png)
 
 ## Add the map
 

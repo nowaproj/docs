@@ -46,7 +46,7 @@ What happens when you drop depends on what is under the pointer, so watch the ou
 
 A component can't be dropped into itself.
 
-<video controls playsInline preload="metadata" width="100%" style={{maxWidth: '456px'}}>
+<video controls playsInline preload="metadata" width="100%" style={{maxWidth: '440px'}}>
   <source src="/videos/docs/design/design-select-and-edit-1.mp4" type="video/mp4" />
 </video>
 
@@ -111,6 +111,8 @@ Right-click a widget to see everything you can do with it. An unselected widget 
 | **Remove** | Takes the selected widgets out of your design. A screen or component only leaves the board and stays in your project. Key: <kbd>Delete</kbd>, or <kbd>Backspace</kbd> on macOS. |
 
 Later means lower in a **Column**, further right in a **Row**, and in front in a **Stack**, where later widgets sit on top. Each entry shows its own keys. An entry that can't run, such as **Bring forward** on the last widget, is greyed out. Right-click empty board space for **Undo**, **Redo**, **Save**, **Create a page** and **Paste**.
+
+![The right-click menu of the selected heading "What are you craving today?" (highlighted), in groups: Copy, Cut and Paste to replace; Bring to front, Send to back (greyed out) and Order; Group; Flip; Create component and Replace with...; Play and Export as image...; then Remove, with the keys beside Copy, Cut, Bring to front, Send to back, Group and Remove.](/img/docs/design/design-select-and-edit-2.png)
 
 ## Export as image
 

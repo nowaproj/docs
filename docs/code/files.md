@@ -30,7 +30,7 @@ A `.board` file stores one board, and the Library doesn't list boards. In code m
 
 In the Library, click **Add** (+) in the header and choose what to make.
 
-![The Library with its Add menu open from the + button in the header (highlighted): New Widget..., New Folder..., New Model..., New Global State..., Generate Models From Json..., API Collection..., Import Dart code... and Upload Assets.... Only the Project chip is on, and the pages folder with HomePage is listed beside the menu.](/img/docs/code/code-files-1.png)
+![The Library with its Add menu open from the + button in the header (highlighted): New Widget..., New Folder..., New Model..., New Global State..., Generate Models From Json..., API Collection..., Import Dart code... and Upload Assets.... Beside the menu, the Widgets chip is on, and the Project group lists the pages folder with HomePage, above the Assets group.](/img/docs/code/code-files-1.png)
 
 | Item | What it creates |
 |---|---|

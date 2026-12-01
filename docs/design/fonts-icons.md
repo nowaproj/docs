@@ -17,7 +17,7 @@ Fonts give your app its voice, and icons help people find their way at a glance.
 
 When you pick a Google Font, Nowa downloads it into your project and sets it up for your app, so your app shows it on every device, whatever fonts a phone has installed. You'll find the file in your assets, in the `fonts` folder, named after the font. To see a font in full before you choose, click **Browse Google Fonts** in the popup.
 
-![The Themes panel with the Fonts popup opened from Default Font (the popup is highlighted): the Fonts title with the Import button, the Search box with the filter button next to it, the note We recommend checking the fonts on Google Fonts, and the list of fonts (ABeeZee, ADLaM Display, AR One Sans and more) each shown in its own typeface.](/img/docs/design/design-fonts-icons-1.png)
+![The Fonts popup (highlighted) opened from Default Font in the Themes panel: the Fonts title with the Import button, the Search box with the filter button next to it, the Browse Google Fonts link, and the list of fonts with the current one, Roboto, selected and each font shown in its own typeface (Roboto Flex, Roboto Mono, Roboto Serif, Rock Salt and more).](/img/docs/design/design-fonts-icons-1.png)
 
 ## Import your own font
 

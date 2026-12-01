@@ -41,7 +41,7 @@ You can select more than one type, and at least one always stays selected. You c
 
 Nowa saves the purchase types, and the table and field choices below, when you click **Deploy Configuration** or submit a field under **1. API Keys**. If you leave the page before that, choose them again.
 
-![The Stripe page in Settings with Enabled on. Under 1. API Keys, the Merchant Name, Country Code (US) and Publishable Key fields are highlighted, and under Purchase Types the One-Time, Consumable and Subscription buttons are highlighted, with One-Time selected and its note below. At the bottom: Connect to Supabase to configure backend settings, secrets, and deploy edge functions.](/img/docs/integrations/integrations-stripe-1.png)
+![The Stripe page in Settings with Enabled on. Under 1. API Keys, the Merchant Name, Country Code (US) and Publishable Key fields are highlighted. Under Purchase Types, One-Time is selected, with its note below, next to Consumable and Subscription. At the bottom: Connect to Supabase to configure backend settings, secrets, and deploy edge functions.](/img/docs/integrations/integrations-stripe-1.png)
 
 Nowa keeps the three values from step 3 in **Constants** (**Project settings** → **General**) and builds them into your app. That's fine, because none of them is secret.
 

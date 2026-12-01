@@ -11,6 +11,8 @@ The Library is one panel for everything you can put on your board: your own scre
 
 Click **Library**, the second icon in the left sidebar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. At the top are **Add** (+) and **View**, then the search field, the **Widgets** and **All** chips and **Show packages**, then the rows.
 
+![The Library opened from the second sidebar icon (highlighted): Add (+) and View in the header, the Go to... search field, the Widgets chip (on), the All chip and Show packages, then the Project group with the pages folder (HomePage) and the DrinkCard component, and the Assets group, with Upload assets on its heading, listing latte.jpg, logo.png and matcha.jpg.](/img/docs/design/design-library-1.png)
+
 In code mode, **Files** takes the Library's place (see [Manage project files](../code/files.md)). A phone-sized window has no Library (see the [phone layout](../get-started/mobile.md)).
 
 ## Choose where to look
@@ -52,6 +54,8 @@ You need an open board, screen or component. Without one, Nowa says "Open a scre
 1. Click **Widget** in the toolbar or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>. The Library opens with the search ready, and the field reads **Add...**.
 2. Type part of a name, such as `button`. Check the highlighted result and press <kbd>↓</kbd> until it's the one you want.
 3. Press <kbd>Enter</kbd>. The widget lands where your pointer last was on the board, and the keys go back to the board, so you can keep working right away.
+
+![The Library in add mode with button typed in the search field: nothing in the project matches, so the results sit under the Packages heading with its count (47), and Nowa's own Button, the first result, is highlighted, followed by Icon Button, Floating Button and Popup Menu Button.](/img/docs/design/design-library-2.png)
 
 You can also:
 

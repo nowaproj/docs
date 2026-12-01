@@ -24,7 +24,7 @@ Both widgets have a **Type** switch in **Details**.
 4. Type a number in **Item Count** to preview the list with more or fewer items. Once you connect a list, its length takes over.
 5. Choose a **Separator**: **None**, **Fixed Spacing** (then set **Spacing**, which starts at 20) or **Widget**, which adds a thin gray **Divider** between items. To restyle it, select the Divider with the brush next to **Separator** (the brush shows while the board draws a divider). Then change its **Color**, **Thickness**, **Height** (the space it takes between items) or **Indent**.
 
-![Details for a List View placed on the home screen: the Layout section (L, T, R, B, W, H and the alignment grid), then the List View settings. The Type switch (Normal, Builder), the List button reading Connect, Item Count, Item Builder and Separator are highlighted, with the scroll settings (Scroll Direction, Reverse, Shrink Wrap, Padding, Physics) below.](/img/docs/reference/reference-lists-1.png)
+![Details for a new List View: the Layout section (X, Y, W, H), then the List View settings. The Type switch (Normal, Builder) on Builder, the List button reading Connect, Item Count (3), Item Builder (Placeholder) and Separator (None) are highlighted, with the scroll settings (Scroll Direction, Reverse, Shrink Wrap, Padding, Physics) below.](/img/docs/reference/reference-lists-1.png)
 
 If the list sits in a Column, set its height to **Expand** in **Layout** so it fills the space that is left. See [Lay out widgets](../../design/layout.md).
 

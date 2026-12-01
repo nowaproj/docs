@@ -16,6 +16,8 @@ Add a widget in seconds: press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>, ty
 
 You need an open board, screen or component. Without one, Nowa says "Open a screen, a component or a board to insert into".
 
+![The Library with button typed in the search field: the results sit under the Packages heading with its count (47), Nowa's own Button is the highlighted first result, and a details card beside the panel shows its preview, the name Button and Widget · Buttons.](/img/docs/design/design-add-widgets-1.png)
+
 Because the Library puts a widget at the last spot your pointer was on the board, point at the board first. To choose the exact spot, drag the row onto the board instead. The Library stays open while you drag, and the board shows where the widget will land. See [where a dragged widget lands](select-and-edit.md#where-a-dragged-widget-lands).
 
 <video controls playsInline preload="metadata" width="100%">

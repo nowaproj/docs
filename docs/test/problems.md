@@ -13,7 +13,7 @@ Click the three counts in the status bar at the bottom of the editor: errors, wa
 
 The red number counts the errors in this list, so it's a quick way to see whether something needs your attention. The other two count messages in **Logs**, the second tab, which shows what Nowa and your running app print. See [Read the logs](run.md#read-the-logs).
 
-![The Console panel open on the Problems tab at the bottom left of the editor, source From Nowa. One Packages group lists the problem 'url_launcher' is imported but is not in the pubspec. with its Fix button (highlighted). Below, the status bar shows the error, warning and info counts (1, 0, 0), highlighted.](/img/docs/test/test-problems-1.png)
+![The Console panel open on the Problems tab at the bottom left of the editor, source From Nowa. One Packages group lists the problem 'url_launcher' is imported but is not in the pubspec. with its Fix button. Below, the status bar shows the error, warning and info counts (1, 0, 0), highlighted.](/img/docs/test/test-problems-1.png)
 
 ## Read a problem and jump to it
 

@@ -40,6 +40,8 @@ Nowa can create a Supabase project for your app while you connect, so there's no
 4. In the project list (titled **Projects in** and your organization's name), click **Create New Project** to give this app a fresh backend of its own, and fill in the form as described in [Create a new Supabase project](#create-a-new-supabase-project). Already have a Supabase project for this app? Click **Select** next to it instead, and you keep building on the data it already has.
 5. Wait for the "Connecting to ..." message. If the project came with backend files, Nowa offers to set them up (see [Manage your Supabase backend](backend.md)). Then the tab lists your Supabase functions, starting with sign-in, sign-up and sign-out.
 
+![The Data panel open on its Supabase tab, next to the Api and Firestore tabs, before a project is connected: Supabase isn't connected, with the Connect and Use API keys buttons below. The Data icon in the left sidebar is highlighted.](/img/docs/integrations/integrations-supabase-connect-1.png)
+
 Once you've authorized Nowa, **Connect** skips the browser step and shows your Supabase projects right away. Nowa works with one organization at a time: click **Change organization** to authorize a different one. Projects that aren't active show **Unavailable** and can't be selected. Their status appears under the name.
 
 :::tip

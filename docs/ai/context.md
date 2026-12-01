@@ -30,7 +30,7 @@ Use **+** when what you want to point at isn't on the board, such as a whole scr
    - A screen, component or other part of your app under **FROM YOUR APP**. To attach several, open **+** again and pick the next one.
 3. The attachment appears as a chip at the top of the chat field. Click **×** to remove one, or **Remove all attachments** to clear them all.
 
-![The Add context palette (highlighted) opened from the plus button (highlighted) in the chat field: a search box, the UPLOAD section (Attach image, Attach text file) and the FROM YOUR APP list (MyApp, AppConstants, AppState, HomePage).](/img/docs/ai/ai-context-1.png)
+![The Add context palette (highlighted) opened from the + button (highlighted) in the chat field: the search box, the UPLOAD section (Attach image, Attach text file) and the FROM YOUR APP list (MyApp, AppState, AppConstants, HomePage, DrinkCard), with the keys to select, navigate and close at the bottom.](/img/docs/ai/ai-context-1.png)
 
 In the **FROM YOUR APP** list, a check mark means the item is already attached, and a lock means Nowa already sends it, for reading only. **included** means Nowa already sends a short summary of it, because something you attached uses it.
 

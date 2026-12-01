@@ -9,7 +9,7 @@ Select a widget and **Details** lists everything you can change about it, from c
 
 ## Open the Details panel
 
-**Details** floats at the top right of the board, open from the start. Select a widget on the board or in the [Outline](outline.md) to see its properties. Click the title bar to fold the panel into a small chip, and click the chip to open it again. Drag its left edge to make it wider or narrower. The **Variables** button in its header opens the variables panel above it. Code mode doesn't show it. With nothing selected on a board, **Details** shows the [board's settings](boards.md#set-the-board-color-and-grid).
+**Details** floats at the top right of the board, except in code mode. Select a widget on the board or in the [Outline](outline.md) to see its properties. Click the title bar to fold the panel into a chip and the chip to open it again, and drag its left edge to make it wider or narrower. Its header also opens **Variables**. With nothing selected on a board, **Details** shows the [board's settings](boards.md#set-the-board-color-and-grid).
 
 ![Details for a selected Text named Write something: the breadcrumbs (HomePage and the text), the widget name with its Create a component button, the Layout section (L, T, R, B, W, H and the constraints), the Text section (highlighted) with Text, Text Align, Text Direction, Overflow and Style, and the Add Wrapper button (highlighted) at the bottom.](/img/docs/design/design-properties-1.png)
 
@@ -18,11 +18,11 @@ From top to bottom, **Details** shows:
 | Section | What it holds |
 |---|---|
 | Breadcrumbs | The screen or component the widget is in, the widget it sits in, and the widget itself. Click a name to select it. |
-| Name | The widget's name. Plain widgets have a **Create a component** button ([components](components.md)). Double-click a screen's or component's name to rename it. Screens and components have **Open in New Tab** (unless already open) and a line that reads **Add description** until you write one, and a component on a screen has **Edit**, which takes you inside it. |
-| How it's built | A note under the name when your app builds the widget in a special way, such as "For each product in products" (one per item of a list) or "Shown when product.isNew". |
+| Name | The widget's name. Plain widgets have a **Create a component** button ([components](components.md)). Screens and components have **Open in New Tab** (unless already open) and a line that reads **Add description** until you write one; double-click the name to rename one. A component on a screen has **Edit**, to work inside it. |
+| How it's built | A note under the name when the widget repeats or shows on a condition, such as "For each product in products" or "Shown when product.isNew". |
 | **Layout** | Position and size. See [Lay out widgets](layout.md). |
 | The widget's own properties | A **Text**, for example, lists **Text**, **Text Align**, **Text Direction**, **Overflow** and **Style**. |
-| **Selection colors** | For a selection that holds other widgets, such as a screen: every color used inside it. See [Widgets that keep their own color](themes.md#widgets-that-keep-their-own-color). |
+| **Selection colors** | Every color used inside the selection, such as a screen. See [Widgets that keep their own color](themes.md#widgets-that-keep-their-own-color). |
 | One section per wrapper | Closed at first, with what it sets, such as **Padding 16**. See [Add a wrapper](#add-a-wrapper). |
 | **Add Wrapper** | The button at the bottom. |
 
@@ -39,7 +39,7 @@ Each property has an editor that fits what it holds. The board updates as you ty
 | Text | A text box. A **Text** widget's text grows to several lines. Type `$` to put a [value inside the text](../logic/expressions.md#dollar), such as a person's name. No value shows `null` (empty). |
 | A number | A number box, `-` when empty. Drag its left edge sideways to change the value, or press <kbd>↑</kbd> or <kbd>↓</kbd> to step it by 1 (by 10 with <kbd>Shift</kbd>). Some have a minimum, such as 0 for padding. |
 | True or false | A switch. |
-| A color | A swatch, a HEX box and an opacity box. Click the swatch to open the picker. A **Container**'s picker also offers **Solid** and the gradients **Linear**, **Radial** and **Sweep**. To drag a Linear or Radial gradient's ends and color stops on the board, right-click the widget and choose **Edit gradient**. To follow your theme, see [Use theme colors and text styles](theme-styles.md). |
+| A color | A swatch, a HEX box and an opacity box. Click the swatch to open the picker. A **Container**'s picker also offers **Solid** and the gradients **Linear**, **Radial** and **Sweep**. To shape a Linear or Radial gradient on the board, right-click the widget and choose **Edit gradient**. To follow your theme, see [Use theme colors and text styles](theme-styles.md). |
 | A text style | The **Style** button. See [Use a theme text style](theme-styles.md#use-a-theme-text-style). |
 | An icon | A button with the icon and its name. See [Choose an icon](fonts-icons.md#choose-an-icon). |
 | An image, video or animation | Tabs such as **Network**, **Asset** and **Bytes**, and buttons such as **Pick Image**. See [Images, videos and other files](assets.md). |
@@ -84,7 +84,7 @@ Think of wrappers as layers around the widget. Each new one goes around the ones
 
 - **Reorder.** Hover a wrapper's name and drag the grip that appears. A line shows where it will land.
 - **Remove.** Hover the wrapper's name, click the three dots, then choose **Remove**. Undo brings it back.
-- **See it on the board.** Point at a wrapper's section and the board outlines that layer, with its name and value. Hold <kbd>Ctrl</kbd> (<kbd>Control</kbd> on a Mac) and point at a widget to see all its layers at once.
+- **See it on the board.** Point at a wrapper's section to outline that layer on the board. Hold <kbd>Ctrl</kbd> (<kbd>Control</kbd> on a Mac) over a widget to see all its layers.
 
 **Add Wrapper** is hidden when you select several widgets. Nowa has 32 wrappers, from **Padding** and **Visibility** to **Gesture Detector** and **Scroll View**. [Wrappers](../reference/wrappers.md) lists them all and what each one does.
 

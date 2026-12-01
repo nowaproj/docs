@@ -12,14 +12,14 @@ Click to select, drag to move, pull a handle to resize, and shape padding, gaps 
 | To | Do this |
 |---|---|
 | Select a widget | Click it. A click picks the outermost widget under the pointer, and a component in a screen as a whole. To select a screen itself, click its title. |
-| Go one level deeper | Double-click the selected widget, or press <kbd>Enter</kbd> to select the widgets inside it. On a **Text**, both start editing instead. On a component, a double-click takes you inside it: see [Build reusable components](components.md#edit-a-component-or-one-instance). |
+| Go one level deeper | Double-click the selected widget, or press <kbd>Enter</kbd> to select the widgets inside it. On a **Text**, both start editing instead. For a component, see [Edit inside an instance](components.md#edit-a-component-or-one-instance). |
 | Pick the innermost widget | <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + click, even inside a component. |
 | Add or remove a widget | <kbd>Shift</kbd> + click, on the board or in the [Outline](outline.md). |
 | Select with a box | Drag on empty space. Start on the board to select whole screens and components. Start inside a screen to select the widgets placed freely in its main **Stack** group. <kbd>Shift</kbd> toggles. |
 | Select all | <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>A</kbd> selects the selected widget and the other widgets in the same group (its siblings). With nothing or a board item selected, it selects every board item. |
 | Select a parent (the widget around it) | Press <kbd>Shift</kbd> + <kbd>Enter</kbd>, or click its name in the breadcrumbs at the top of **Details**. |
-| See a widget's layers | Hold <kbd>Ctrl</kbd> (<kbd>Control</kbd> on a Mac) and point at it. The board shows each layer around it, such as a **Padding**, and what it adds. |
-| Clear the selection | Click empty board space, or press <kbd>Esc</kbd>. Each <kbd>Esc</kbd> goes up one level first, and clears the selection at the top. |
+| See a widget's layers | Hold <kbd>Ctrl</kbd> (<kbd>Control</kbd> on a Mac) and point at it to see each layer around it, such as a **Padding**, and what it adds. |
+| Clear the selection | Click empty board space, or press <kbd>Esc</kbd> until nothing is selected: each press goes up one level. |
 
 ## Move widgets
 
@@ -28,7 +28,7 @@ Click to select, drag to move, pull a handle to resize, and shape padding, gaps 
 - Hold <kbd>Alt</kbd>/<kbd>Option</kbd> while dragging to drag a copy instead. You can press or release the key mid-drag.
 - Press an arrow key to nudge a free widget by 1 pixel, or <kbd>Shift</kbd> + arrow for 10. Free means placed in a **Stack** or directly on the board. In a **Row** or **Column**, the arrow along the layout direction moves the widget one place earlier or later.
 
-Screens always stay board items, so you can't drop one inside another item. If a widget can't move on the board, for example because a loop in your code repeats it, Nowa tells you why next to the pointer. To type exact positions and sizes instead of dragging, see [Lay out widgets](layout.md).
+Screens always stay board items, so you can't drop one inside another item. If a widget can't move, Nowa says why next to the pointer. To type exact positions and sizes instead of dragging, see [Lay out widgets](layout.md).
 
 ## Where a dragged widget lands {#where-a-dragged-widget-lands}
 
@@ -39,7 +39,7 @@ What happens when you drop depends on what is under the pointer, so watch the ou
 | Empty board | The widget becomes its own board item and snaps to nearby items. |
 | A **Stack** | It is placed where you drop it. A widget from elsewhere goes on top of the others, and one you move within the stack keeps its place in the stacking order (use **Bring to front** to change that). The stack is outlined in purple. |
 | A **Row**, **Column**, **Wrap** or **List View** | It is inserted between the children at the pointer. An orange box outlines the dragged widget. |
-| A screen | An App Bar, Floating Action Button, Bottom Navigation Bar or Drawer goes into its slot, wherever you drop it on the screen, even over a **Stack**. Anything else dropped outside the screen's groups goes into the body. |
+| A screen | An App Bar, Floating Action Button, Bottom Navigation Bar or Drawer goes into its slot, wherever you drop it on the screen. Anything else dropped outside the screen's groups goes into the body. |
 | An app bar | The left, middle and right zones fill the leading, title and actions. |
 | A **Text** or a **Padding** | A text can't hold children, so the drop goes to the container behind it. **Padding** passes it to its child. |
 | Any other widget, such as a **Container** | It doesn't take drops. The drop goes to whatever is behind it. To put a widget inside, use **+** in **Details**. |
@@ -58,19 +58,19 @@ Some widgets have no handles, for example a widget placed directly inside a **Co
 
 ## Shape widgets on the board {#shape-widgets-on-the-board}
 
-Select a widget and shape it right where you see it, as in a design tool. Handles show their value while you drag, and padding, gap and corner handles change every selected widget at once.
+Select a widget and drag its handles, as in a design tool. Each handle shows its value, and padding, gap and corner handles change every selected widget at once.
 
 | To | Do this |
 |---|---|
-| Change padding or a margin | Point at the widget's padding to see it, then drag its edge. Each padding and margin is its own ring, named when there are several, such as **Padding 16**. Hold <kbd>Alt</kbd>/<kbd>Option</kbd> to move the opposite side too, and add <kbd>Shift</kbd> for all four. |
+| Change padding or a margin | Point at the padding or margin to show it, then drag a side. Hold <kbd>Alt</kbd>/<kbd>Option</kbd> to move the opposite side too, and add <kbd>Shift</kbd> for all four. |
 | Change a gap | Drag the space between the children of a **Row**, **Column** or **Wrap**. |
 | Round the corners | Drag the dot inside a corner. Hold <kbd>Alt</kbd>/<kbd>Option</kbd> to round only that corner. |
-| Turn a widget | Drag from just outside a corner. Hold <kbd>Shift</kbd> to turn in steps of 15°. |
-| Flip a widget | Press <kbd>Shift</kbd> + <kbd>H</kbd> or <kbd>Shift</kbd> + <kbd>V</kbd>, or right-click it and choose **Flip**. |
+| Turn a widget | Drag from just outside a corner. Hold <kbd>Shift</kbd> for steps of 15°. |
+| Flip a widget | Press <kbd>Shift</kbd> + <kbd>H</kbd> or <kbd>Shift</kbd> + <kbd>V</kbd>, or right-click and choose **Flip**. |
 | Move a shadow | Drag the handle where the shadow falls. |
-| Edit a gradient | Right-click a widget with a gradient and choose **Edit gradient**, then drag its ends and color stops. Press <kbd>Esc</kbd> to finish. |
+| Edit a gradient | Right-click and choose **Edit gradient**, then drag its ends and color stops. Press <kbd>Esc</kbd> to finish. |
 
-Padding, margins, shadows and gradients get handles once the widget has them, so add new ones in **Details** (see [Change widget properties](properties.md)). A value that comes from your code, such as a constant or your data, shows as locked and says where it comes from.
+Padding, margins, shadows and gradients get handles once they're set in **Details** (see [Change widget properties](properties.md)). A value from your code or data is locked, and its handle says where it comes from.
 
 <video controls playsInline preload="metadata" width="100%" poster="/videos/whats-new/3.15.0-board-handles.jpg">
   <source src="/videos/whats-new/3.15.0-board-handles.mp4" type="video/mp4" />
@@ -78,11 +78,11 @@ Padding, margins, shadows and gradients get handles once the widget has them, so
 
 ## Snap, measure and align {#snapping-and-guides}
 
-While you move or resize, edges and centers snap to nearby items, and red guides show what lined up and how far apart things are. Equal gaps between neighbors snap too, and are marked. Widgets in a **Stack** snap to the stack's edges, its center and their siblings. Board items snap to other board items. Hold <kbd>Shift</kbd> or <kbd>Alt</kbd> while resizing to skip snapping. Nothing snaps to the board's grid.
+While you move or resize, edges and centers snap to nearby items, and red guides show what lined up and how far apart things are. Equal gaps between neighbors snap too. Widgets in a **Stack** snap to the stack's edges, its center and their siblings, and board items to other board items. Hold <kbd>Shift</kbd> or <kbd>Alt</kbd> while resizing to skip snapping. Nothing snaps to the board's grid.
 
-The size of the selection shows under it, such as `120 × 48`, with **Auto** or **Expand** for a side that fits its content or fills the space. To measure, hold <kbd>Alt</kbd>/<kbd>Option</kbd> and point at another widget.
+The selection's size shows under it, such as `120 × 48`, with **Auto** or **Expand** for a side that fits its content or fills the space. To measure the distance to another widget, hold <kbd>Alt</kbd>/<kbd>Option</kbd> and point at it.
 
-To line up widgets placed freely, in a **Stack** or on the board, select them, right-click and choose **Align**, or press a key such as <kbd>Alt</kbd>/<kbd>Option</kbd> + <kbd>A</kbd> to align left (all in [Keyboard shortcuts](../reference/shortcuts.md)). A single widget lines up with what holds it. **Align** also spaces three or more evenly (**Distribute horizontally** or **Distribute vertically**), and dragging the gap between two selected widgets spaces them all the same.
+To line up widgets placed freely, in a **Stack** or on the board, select them, right-click and choose **Align**. A single widget aligns inside what holds it. **Distribute horizontally** and **Distribute vertically**, under **Align**, space three or more evenly. Each has a key: see [Keyboard shortcuts](../reference/shortcuts.md). Drag one gap between selected widgets, and every gap matches it.
 
 ## Edit text on the board
 
@@ -92,7 +92,7 @@ Double-click a **Text**, **Markdown** or **Html** widget (the last two show form
 
 Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>C</kbd>, <kbd>X</kbd> or <kbd>V</kbd>. A widget's right-click menu has **Copy** and **Cut**, and the menu on empty board space has **Paste**. A paste lands at your pointer. With a widget selected, it goes into that widget's parent, the widget it sits in. For pasting images and text, see [Add widgets](add-widgets.md).
 
-To swap a widget for one you copied, right-click it and choose **Paste to replace**. The copy takes its place, exactly as you copied it, and one undo brings the old widget back. It works on one widget inside a screen or component, not on a whole board item.
+To swap a widget for the one you copied, right-click it and choose **Paste to replace**. One undo brings the old widget back.
 
 ## Use the right-click menu {#use-the-right-click-menu}
 

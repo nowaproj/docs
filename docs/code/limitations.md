@@ -55,8 +55,8 @@ Widgets, `State` and `ChangeNotifier` classes work as you'd expect. You can also
 
 ### What runs differently
 
-- In a constructor's initializer list, `assert(...)` doesn't run. `super(...)` runs the parent constructor when the parent is a plain class of your own. To a widget, a `State` or a Flutter class, it passes on only its named arguments, read like `super.name`: set other fields directly, or use `super.name` parameters.
-- The object a `catch` gives you isn't the one that was thrown, so reading its fields gives `null`.
+- In a constructor's initializer list, `assert(...)` doesn't run. `super(...)` runs the parent constructor when the parent is a plain class of your own. To a widget, a `State` or most Flutter classes, it passes on only its named arguments, read like `super.name`: set other fields directly, or use `super.name` parameters.
+- When a `catch` catches an object of a class you wrote, reading its fields gives `null`.
 
 ## How Nowa tells you
 

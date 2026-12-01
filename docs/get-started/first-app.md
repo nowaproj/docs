@@ -39,7 +39,7 @@ The **AI Assistant** panel on the left shows each step as it happens, and new sc
 - To stop, click the red stop button at the bottom right of the chat (tooltip **Abort**). Changes made before you stop stay.
 - You don't need to save. Nowa saves your project when each run ends.
 
-**You should see:** one or more screens on the board and, at the end of the chat, a line that sums up what Nowa AI built. **Suggested next steps** often appear above the chat field with ideas for what to do next.
+**You should see:** one or more screens on the board and, at the end of the chat, a short summary of what Nowa AI built. **Suggested next steps** often appear above the chat field with ideas for what to do next.
 
 ## 3. Change something by hand
 
@@ -73,9 +73,9 @@ Select a widget, then type in the chat: "Make this button orange with rounded co
 
 Design mode builds every screen with demo data, so your app doesn't save anything yet. **Agent** mode makes the features work, one at a time. To keep data online and let people sign in, you also connect a backend (an online service that stores your app's data and handles sign-in, such as Supabase or Firebase): see [Connect data and services](../integrations/index.md).
 
-1. Click the mode chip at the bottom left of the chat field and choose **Agent**.
-2. Ask for the feature you want first, for example: "Make the add habit screen work: save the new habit and show it on the home screen." Or pick a **Suggested next steps** entry marked **Agent**: it fills in the prompt and switches the mode for you, and nothing is sent until you click send. Want to change the design first? Ask for that instead.
-3. Watch the steps in the chat.
+1. Pick the feature to make work first. The quickest way: click a **Suggested next steps** entry marked **Agent**. It writes the prompt into the chat field and switches the chat to **Agent** mode, but sends nothing yet.
+2. No suggestion fits? Click the mode chip at the bottom left of the chat field, choose **Agent**, and type the feature you want, for example: "Make the add habit screen work: save the new habit and show it on the home screen." Want to change the design first? Ask for that in **Design** mode instead.
+3. Click send, then watch the steps in the chat.
 
 **You should see:** **Agent** on the mode chip, then new steps as Nowa AI makes the feature work.
 

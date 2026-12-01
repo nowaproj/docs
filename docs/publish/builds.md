@@ -21,7 +21,7 @@ If **Branch** shows **Init Repository** instead of a menu, your project has no G
 
 You can also click **Deploy** in the top bar, then **Deploy** on an Android or iOS row. That builds the branch you have checked out.
 
-Before an Android build, Nowa checks that your project's Android build files suit the Flutter version it builds with. If they're too old, **Your Android files need updating** asks first: **Update** brings them up to date and the build goes ahead, and **Cancel** stops it without changing anything. A very old project gets new files instead, and the dialog warns that changes made to them by hand will be lost.
+Before an Android build of the branch you have checked out, Nowa checks that its Android build files suit the Flutter version it builds with. If they're too old, **Your Android files need updating** asks first: **Update** brings them up to date and the build goes ahead, and **Cancel** stops it without changing anything. A very old project gets new files instead, and the dialog warns that changes made to them by hand will be lost.
 
 When **Build** is off, hover over it to see why:
 

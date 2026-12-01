@@ -17,7 +17,7 @@ The quickest way to point is to click. Click a screen or widget on the board, an
 - While your app plays in [Instant play](../test/instant-play.md#edit-while-it-plays), Nowa AI gets the screen on top instead, plus anything you pick there with **Select**.
 - Hover a chip to highlight its widget on the board. Click **×** on the chip to remove it. A removed selection stays removed until you select something else.
 
-A selection goes with one message. Once Nowa AI answers, its chip goes away until the selection changes, because the conversation already has it.
+A selection goes with one message: once Nowa AI answers, its chip goes away until the selection changes.
 
 ## Add context
 
@@ -57,11 +57,11 @@ The list shows what you've already attached, every screen and component in your 
 
 Along with your words, each request carries:
 
-- Your selection, attachments and mentions. A big screen or component goes as a pointer that Nowa AI follows only if the request needs it, while a plain widget you selected always goes in full.
+- Your selection, attachments and mentions. A big screen or component goes as a pointer, which Nowa AI reads only when the request needs it.
 - A short summary of the other parts of your app they use.
 - Your Custom Instructions. See [Write prompts that work](prompting.md#custom-instructions).
 
-The first message of a chat also carries a map of your project: the name of every widget, plus a short outline of your screens, components, functions, variables and other parts. That's how Nowa AI finds things you didn't attach. The map goes again only when you've changed your project since, for example by adding a screen, and Nowa AI can look at it whenever it needs to. Sending each thing once keeps long chats from using more credits than they need.
+The first message of a chat also carries a map of your project: the name of every widget, plus a short outline of your screens, components, functions, variables and other parts. That's how Nowa AI finds things you didn't attach. Later messages carry the map again only after you change your project, such as by adding a screen, so long chats don't use more credits than they need.
 
 ## What to attach when
 

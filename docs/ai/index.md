@@ -41,13 +41,13 @@ Ask in plain language, the way you'd explain it to a teammate. Nowa AI decides w
 
 | Area | What it does |
 |---|---|
-| Understand your project | Reads your screens, components and logic to find what to change. For broad questions, it looks at several parts of the project at once. When it needs something newer than what it knows, such as a package's latest docs, it searches the web. |
+| Understand your project | Reads your screens, components and logic to find what to change. For broad questions, it looks at several parts of the project at once, and it searches the web when it needs something newer than what it knows. |
 | Build the app | Creates and changes screens, components, data models (the shape of your data, such as a recipe with a title and a photo) and functions (the steps behind a button or a screen). New screens are placed on your board when a board is open. |
 | Change what you selected | Edits exactly the widget you selected on the board. |
-| Edit project files | Changes other files in your project when a feature needs it, such as your app's iOS and Android setup, and creates new ones. It also moves and renames files and folders, and keeps everything that uses them working. |
-| Check its work | Reads the problems Nowa finds, runs a full code check, checks how the screens it built look at phone and tablet sizes, and reads the logs of your running app and of a failed cloud build or web publish. Run the app first, so there are logs to read. |
+| Edit project files | Changes other files in your project when a feature needs it, such as your app's iOS and Android setup, and creates new ones. It also moves and renames files and folders without breaking what uses them. |
+| Check its work | Reads the problems Nowa finds, runs a full code check, checks its screens at phone and tablet sizes, and reads the logs of your running app and of a failed build or web publish. Run the app first, so there are logs to read. |
 | Packages | Adds or removes packages: ready-made add-ons from pub.dev, such as charts or maps. See [Add packages](../code/packages.md). |
-| APIs | Connects your app to an online service. It can look up the service's docs, sends the real request to see what comes back, then writes the code and creates data models for the answer, so your screens can show it. Pasting the example request from the docs (a cURL command) still helps. |
+| APIs | Connects your app to an online service. It tries the real request first, then writes the code and creates data models for the answer, so your screens can show it. Pasting the example request from the service's docs (a cURL command) helps. |
 | Git | In **Agent** mode, commits your changes, shows your history and what changed, switches and merges branches, and reverts a commit, when you ask. Discarding changes, deleting branches, pushing and pulling stay with you, in the **Git** panel. See [Use Git](../code/git.md). |
 | Fonts and images | Downloads a Google Fonts family into your project. Saves an image you attached to your project's images, so your app can use it. |
 | Backend and design files | With a connector turned on, builds your Supabase backend or brings in images, icons, colors and text styles from Figma. See [Connect Figma and Supabase to Nowa AI](connectors.md). |
@@ -85,7 +85,7 @@ Nowa AI and your own hands work on the same app, so mix them freely.
 You'll also meet Nowa AI outside the panel, usually right where you need a hand.
 
 - **Dashboard**: describe an app in **What do you want to build?** and click **Build it**. Nowa creates the project and starts the AI for you. See [Build your first app](../get-started/first-app.md).
-- **Errors**: **Fix with AI** appears when the embedded preview can't start or a web deployment fails, and **Explain with AI** appears on a failed build step. Each hands the problem to the chat, so you don't have to copy anything yourself: the error log, or for a failed build, the build itself, whose whole log Nowa AI then reads. See [Run your app](../test/run.md) and [Build history and logs](../publish/builds.md).
+- **Errors**: **Fix with AI** appears when the embedded preview can't start or a web deployment fails, and **Explain with AI** appears on a failed build step. Each sends the problem to the chat, so you don't have to copy the log yourself. For a failed build, Nowa AI reads the whole build log on its own. See [Run your app](../test/run.md) and [Build history and logs](../publish/builds.md).
 - **Supabase backend setup**: when a template's backend is ready, **Connect app with AI** opens the **AI Assistant** panel, turns on the Supabase connector and sends a ready-made prompt. If setup stopped, the button is **Fix with AI**. See [Manage your Supabase backend](../integrations/supabase/backend.md).
 - **Your phone**: the mobile layout has its own AI chat. See [Use Nowa on your phone](../get-started/mobile.md).
 - **Your own agent**: Claude Code, Claude Desktop and Cursor can build in Nowa too. See [Connect your own AI agent](external-agent.md).

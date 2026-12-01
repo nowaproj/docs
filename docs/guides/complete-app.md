@@ -132,7 +132,7 @@ Details: [Preview and test](../test/index.md), [Run on a device or emulator](../
 
 <Badge type="cloud" /> <Badge type="paid" />
 
-First, open **Project settings** (your avatar at the bottom of the left sidebar, or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>) and set the basics under **Project Details**: **App Name**, **Bundle Identifier** (your app's unique ID in the stores, such as `com.yourname.recipebox`: replace the `com.example` start), **Build version**, **Build number** and **App Icon**. Under **Permissions**, switch on what the app needs.
+First, open **Project settings** from your avatar at the bottom of the left sidebar (or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>) and set the basics under **Project Details**: **App Name**, **Bundle Identifier** (your app's unique ID in the stores, such as `com.yourname.recipebox`: replace the `com.example` start), **Build version**, **Build number** and **App Icon**. Under **Permissions**, switch on what the app needs.
 
 - **Web:** click **Deploy**, then **Deploy** on the **Web** row. Nowa builds the site and shows its address, ready to share.
 - **Google Play:** open **Project settings** → **Deployment** → **Android**. To test, turn on **Debug mode** and click **Build** for an `.apk`, a file you can install on an Android phone. For the store, turn **Debug mode** off, click **Generate** for a signing key (it proves that every update comes from you), download the key and keep it safe, click **Build**, then upload the `.aab`, the file Google Play asks for, in Google Play Console.

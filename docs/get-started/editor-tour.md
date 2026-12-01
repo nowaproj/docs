@@ -24,12 +24,12 @@ The editor is where your app comes together. It's made of a handful of areas tha
 | Nowa logo | Returns to the dashboard. If files are unsaved, Nowa lists them and asks first: **Cancel** stays, **Close** leaves without saving, and **Save and close** saves, then leaves. |
 | Starting-point chip | Shown in the playground and in public projects you open as a guest. Switches to another starter app or a template. See [Try Nowa without an account](./playground.md). |
 | Package chip | Appears only when a project holds several packages (separate parts of the code, as some imported projects have), and picks the one you edit. Most projects never show it. |
-| **Back** and **Forward** | Two arrows before the **Boards** chip. They step through the editors you opened, like a browser: <kbd>Ctrl</kbd> + <kbd>-</kbd> goes back and <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>-</kbd> goes forward (the Control key, also on a Mac). An arrow is greyed out when there is nowhere to go, and Nowa keeps your last 50 places. While your app plays in place of the board, they lead the top bar: **Back** returns to the board and **Forward** takes you back to your app. They aren't shown in code mode, but the keys still work. |
+| **Back** and **Forward** | Two arrows before the **Boards** chip. They step through the editors you opened, like a browser: <kbd>Ctrl</kbd> + <kbd>-</kbd> goes back and <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>-</kbd> goes forward (the Control key, also on a Mac). An arrow is greyed out when there is nowhere to go, and Nowa keeps your last 50 places. While your app plays in place of the board, **Back** returns to the board and **Forward** takes you back to your app. They aren't shown in code mode, but the keys still work. |
 | **Boards** chip | Shows the current board's name, or **Boards** when you're not on a board. Click it, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>B</kbd>, to open the list of boards with a **Search boards** field. Pick one, hover a row for **Rename** and **Delete**, or click **Create new board**. To leave a screen you opened on its own, click **Back** or pick a board. See [Work with boards](../design/boards.md). |
 | Screen or component chip | Appears after the **Boards** chip when a screen or component is open on its own, and names it. If its file holds several views, click it to switch between them. |
 | **Upgrade** | Shown when your account is on the free plan. See [Plans, billing and AI usage](../account/plans-and-usage.md). |
 | `<>` | Switches code mode on and off. You don't need it to build your app. See [Edit code in Nowa](../code/code-mode.md). |
-| **Run** and **Deploy** | **Run** runs your real app ([Run your app](../test/run.md)). The arrow next to it picks where, including **Instant play**, which plays your whole app in place of the board with no build ([Play your app instantly](../test/instant-play.md#instant-play)). **Deploy** publishes a cloud project ([Get ready to publish](../publish/index.md)). In the playground and for guests, **Run** opens Instant play and **Save** takes the place of **Deploy**. |
+| **Run** and **Deploy** | **Run** runs your real app in the editor ([Run your app](../test/run.md)). The arrow next to it opens the **Run on** menu, where you can pick a device (desktop app) or [Instant play](../test/instant-play.md#instant-play), which plays your whole app with no build. **Deploy** publishes a cloud project ([Get ready to publish](../publish/index.md)). In the playground and for guests, **Run** opens Instant play and **Save** replaces **Deploy**. |
 
 ## Sidebar and panels
 
@@ -44,7 +44,7 @@ Click an icon to open its panel, and click it again to close it. You can also pr
 | **Git** | Version history with Git, for people who use it: changes, commits and branches. Not in the playground or for guests. | 5 | [Use Git](../code/git.md) |
 | **Data** | Where your app's data comes from, in three tabs: **Api** for online services (REST APIs) and the requests your app sends them, **Firestore** for Firebase's database, and **Supabase** for your Supabase backend (sign-in, database and storage). It reopens on the tab you used last. | 6 | [Connect data and services](../integrations/index.md) |
 
-In code mode, **Files** (the folder icon) takes the Library's place: second in the strip, and also <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. It shows the whole project. See [Manage project files](../code/files.md). Looking for the Router, where your app's routes live? Open it from a screen's **Route Settings** in **Details** ([Set up routes in the Router panel](../logic/router.md)).
+In code mode, **Files** (the folder icon) takes the Library's place: second in the strip, and also <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. It shows the whole project. See [Manage project files](../code/files.md). The [Router](../logic/router.md) opens from a screen's **Route Settings** in **Details**.
 
 At the bottom of the strip sit **Enter Fullscreen** (web app only; it reads **Exit Fullscreen** while the editor is fullscreen), **?** (**Help**), the bell (**Notifications** from Nowa) and your avatar, which opens the account menu. See [Help, settings and code mode](#help-settings-and-code-mode).
 
@@ -67,9 +67,9 @@ See [Add widgets](../design/add-widgets.md) and [Select, move and resize](../des
 
 ## Details, Variables and the Outline {#details-and-variables}
 
-These three panels are docked on the board: **Details** and **Variables** at the top right, the **Outline** at the top left. A closed panel shows as a small chip, or as a button in the header of an open panel beside it: click it to open the panel. Drag an open panel's inner edge to make it wider.
+These panels are docked on the board: **Details** and **Variables** at the top right, the **Outline** at the top left. Click a closed panel's chip, or its button in an open panel's header, to open it, and drag an open panel's inner edge to widen it.
 
-**Details** is open from the start. It shows the settings of whatever you select: its position and size under **Layout**, then the widget's own settings, such as a text's words or a button's color. With nothing selected, it shows board settings: **Show Grid**, **Board Color** and **Reset**, plus **Language** when your app speaks several languages, so every board shows your app in the one you pick. See [Change widget properties](../design/properties.md).
+**Details** is open from the start. It shows the settings of whatever you select: its position and size under **Layout**, then the widget's own settings, such as a text's words or a button's color. With nothing selected, it shows board settings: **Show Grid**, **Board Color** and **Reset**, plus **Language** for an app in several languages, to show every board in the one you pick. See [Change widget properties](../design/properties.md).
 
 **Variables** is closed until you click it. It lists what the selected screen or component knows and does:
 
@@ -79,7 +79,7 @@ These three panels are docked on the board: **Details** and **Variables** at the
 
 With nothing selected, it shows **Globals**: your app's global states, the data every screen can use. See [Store data in variables](../logic/variables.md) and [Share data across your app](../logic/global-state.md).
 
-The **Outline** is closed at first. It lists every widget on the board in a tree, nested the way they sit inside each other, and opens at the widget you selected. Handy for selecting a small or hidden widget. See [Use the Outline](../design/outline.md).
+The **Outline** lists every widget on the board in a tree, nested the way they sit inside each other, and opens at the widget you selected. Handy for selecting a small or hidden widget. See [Use the Outline](../design/outline.md).
 
 The panels hide when the board area is narrower than 600 px. Widen the window or close the side panel to bring them back.
 
@@ -98,7 +98,7 @@ Logic that Nowa AI builds in **Agent** mode lands in the same events and functio
 From left to right, the status bar shows:
 
 - The project name. Click it to see and copy the project ID.
-- The Nowa version. Point at it to see the Flutter version Nowa runs on, and click it for details about your computer and your project. It turns amber when something needs attention, such as a local project on a computer whose Flutter is missing or older than Nowa's (see [Set up Flutter](./desktop-app.md#setting-up-flutter-sdk)).
+- The Nowa version. Click it for details. It turns amber when something needs attention, such as a missing or old Flutter for a local project (see [Set up Flutter](./desktop-app.md#setting-up-flutter-sdk)).
 - Counts of errors, warnings and info messages. Click them to open the **Console** on **Problems**.
 - The latest log line, or **Ready**. Click it to open the **Console** on **Logs**.
 - Loading progress while files load, and the Git branch with its ahead and behind counts, for projects with Git version history (new projects have it from the start).
@@ -114,8 +114,8 @@ From left to right, the status bar shows:
 
 ## Help, settings and code mode
 
-- **Help:** **?** at the bottom of the sidebar opens **Docs**, **Talk to an expert**, **Support** and **Shortcuts** (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>.</kbd>, a cheat sheet of every key). **Support** opens the support panel, where you can **Report an issue** or **Chat with support**, and a badge on **?** counts the replies you haven't read. If you're stuck, the Nowa team is a click away. See [Get help](../account/help.md).
-- **Settings:** your avatar at the bottom of the sidebar opens the account menu, with your name and plan. **Project settings** (or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>) opens your project's settings in a popup, with **General** pages such as **Project Details** and **Constants**, and **Integrations** pages. **Account settings** holds your account, plan and editor settings, and **Log out** signs you out. Not signed in, in the playground? A gear (**Settings**) stands in for the avatar. See [Project settings](../account/project-settings.md) and [Account settings](../account/account-settings.md).
+- **Help:** **?** at the bottom of the sidebar opens **Docs**, **Talk to an expert**, **Support** and **Shortcuts** (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>.</kbd>, a cheat sheet of every key). **Support** opens the support panel, where you can **Report an issue** or **Chat with support**. If you're stuck, the Nowa team is a click away. See [Get help](../account/help.md).
+- **Settings:** your avatar at the bottom of the sidebar opens the account menu (signed out, a gear opens project settings instead). **Project settings** (or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>) opens your project's settings in a popup, with **General** pages such as **Project Details** and **Constants**, and **Integrations** pages. **Account settings** holds your account, plan and editor settings, and **Log out** signs you out. See [Project settings](../account/project-settings.md) and [Account settings](../account/account-settings.md).
 - **Code mode:** `<>` switches to a code editor. The **Files** panel opens with the whole project tree in place of the Library, and each file you open gets a tab. Click **Back** at the top left to return to the board. It's there for you or a developer who wants to see the code, and you can build a whole app without it.
 
 ## The welcome tour {#welcome-tour}

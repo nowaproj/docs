@@ -168,7 +168,7 @@ Say your app has an "Ask a question" screen that sends what someone types to an 
 8. Click **Play** on the screen, type a question and tap the button. The reply opens in a dialog.
 
 :::tip[Or ask Nowa AI]
-In **Agent** mode, Nowa AI tries the real request first and reads the answer, so the code and model it writes fit the data you'll get. Try: "Show the items from https://api.example.com/items in a list on the home screen." Pasting a cURL command (the one-line example request many API docs show) helps too. Nowa AI can only call APIs on the public internet, and it writes the request into your code, not into the **Api** tab. To have a request there, [import its cURL command](./import.md#add-one-request-from-a-curl-command).
+In **Agent** mode, Nowa AI tries the real request first and reads the answer, so the code and model it writes fit the data you'll get. Try: "Show the items from https://api.example.com/items in a list on the home screen." Pasting a cURL command (the one-line example request many API docs show) helps too. Nowa AI can only try APIs on the public internet, and it writes the request into your code, not into the **Api** tab. To have a request there, [import its cURL command](./import.md#add-one-request-from-a-curl-command).
 :::
 
 ## Next steps

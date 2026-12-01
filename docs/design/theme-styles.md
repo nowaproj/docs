@@ -42,10 +42,10 @@ In an older project, a color made transparent the old way shows the note "withOp
 ## Use a theme text style
 
 1. Select a Text widget and find **Style** in **Details**. The button shows the style in use, such as `bodyMedium`, the default for text.
-2. Click the button and choose a style in **Text Styles**, for example `headlineSmall` for a screen's heading. See [what each style is for](themes.md#edit-text-styles).
-3. To change the style for the whole app, hover it in the list and click **Edit**. You're editing the active theme, so every text that uses the style changes too.
+2. Click the button. The **Text style** picker draws every style as it looks, and you can type your own words in the box at the top to try them. Pick one, for example **Headline Small** for a screen's heading. See [what each style is for](themes.md#edit-text-styles).
+3. To change a style for the whole app, hover it in the list and click the pencil (**Edit in the theme**). The **Themes** panel opens, where you edit the style, and every text that uses it changes too.
 
-If your theme extensions have text styles, **Text Styles** lists them first, each extension's styles under a header with its name, and puts a **Material** header over the standard styles. Without extension text styles there are no headers. Extension styles have no **Edit** button here either.
+If your theme extensions have text styles, the picker has one tab per extension, named after it, and a last tab, **Material**, for the standard styles. Without extension text styles there are no tabs.
 
 Sometimes one text needs to differ a little, such as a crossed-out old price next to a sale price. To change only part of a style on one text, click **Style** (the property's name) and choose **CopyWith**, which copies the theme style so you can change parts of it. Then change the fields that appear, for example click the strikethrough button under **Decoration**.
 
@@ -55,7 +55,7 @@ To cut the text loose from the theme, click the **x** on the style button. The s
 
 ## Connect buttons to the theme
 
-A new **Button** or **Icon Button** already follows the theme: its **Button Style** shows **Button Theme** or **Icon Button Theme**. You change those styles once, in the theme under **Widgets** → **Buttons**, and every connected button follows. See [Create and edit themes](themes.md#style-text-fields-and-buttons).
+A new **Button** or **Icon Button** already follows the theme: its **Button Style** shows **Button Theme** or **Icon Button Theme**. You change those styles once, in the theme under **Widgets** → **Buttons** (**Elevated Button** for a Button, **Icon Button** for an Icon Button), and every connected button follows. See [Create and edit themes](themes.md#style-text-fields-and-buttons).
 
 - To give one button its own look, such as a red Delete button, click the **x** on **Button Style**, then set **Background Color**, **Foreground Color**, **Shadow Color**, **Elevation**, **Side** and **Radius**.
 - To go back, click **Button Style** (it now reads **Connect...**) and choose **Default theme** in **Connect to Theme**.

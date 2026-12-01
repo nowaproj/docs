@@ -23,7 +23,7 @@ results another way:
    an Android emulator or a phone (see [Run on a device or emulator](../test/devices.md)). Skip **Windows** in the
    **Run on** menu: Nowa connects Firebase for web, Android, iOS and macOS, not for Windows or Linux apps.
 
-You can also try a query out another way:
+You can also test a query outside the Windows app:
 
 - **In the Firebase console.** Open your Firebase project, go to **Databases & Storage** → **Firestore** → **Data**
   and click the **Query builder** tab. Choose **Collection** and type the collection's name, click **Add to query**

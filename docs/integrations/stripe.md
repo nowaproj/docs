@@ -125,7 +125,7 @@ To double-check, open your Supabase dashboard and confirm that the tables, the f
 
 ![Supabase dashboard listing the nowa_stripe_one_time_payments and nowa_stripe_consumable_payments tables created by Deploy Configuration](/img/docs/integrations/stripe-supabase-tables.png)
 
-After any change, such as a new purchase type or a different table, click **Deploy Configuration** again. Nowa keeps your existing payment tables and the payments in them.
+After any change, such as a new purchase type or a different table, click **Deploy Configuration** again. Do the same if you set up Stripe a while ago, so your project gets the latest payment code. Nowa keeps your existing payment tables and the payments in them.
 
 ![The lower half of the Stripe page in Settings with Supabase connected. Under 3. Business Table the products table is picked, and under 4. Map Fields ID Field is id, Amount Field is price and Currency is From Column with Currency Column currency (all highlighted). Below them is the Deploy Configuration button, now enabled.](/img/docs/integrations/integrations-stripe-2.png)
 

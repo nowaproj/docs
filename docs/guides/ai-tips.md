@@ -78,7 +78,7 @@ See [Connect Figma and Supabase to Nowa AI](../ai/connectors.md).
 
 ## Review what the agent did
 
-- Read the steps in the conversation. When Nowa AI is done, one line sums up what it changed: click it to list every step, and click **Open** next to a change to jump to that screen or file. You don't have to read any code.
+- Read the steps in the conversation. Nowa AI's work shows as short lines that sum up what it did: click one to list every step, and click **Open** next to a change to jump to that screen or file. You don't have to read any code.
 - Check the board, click **Play**, and open the logic in **Circuit** if the request touched behavior.
 - When **Constants updated** appears, click **Open Constants** and check the values. See [Keep secrets out of your app](data-and-state-tips.md#keep-secrets-out-of-your-app).
 - Ask in **Agent** mode: "Check my project for problems and fix them." For a bug in the running app, **Run** it first, so Nowa AI has logs (the messages your app writes as it runs) to read.

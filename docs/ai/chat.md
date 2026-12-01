@@ -26,7 +26,7 @@ Click a chip to fill the chat field with a complete prompt, for example "Fix all
 
 ## Stop a request
 
-If you see Nowa AI heading the wrong way, stop it rather than waiting. Click the red stop button, which sits where **Send** was. Its tooltip is **Abort**, and it changes to **Cancelling...** while Nowa AI stops. The reply then says what was cut short, such as "Stopped while building the Login screen", and ends with "You stopped this response."
+If you see Nowa AI heading the wrong way, stop it rather than waiting. Click the red stop button, which sits where **Send** was. Its tooltip is **Abort**, and it changes to **Cancelling...** while Nowa AI stops. The reply then ends with what was cut short, such as "Stopped while building the Login screen", or with "You stopped this response."
 
 Changes made before you stopped stay in your project. To undo them, see [Undo AI changes and reopen chats](undo-and-history.md).
 
@@ -42,13 +42,13 @@ You can start something new without waiting. Click **+** (**New chat**) at the t
 
 You don't need to follow every line, but the conversation tells you exactly what Nowa AI did, which helps when you want to check a result or undo it.
 
-While Nowa AI works, one line under your message says what it's doing right now, such as "Looking at the Home page…", and after a while how long it has been at it. When it's done, the line sums up what it did, like "Built the Login screen and updated the Home page", and its reply follows.
+While Nowa AI works, a line under your message says what it's doing right now, such as "Looking at the Home page…", and after a while how long it has been at it. When it's done, the line sums up what it did, like "Built the Login screen and updated the Home page", and its reply follows.
 
 <video controls playsInline preload="metadata" width="100%">
   <source src="/videos/whats-new/3.15.0-ai-activity-line.mp4" type="video/mp4" />
 </video>
 
-- **Steps**: click the line to list every step, such as reading a file, building a screen, adding a package or downloading a font, with Nowa AI's thinking in between. On a step that changed a file, screen or component, click **Open** to open it. A long list starts with **Show N earlier steps**.
+- **Steps**: click the line to list every step, such as reading a file, building a screen, adding a package or downloading a font, with Nowa AI's thinking in between. On a step that changed a file, screen or component, click its **Open** icon to open it. A long list starts with **Show N earlier steps**.
 - **Warnings**: a warning icon on the line means a change in it didn't work, so check it or ask again. A step that failed and then worked on a later try doesn't count.
 - **Tasks**, **Questions** and plans: see [Design, Plan and Agent modes](modes.md).
 - Connector steps, which read "Using" followed by the action's name, and **Approval Required** cards: see [Connect Figma and Supabase to Nowa AI](connectors.md#approve-what-a-connector-does).

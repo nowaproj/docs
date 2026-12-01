@@ -111,7 +111,7 @@ Click ⋮ on a project card or row.
 
 If a local project's folder was moved, renamed or deleted, opening it shows **Project not found** and the old location. Point Nowa at the folder's new place and you're back where you left off:
 
-- Click **Locate folder** and pick the project's folder. If the folder you pick isn't a Flutter project, Nowa says "Chosen folder is not a nowa project or a flutter project".
+- Click **Locate folder** and pick the project's folder. If the folder you pick isn't a Flutter project, Nowa says "Exception: Chosen folder is not a nowa project or a flutter project".
 - If Nowa found a matching folder next to the old one, click its button, such as **Use my_app**.
 
 **Remove from projects** drops the project from your list, and **Back to dashboard** leaves it for now. A cloud project shows **Try again** instead. [Work with local projects](../code/local-projects.md) covers this screen in full.

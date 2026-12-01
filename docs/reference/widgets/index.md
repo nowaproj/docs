@@ -9,10 +9,10 @@ Nowa comes with 45 ready-made widgets, from a plain **Container** to a Google ma
 ## Find a widget in the Library {#find-a-widget-in-the-picker}
 
 - Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd> with a board open, or click **Widget** in the toolbar. The [Library](../../design/library.md) opens with its search ready. Type part of a name, check the highlighted result and press <kbd>Enter</kbd>. [Add widgets](../../design/add-widgets.md) has the full steps, including drag and drop.
-- The widgets on this page are under **Built-in**, in groups such as **Basic**, **Buttons** and **Layout**, and the tables below use the same groups. Your own screens and components are under **Project**. **Filter** limits the list to one kind of thing. Its default, **Widgets**, shows screens, components and widgets.
+- To browse them, click **Show packages** (the box icon next to the **Widgets** and **All** chips) and open **Flutter**. The widgets on this page are there, in groups such as **Basic**, **Buttons** and **Layout**, the same groups as the tables below. Your own screens and components are in the Library's default view.
 - Missing a widget? The Library has no request link. Open the widget picker dialog instead (select an empty container and click **+**, for example), click **Request a Widget** in its search bar, describe it and click **Submit Request**.
 
-Nine widgets need a package, a ready-made add-on that gives your app an extra ability: SVG, Swipeable Stack, YouTube Player, Lottie, Rive, Pin Code Field, Admob Banner, Google Maps and RevenueCat Paywall. If your project doesn't have the package yet, Nowa opens **Add Missing Dependencies** when you add one with <kbd>Enter</kbd> or **Insert**. Click **Add** and Nowa installs the package and places the widget. See [Add a widget that needs a package](../../design/add-widgets.md#add-a-widget-that-needs-a-package). The Html widget and the dots of a Page View need one too, but Nowa doesn't ask: their rows below say what to do.
+Many widgets need a package, a ready-made add-on that gives your app an extra ability: their rows below say so. If your project doesn't have the package yet, Nowa opens **Add Missing Dependencies** when you add one with <kbd>Enter</kbd> or **Insert**. Click **Add** and Nowa installs the package and places the widget. See [Add a widget that needs a package](../../design/add-widgets.md#add-a-widget-that-needs-a-package). The dots of a Page View need one too, but Nowa doesn't ask: their row below says what to do.
 
 ![The widget picker dialog with svg typed in the search box, with the Request a Widget link and the All, BuiltIn and Components chips. The SVG row is selected, and its preview card shows a sample image, the description, the Dependencies list with flutter_svg (highlighted) and the Open Documentation link.](/img/docs/reference/reference-widgets-1.png)
 
@@ -84,8 +84,8 @@ A new text grows with its words: its size in **Layout** is **Auto**. To draw a b
 
 | Widget | What it does | Good to know |
 |---|---|---|
-| <Anchor id="video-player" />[**Video Player**](./media.md) | Plays a video from a web address or from a file you upload, with player controls. | Use **Pick Video** on the **Asset** tab for a file. The board shows a placeholder, not the video. |
-| <Anchor id="youtube-player" />[**YouTube Player**](./media.md) | Plays a YouTube video inside your app. | Needs a package. Type the video's ID in **Initial Video Id**. The board shows the video's thumbnail and title. |
+| <Anchor id="video-player" />[**Video Player**](./media.md) | Plays a video from a web address or from a file you upload, with player controls. | Needs a package. Use **Pick Video** on the **Asset** tab for a file. The board shows a placeholder, not the video. |
+| <Anchor id="youtube-player" />[**YouTube Player**](./media.md) | Plays a YouTube video inside your app. | Needs a package. Type the video's ID in **Video Id**. The board shows the video's thumbnail and title. |
 
 ## Animations
 
@@ -128,12 +128,12 @@ A new text grows with its words: its size in **Layout** is **Auto**. To draw a b
 
 | Widget | What it does | Good to know |
 |---|---|---|
-| <Anchor id="admob-banner" />[**Admob Banner**](../../integrations/admob.md) | A banner ad, so your app can earn money from ads. | Needs a package and your App IDs in **Settings** (**AdMob**, under **Integrations**). Test ads are on by default. |
-| <Anchor id="webview" />[**Web View**](./media.md) | A web page inside your app. | Nowa adds `https://` if you leave it out. The board shows a placeholder: run your app to see the page. |
-| <Anchor id="html" />[**Html**](./media.md) | Formatted text written in HTML, such as an article from your blog. | Type or paste your HTML in **Data**. Needs a package, which you add with one click: see [Show HTML](./media.md#html). |
-| <Anchor id="markdown" />[**Markdown**](./media.md) | Formatted text written in Markdown. | Type or paste your Markdown in **Data**. People can select the text unless you turn **Selectable** off. |
-| <Anchor id="google-maps" />[**Google Maps**](../../integrations/google-maps.md) | An interactive map with markers, polygons and custom styling. | Needs a package and your Google API keys (codes that let your app use Google's maps) in **Settings** (**Google Maps**, under **Integrations**). The board shows a placeholder: run your app to see the map. |
-| <Anchor id="revenuecat-paywall" />[**RevenueCat Paywall**](../../integrations/revenuecat.md) | A ready-made paywall screen for in-app purchases and subscriptions. | Needs packages and your RevenueCat keys in **Settings** (**RevenueCat**, under **Integrations**). The board shows a placeholder. |
+| <Anchor id="admob-banner" />[**Admob Banner**](../../integrations/admob.md) | A banner ad, so your app can earn money from ads. | Needs a package and your App IDs in **Project settings** (**AdMob**, under **Integrations**). Test ads are on by default. |
+| <Anchor id="webview" />[**Web View**](./media.md) | A web page inside your app. | Needs a package. Nowa adds `https://` if you leave it out. The board shows a placeholder: run your app to see the page. |
+| <Anchor id="html" />[**Html**](./media.md) | Formatted text written in HTML, such as an article from your blog. | Needs a package. Type or paste your HTML in its **Html** field. |
+| <Anchor id="markdown" />[**Markdown**](./media.md) | Formatted text written in Markdown. | Needs a package. Type or paste your Markdown in **Data**. |
+| <Anchor id="google-maps" />[**Google Maps**](../../integrations/google-maps.md) | An interactive map with markers, polygons and custom styling. | Needs a package and your Google API keys (codes that let your app use Google's maps) in **Project settings** (**Google Maps**, under **Integrations**). The board shows a placeholder: run your app to see the map. |
+| <Anchor id="revenuecat-paywall" />[**RevenueCat Paywall**](../../integrations/revenuecat.md) | A ready-made paywall screen for in-app purchases and subscriptions. | Needs packages and your RevenueCat keys in **Project settings** (**RevenueCat**, under **Integrations**). The board shows a placeholder. |
 
 :::tip Or ask Nowa AI
 Not sure which widget you need? Try "Add a card with a photo, a title and a Buy button." Nowa AI picks the widgets for you, and you can still adjust them on the board.

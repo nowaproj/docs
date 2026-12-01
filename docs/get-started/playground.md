@@ -16,7 +16,7 @@ Curious what building with Nowa feels like? The playground is the full Nowa edit
 
 You can design on the board, change widgets in **Details**, edit themes, **Play** a screen, try your whole app with **Run**, which opens [Instant play](../test/instant-play.md#instant-play), and even edit code. Nowa AI needs an account, though: when you send your first message, Nowa asks you to sign in or create one. You don't need to save the app first.
 
-A few other things also wait for your account: running the real app in the editor or on a device, sharing a link to your app, **Deploy**, the **Git** panel, the **Deployment**, **Permissions** and **Git** pages in project settings, the **Sharing** section of **Project Details**, **Restore Checkpoint** for Nowa AI, and the full code check that looks for errors across your whole app (in the playground, **Problems** says "Sign in and save your project to run a code check."). They all come back as soon as you save the app to your account.
+A few other things also wait for your account: running the real app in the editor or on a device, sharing a link to your app, **Deploy**, the **Git** panel, the **Deployment**, **Permissions** and **Git** pages in project settings, the **Sharing** section of **Project Details**, **Restore Checkpoint** for Nowa AI, and the full code check that looks for errors across your whole app (**Problems** asks you to sign in and save first). They all come back as soon as you save the app to your account.
 
 ## Pick a starting point
 

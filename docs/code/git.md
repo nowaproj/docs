@@ -39,10 +39,10 @@ New projects start with a repository and an **Initial commit**, so there's nothi
 
 ## Commit your changes
 
-Everything you change, on the board, in **Details** or with Nowa AI, ends up in your project's files, and the changed files are listed under **Changes**. Each one shows what happened to it: **A** (green) added, **M** (blue) modified, **D** (red) deleted or **R** renamed. Files you stage move to **Staged Changes**. Unsaved edits show above the list, such as "2 files not saved": click it to save them.
+Everything you change, on the board, in **Details** or with Nowa AI, ends up in your project's files, and the changed files are listed under **Changes**. Each one shows what happened to it: **A** (green) added, **M** (blue) modified, **D** (red) deleted or **R** renamed. Files you stage move to **Staged Changes**.
 
 1. Type a **Commit message** that says what you changed, such as "Add the booking screen". You'll be glad of it when you scroll back through the history.
-2. Click the button under the box. It reads **Commit All** and commits every change. Once you stage files, it reads **Commit Staged** and commits only those. With unsaved edits, it reads **Save & Commit All** or **Save & Commit Staged** and saves them first, so nothing is left out.
+2. Click the button under the box. It reads **Commit All** and commits every change. Once you stage files, it reads **Commit Staged** and commits only those. With unsaved edits ("2 files not saved" above the list), it reads **Save & Commit All** or **Save & Commit Staged** and saves them first.
 3. Wait for "Committed successfully."
 
 A commit stays in your project until you push it, so nothing reaches GitHub yet. When you're ready to share, see [Sync with GitHub](#sync-with-github). Commit often, for example each time a screen or a fix works: small commits are easier to read and easier to undo.
@@ -54,41 +54,41 @@ To pick files in a dialog, hover the branch row, click **...** and choose **Comm
 Commits carry a name and an email, and new projects use your account's. A local project uses the identity in its repository or in Git on your computer. When a project has none, Nowa asks for it as you commit ("You need to set your identity first"), or you can [set your identity](github.md#set-your-git-identity) ahead of time.
 
 :::tip
-Rather ask? In **Agent** mode, Nowa AI can use Git for you: try "commit my changes", "show my last 3 commits" or "revert my last commit". Discarding changes, deleting branches, and pushing or pulling stay with you, in the **Git** panel.
+Rather ask? In **Agent** mode, Nowa AI can use Git for you: try "commit my changes" or "revert my last commit". Discarding changes, deleting branches, pushing and pulling stay with you, in the **Git** panel.
 :::
 
 ## Review or discard changes
 
-- **Review.** Click a changed file to open its diff, a view of the lines that changed, in a tab. **Previous change** and **Next change** step through the edits, and a badge shows whether you're viewing the **Staged** or **Unstaged** version. To open the file itself, hover it and click **Open file**.
+- **Review.** Click a changed file to open its diff, a view of the lines that changed, in a tab. **Previous change** and **Next change** step through the edits, and a badge shows whether you're viewing the **Staged** or **Unstaged** version.
 - **Discard.** Hover a file and click **Discard file changes**, or hover **Changes** (or **Staged Changes**) and click **Discard all changes**. Confirm with **Continue**.
 
 :::warning
 Discarding puts your files back to the last commit and deletes files you added since. You can't undo it.
 :::
 
-The [Update for Flutter 3.50.1](packages.md) leaves its changes here for you to review, after committing yours. To undo the update, hover **Changes** and click **Discard all changes**.
+The [Update for Flutter 3.50.1](packages.md#flutter-update) leaves its changes here for you to review: **Discard all changes** undoes it.
 
 ## Sync with GitHub
 
 Committing saves your work in your project. Syncing shares it: your commits go up to GitHub, and anything new on GitHub comes down. When there's nothing left to commit, the button under the commit box reads **Sync**. Arrows show how many commits you'll push (↑) and pull (↓).
 
-- **Sync** saves your edits, pulls, then pushes, and shows "Sync complete".
+- **Sync** pulls first, then pushes, and shows "Sync complete".
 - **Publish Branch** takes its place for a branch that isn't on the remote yet, and pushes it.
 - **Push** and **Pull** in the **...** menu do one half each.
 
-The status bar can sync too: once your branch is on the remote, click the sync icon next to its name, which shows the same arrows.
+The sync icon next to the branch name in the status bar does the same, once the branch is on the remote.
 
 Once synced, your commits show on GitHub with the name and email of your [Git identity](github.md#set-your-git-identity).
 
 With no remote yet, **Publish Branch** and **Sync** open **Manage Remotes** so you can [create or connect a repository](github.md#connect-a-repository), while **Push** and **Pull** report "No remote repository found".
 
-Nowa checks the remote for new commits at most every five minutes, when you pull or push, and when you click **Fetch** on the branch row at the top of the panel. If you see "You need to provide authentication for this action" or "You need to add your credentials to access the remote repository", Nowa can't sign in to GitHub yet: connect your account, or add an access token (a password-like code you create on GitHub), as [Connect GitHub](github.md) explains.
+Nowa checks the remote for new commits at most every five minutes, when you pull or push, and when you click **Fetch** on the branch row. If you see "You need to provide authentication for this action" or "You need to add your credentials to access the remote repository", Nowa can't sign in to GitHub yet: connect your account, or add an access token (a password-like code you create on GitHub), as [Connect GitHub](github.md) explains.
 
-If a **Pull** brings in changes that clash with yours, **Resolve Conflicts** opens. After a clash during **Sync**, the files appear under **Conflicts** instead; see [Resolve conflicts](#resolve-conflicts). In a local project, a pull that would overwrite uncommitted changes stops instead and asks you to commit them first.
+If a **Pull** brings in changes that clash with yours, **Resolve Conflicts** opens. After a clash during **Sync**, the files appear under **Conflicts** instead; see [Resolve conflicts](#resolve-conflicts). In a local project, a pull that would overwrite uncommitted changes stops and asks you to commit first.
 
 ## Work with branches
 
-A branch keeps one piece of work apart from the rest. Create one for each feature or fix, such as `booking-screen`, and your main branch keeps the working version of your app while you experiment. When the feature is ready, merge it back. Switching branches updates your files, so the board shows that branch's version of your app. A switch, pull or merge that changes more than 50 Dart files, or Nowa's project settings, reloads the project once instead, with a message such as "Switched to booking-screen, reloading project".
+A branch keeps one piece of work apart from the rest. Create one for each feature or fix, such as `booking-screen`, and your main branch keeps the working version of your app while you experiment. When the feature is ready, merge it back. Switching branches updates your files, so the board shows that branch's version of your app. When a switch, pull or merge changes more than 50 Dart files or Nowa's project settings, Nowa reloads the whole project instead ("Switched to booking-screen, reloading project").
 
 Click the branch name at the top of the panel. The menu opens below it, with a **Search branches** field. It lists your branches under **Local** and the remote branches you don't have locally yet under **Remote**, the most recently committed to first, with how long ago (such as `2d`). A check mark marks the current branch.
 
@@ -108,7 +108,7 @@ In a local project you can also switch branches in another tool, such as VS Code
 
 ## Resolve conflicts
 
-A conflict happens when both sides changed the same lines of a file. After a **Pull**, a merge or **Bring my changes**, **Resolve Conflicts** opens by itself and shows one file at a time. Two read-only panes hold the whole file, so you can compare before you choose: **Local** is your version (after **Bring my changes**, your own changes) and **Remote** is the one coming in.
+A conflict happens when both sides changed the same lines of a file. After a **Pull**, a merge or **Bring my changes**, **Resolve Conflicts** opens by itself and shows one file at a time. Two read-only panes hold the whole file, so you can compare before you choose: **Local** is your version and **Remote** is the one coming in.
 
 1. Read both panes, then click **Accept Local** or **Accept Remote** to keep that version. You choose per file, not per line.
 2. Repeat for each file. Nowa stages the resolved files.

@@ -30,10 +30,6 @@ A layout adapts when each part knows how to react to more or less space. A sign-
 
 This takes a minute and shows the idea in action.
 
-:::note
-On the starter app's home screen, step 1 can turn the screen gray and show a "Canvas error" in the status bar. You can still make widgets stretch without changing the group: keep the **Stack**, select each widget and choose **Left and right** in its constraints under **Layout** (see [Place widgets in a stack](layout.md#place-widgets-in-a-stack)). Then do step 3.
-:::
-
 1. Click the screen's title. In **Details**, find the **Group** section and click the down arrow. The screen's main group becomes a **Column**, with your widgets in the same order and the space between them kept as the **Gap**.
 2. Select a text field, a card or a button. Under **Layout**, set **W** to **Expand** so it fills the width. Repeat for other widgets that should stretch, and leave small things, such as icons, alone.
 3. Click the screen's title and set **Size** to **1920x1080**, then to a phone preset such as **iPhone 12**. The stretched widgets follow the width of the screen, while the rest keep their size.
@@ -69,7 +65,9 @@ Hover a screen's title and click **Play** to tap and scroll at its current size.
 
 **Full Screen** in the same toolbar opens a bigger view with a **Device** panel. See [Share your app](../test/share.md#what-people-see-in-a-preview).
 
-**In the real app.** **Run** shows your compiled app in a phone frame. **Phone** / **Tablet** switches frames and **Fullscreen** drops the frame. See [Run your app](../test/run.md) and [Run on a device or emulator](../test/devices.md).
+**In Instant play.** Choose **Instant play** in the **Run on** menu (the arrow next to **Run**) to play your whole app in place of the board, without a build. The frame button at the left of the top bar switches between **Phone**, **Tablet**, **Desktop** and **Full screen**. See [Play your app on the board](../test/instant-play.md).
+
+**In the real app.** **Run** shows your compiled app in a phone frame. The same frame button switches to **Tablet**, or to **Full screen**, which drops the frame. See [Run your app](../test/run.md) and [Run on a device or emulator](../test/devices.md).
 
 ## Design with realistic content
 

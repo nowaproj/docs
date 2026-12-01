@@ -49,8 +49,6 @@ The test runs on your real Supabase project, so what you see here is what your u
 5. Test your other functions. They run as this user, the way they will in your app.
 6. When you're done, run `signOut` to go back to **Not signed in**.
 
-![The editor after testing signIn: in the Supabase panel, Authentication reads Testing as: docs.tester@example.com (highlighted) and signIn is selected. The bottom panel Testing signIn shows the result on the left and, on the right, Testing values with Email and Password (blurred) and the Run button (highlighted), with Edit Code below.](/img/docs/integrations/integrations-supabase-auth-1.png)
-
 Every `signUp` creates a real user. You can delete test users later under **Authentication** → **Users**. If your project asks new users to confirm their email, click the link in the confirmation email before `signIn` works (see [Decide whether new users confirm their email](#confirm-email)).
 
 Sign in before you test queries on tables that use Row Level Security (RLS), the rules that decide which rows each user can see. Signed out, such a query can come back empty or with an **RLS Policy Error**. See [Read and write Supabase data](database.md#test-a-function).

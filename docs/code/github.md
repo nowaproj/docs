@@ -22,7 +22,7 @@ GitHub is a website that keeps Git repositories online. A repository is your pro
 
 ![The Git Settings page of the settings window, opened from Git under Editor Settings: GitHub Integration is connected (highlighted), with the GitHub avatar and username (blurred), 1 repositories connected and a Manage button. Below it, Legacy Remote Credentials with a Documentation link reads When GitHub Integration is enabled, legacy remote credentials are not used.](/img/docs/code/code-github-1.png)
 
-Your apps live in more than one account, such as your own and your organization's? Click **Add account** and approve Nowa for the other one on GitHub. Each account gets its own row, such as "Organization · 12 repositories", and you can use the repositories of each. New repositories you create from Nowa go to your personal account.
+Your apps live in more than one account, such as your own and your organization's? Click **Add account** and approve Nowa for the other one on GitHub. Each account gets its own row, such as "Organization · 12 repositories", and you can use the repositories of each.
 
 Nowa only sees the repositories you allowed, so a repository you left out won't show up in its lists. To change the choice, click **Manage** next to the account. It opens GitHub, where you pick the repositories under **Repository access** and click **Save**.
 
@@ -123,7 +123,7 @@ The token route isn't tied to GitHub: **Repository URL** takes any `http://` or 
 Git for a local project runs on your computer, so Nowa signs in from your computer too.
 
 - **HTTPS remotes.** Nowa uses GitHub Integration if it's connected. Otherwise it uses **External Local Credentials** in the Git settings: click **+** beside the heading and, on the **Access Token** tab, add a **Username** and **Access Token**, such as the token you [created above](#create-a-token-on-github). Nowa says "No credentials found" until you do.
-- **SSH remotes.** For a remote such as `git@github.com:you/app.git` or `ssh://...`, Nowa never sends a token. It tries the keys in your ssh-agent first, then the keys you added, then `id_ed25519` and `id_rsa` in the `.ssh` folder of your home folder (found through `HOME`, or `USERPROFILE` on Windows), each with its matching `.pub` file. To add another key, or one protected by a passphrase, click **+**, open the **SSH Key** tab, fill in **Username** (usually `git`), **Public Key Path**, **Private Key Path** and any **Passphrase**, and click **Add Credentials**.
+- **SSH remotes.** For a remote such as `git@github.com:you/app.git` or `ssh://...`, Nowa never sends a token. It tries the keys in your ssh-agent first, then the keys you added, then `id_ed25519` and `id_rsa` in the `.ssh` folder of your home folder, each with its matching `.pub` file. To add another key, or one protected by a passphrase, click **+**, open the **SSH Key** tab, fill in **Username** (usually `git`), **Public Key Path**, **Private Key Path** and any **Passphrase**, and click **Add Credentials**.
 
 ## Fix connection problems
 

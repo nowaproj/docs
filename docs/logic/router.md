@@ -2,7 +2,7 @@
 title: Set up routes in the Router panel
 description: Add and arrange your app's routes, choose the screen that opens first, and send signed-out people to a login screen with redirect logic.
 sidebar_label: Routes and the Router panel
-keywords: [Router panel, Router Settings, routes, route, Add Route, Add Sub-Route, Router Configuration, Initial Location, Redirect Logic, "Remove # in URLs", Enable GoRouter, New Router System, migrate to GoRouter, first screen, start screen, home screen, login screen, signed in, stay signed in, protect a screen, login redirect, splash screen, launch screen, redirect, route guard, isUserSignedIn, currentSession]
+keywords: [Router panel, Router Settings, routes, route, Add Route, Add sub-route, Router Configuration, Initial Location, Redirect Logic, "Remove # in URLs", Enable GoRouter, New Router System, migrate to GoRouter, first screen, start screen, home screen, login screen, signed in, stay signed in, protect a screen, login redirect, splash screen, launch screen, redirect, route guard, isUserSignedIn, currentSession]
 ---
 
 The Router panel is the map of your app: it lists every route, the path that opens each screen. Here you add and arrange routes, choose which screen opens first, and send people somewhere else when a screen shouldn't open for them yet, such as the home screen before they've signed in.
@@ -18,7 +18,7 @@ Select any screen by clicking its title on the board. In **Details**, click the 
 In the **Routes** list:
 
 - Click **+** (**Add Route**) and choose **Route** to add a route. Select the new `/` route, then set its **Path** and pick its screen from the name next to **Screen**.
-- Hover a route and click **+** (**Add sub-route**) to nest a route inside it, such as a recipe's detail route inside the recipe list's route. To move a route, drag it onto another route to nest it, or onto a route's top edge to place it at that route's level. A moved route goes to the end of its new list.
+- Hover a route, click **+** (**Add sub-route**) and choose **Route** to nest a route inside it, such as a recipe's detail route inside the recipe list's route. To move a route, drag it onto another route to nest it, or onto a route's top edge to place it at that route's level. A moved route goes to the end of its new list.
 - Right-click a route and choose **Delete route**. A **Remove Route** dialog warns that the route's child routes go too.
 
 ## Edit a route
@@ -90,7 +90,7 @@ Nowa lists route problems, such as two routes with the same path, a route withou
 
 ## Older projects that use the Navigator {#switch-an-older-project-to-gorouter}
 
-Older projects use Flutter's Navigator instead of GoRouter. Their screens have no **Route Settings** and there's no Router panel: you open a screen by picking it in a **Navigator** node, as in [Use the Navigator](./navigation.md#use-the-navigator). Nowa doesn't switch an existing project to GoRouter, so deep links, real web addresses with a working back button and redirects such as a login check need a GoRouter project, like every new one.
+Older projects, and one saved from the **Simple app** [playground](../get-started/playground.md), use Flutter's Navigator instead of GoRouter. Their screens have no **Route Settings** and there's no Router panel: you open a screen by picking it in a **Navigator** node, as in [Use the Navigator](./navigation.md#use-the-navigator). Nowa has no option to switch an existing project to GoRouter, so deep links, real web addresses with a working back button and redirects such as a login check need a GoRouter project, such as any project you create from the dashboard.
 
 ## Next steps
 

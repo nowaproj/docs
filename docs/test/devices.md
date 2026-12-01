@@ -90,7 +90,7 @@ Your own phone shows your app as your users will see it. Android asks you to fli
 4. When the phone asks whether to allow debugging from this computer, accept. Until you do, Nowa can't see the phone.
 5. In Nowa, open the **Run on** menu. Your phone shows under **Devices**. Click it, and Nowa installs your app on the phone and opens it.
 
-If your project's Android build settings are older than Flutter needs, Nowa asks first, in **Your Android files need updating**. Click **Update** to bring them up to date, or **Cancel** to stop the run without changing anything. The same goes for an Android emulator.
+If your project's Android build settings are too old for Flutter, Nowa asks first, on a phone or an emulator: **Your Android files need updating**. Click **Update** to bring them up to date, or **Cancel** to stop the run without changing anything.
 
 On Windows, a phone that doesn't show up may need its maker's USB driver: see Android's [Install OEM USB drivers](https://developer.android.com/studio/run/oem-usb). Android's [Run apps on a hardware device](https://developer.android.com/studio/run/device) has more help.
 
@@ -131,9 +131,9 @@ To change your Flutter setup later, open **Local setup** in your account setting
 
 <Badge type="local" />
 
-This one is for people who work with code. If your app needs extra `flutter run` arguments when it starts on a device, such as `--dart-define-from-file=env/dev.json`, click **Run settings** at the bottom of the **Run on** menu. It opens the **Run** page of your project settings.
+This one is for people who work with code. If your app needs extra `flutter run` arguments on a device, such as `--dart-define-from-file=env/dev.json`, click **Run settings** at the bottom of the **Run on** menu. On the **Run** page of your project settings, type one argument per line. Each one gets a switch to turn it on or off, and the list stays on your computer, out of Git.
 
-Type one argument per line in the field, and use the switch next to each one to turn it on or off. The list stays on your computer: Git leaves it out. Hover the device's **Run** button to see what it runs with. If you change the arguments while the app runs, the **Hot restart** button turns red: stop the app and run it again.
+Hover the device's **Run** button to see what it runs with. If you change the arguments while the app runs, **Hot restart** turns red: stop the app and run it again.
 
 ## Next steps
 

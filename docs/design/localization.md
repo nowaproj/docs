@@ -33,16 +33,16 @@ Every board switches to that language, right to left for languages such as Arabi
 
 ## Add or remove a language
 
-The **Language** list has two parts, **In the app** and **Add a language**. Search it by a language's own name, its English name or its code, such as `arab`.
+The **Language** list has two parts, **In the app** and **Add a language**. Search it by a language's own name, its English name or its code, such as `ar`.
 
 - **Add**: click a language under **Add a language**. Nowa adds it to your app and shows it on the boards. Until a text is translated, it shows the first language's words.
-- **Remove**: point at a language under **In the app** and click its trash icon (**Remove**). This deletes its translations. Your first language stays.
+- **Remove**: point at a language under **In the app** and click its trash icon (**Remove**). This deletes its translations, and undo doesn't bring them back. Your first language stays.
 
 An app that translates its texts another way can show its languages on the boards, but to add, remove or translate them here, ask Nowa AI to move its translations to Flutter's translation files.
 
 ## Translate a text
 
-Select a text on the board. **Details** shows it in the language the boards show, with the language and the text's name under it, such as `العربية · welcomeBack`. **not translated** means this language has no words of its own yet, so the first language's text shows faintly.
+Select a text on the board. If it's one of your app's translatable texts, **Details** shows it in the language the boards show, with the language and the text's name under it, such as `العربية · welcomeBack`. **not translated** means this language has no words of its own yet, so the first language's text shows faintly.
 
 - **In Details**: type the translation and press <kbd>Enter</kbd>.
 - **On the board**: double-click the text, type over it, and press <kbd>Esc</kbd> or click away.

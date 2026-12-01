@@ -5,7 +5,7 @@ sidebar_label: Images, video and web content
 keywords: [image, svg, video player, youtube player, lottie, rive, web view, webview, html, markdown, pick image, upload image, asset, network image, animation, play video, flutter_svg, fit, cover, contain, background image, blend mode, tint, captions, image url]
 ---
 
-Pictures, videos and animations make an app feel alive: a photo on every recipe, a lesson video, a little animation when an order goes through. Add them from the [Library](../../design/library.md) (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>). Most take a web address or a file from your project's assets. Most need a package, and a few show a stand-in on the board until you play or run your app.
+Pictures, videos and animations make an app feel alive: a photo on every recipe, a lesson video, a little animation when an order goes through. Add them from the [Library](../../design/library.md) (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>). Most take a web address or a file from your project's assets, and most need a package. A few show a stand-in on the board until you play or run your app.
 
 | Widget | Shows | Source | Needs a package |
 |---|---|---|---|
@@ -101,10 +101,9 @@ A **YouTube Player** plays a YouTube video right inside your app, so people don'
 | **Auto Play**, **Mute** | Start playing as soon as the video loads, and start with the sound off. The starter has **Auto Play** off and **Mute** on. |
 | **Start Seconds**, **End Seconds** | The second where playback starts and where it stops. |
 | **Loop** | Plays the video again when it ends. |
-| **Show Controls**, **Show Fullscreen Button** | YouTube's controls, on unless you change them, and its fullscreen button, off unless you change it. |
 | **Enable Caption**, **Caption Language** | Captions, on in English (`en`) unless you change them. Use a two-letter code such as `es` or `fr`. |
 
-Below **Controller**, **Aspect Ratio** sets the player's shape: 16:9, like on YouTube, unless you change it. **Auto Hide Duration** is how long the controls stay before they hide: 3 seconds unless you change it.
+Below **Controller**, **Aspect Ratio** sets the player's shape: 16:9, like on YouTube, unless you change it. The player comes with its own controls, including a fullscreen button.
 
 ## Add a Lottie animation {#lottie}
 

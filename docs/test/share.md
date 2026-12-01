@@ -15,7 +15,6 @@ A preview is the quickest way to put your app in front of other people. They ope
 
 - Get quick feedback from a teammate, a co-founder or a few friends.
 - Show a client or an investor how the app looks and flows, without hosting it anywhere.
-- Let people review your screens and flows without installing anything.
 - See how your layout holds up on other devices. Viewers can switch between phone, tablet and desktop sizes (see [What people see in a preview](#what-people-see-in-a-preview)).
 
 A preview isn't the finished app, though. It runs the same way as [Play](instant-play.md), so maps and paywalls show a placeholder and Firebase sign-in is simulated. To try everything on a real phone, [run your app on a device](devices.md). To hand people the real app, [publish it](../publish/index.md) to the web, Google Play or the App Store.
@@ -66,9 +65,9 @@ In a local project, **Share preview** says "Share preview is not available on lo
 
 ### Share from Instant play {#share-from-instant-play}
 
-While your app plays in [Instant play](instant-play.md#instant-play), click **Share** in the top bar to copy a link to it. Its tooltip says who the link opens for: "Opens for project members", or "Opens for anyone" once the project is public. The same **Public project** switch decides, so read the warning above before you make the project public.
+While your app plays in [Instant play](instant-play.md#instant-play), click **Share** in the top bar to copy a link to it. Its tooltip says who can open it: "Opens for project members", or "Opens for anyone" once the project is public. The same switch as above decides.
 
-People who open the link get your app on its own, starting where you shared it from, with a size menu, a menu to switch what plays and **Start over** above it. In a local project, **Share** says "Sync the project to the cloud to share it", and in the playground "Save your app to share it".
+People who open the link get your app on its own, on what you were playing, with menus to change its size and what plays, and **Start over**. In a local project, **Share** says "Sync the project to the cloud to share it", and in the playground "Save your app to share it".
 
 ## What people see in a preview
 
@@ -108,7 +107,7 @@ The link looks like `https://app.nowa.dev/project/<project>`, with your link opt
 
 Visitors can open the link without an account. Nowa opens your project in a private copy in their browser, so "your project is never changed by a visitor". They can explore, play and edit.
 
-Their edits are lost when they close the tab, unless they click **Save to keep changes**, which copies the project into their own account. **Run** and **Deploy** aren't available to them. See [Try Nowa without an account](../get-started/playground.md).
+Their edits are lost when they close the tab, unless they click **Save to keep changes**, which copies the project into their own account. **Run** plays the app with [Instant play](instant-play.md#instant-play), and **Deploy** isn't there. See [Try Nowa without an account](../get-started/playground.md).
 
 ### Set how the link opens
 

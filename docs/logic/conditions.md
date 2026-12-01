@@ -71,7 +71,7 @@ A loop repeats steps, for example once for every item in a cart. Circuit has no 
 
 To go through a list without a loop, click **+** after the list and pick one of its functions, such as `forEach` (runs steps for each item).
 
-A `while` loop (it repeats its steps as long as a condition is true), written in code or by Nowa AI, shows as a **While** node with a **True** branch and a **Condition**, and you edit it like an If. Other kinds, such as a `for` loop, show as one **For loop** node marked "Edit in code mode": the rest of the function stays editable, but you change that loop in [code mode](../code/code-mode.md). So ask Nowa AI to use `forEach` or `while` when you want to edit every step in Circuit.
+A `while` loop (it repeats its steps as long as a condition is true), written in code or by Nowa AI, shows as a **While** node with a **True** branch and a **Condition**, and you edit it like an If. A `for` loop shows as one **For loop** node marked **Edit in code mode**: the rest of the function stays editable, but you change that loop in [code mode](../code/code-mode.md). So ask Nowa AI to use `forEach` or `while` when you want to edit every step in Circuit.
 
 ## Next steps
 

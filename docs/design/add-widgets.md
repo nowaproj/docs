@@ -24,9 +24,9 @@ Because the Library puts a widget at the last spot your pointer was on the board
 
 ## Add a widget that needs a package
 
-Some widgets rely on a package, an add-on that brings extra widgets or features to your app. If your project doesn't have it yet, **Add Missing Dependencies** opens with the message "This widget requires the following dependencies". Click **Add**, and Nowa adds the packages. With <kbd>Enter</kbd> or **Insert** it asks before the widget lands, and when you drag the widget onto the board it asks right after the drop.
+Some widgets rely on a package, an add-on that brings extra widgets or features to your app. If your project doesn't have it yet, **Add Missing Dependencies** opens with the message "This widget requires the following dependencies": before the widget lands when you press <kbd>Enter</kbd> or choose **Insert**, and right after the drop when you drag it. Click **Add**, and Nowa adds the packages.
 
-If you click **Cancel**, the widget stays but the package is still missing. **Problems** then lists `'<package>' is imported but is not in the pubspec.` with a **Fix** button. The message means the widget uses a package your project doesn't have yet. **Details** also shows **Dependencies** with a **Hot Fix** button: click **Hot Fix** to add the package.
+**Cancel** leaves out a widget you inserted. One you dragged stays, but the package is still missing: **Problems** lists `'<package>' is imported but is not in the pubspec.` with a **Fix** button. The message means the widget uses a package your project doesn't have yet. **Details** also shows **Dependencies** with a **Hot Fix** button: click **Hot Fix** to add the package.
 
 ## Draw a shape or text
 

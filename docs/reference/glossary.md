@@ -27,7 +27,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Console | The floating panel with the **Problems** and **Logs** tabs. Open it from the status bar. See [Find and fix problems](../test/problems.md). |
 | Constants | Project-wide values and integration keys, in project settings. See [Keys and constants](../integrations/constants.md). |
 | Dashboard | The page you land on after you sign in. Describe an app in **What do you want to build?** or open one of your **Projects**. See [Create and manage projects](../account/projects.md). |
-| Data panel | The sidebar panel for your data sources. Its **Api** tab connects REST APIs, grouped into collections you test on the spot, and its **Firestore** and **Supabase** tabs hold your database queries. See [Connect data and services](../integrations/index.md). |
+| Data panel | The sidebar panel with the **Api**, **Firestore** and **Supabase** tabs, where you connect REST APIs and work with your databases. See [Connect data and services](../integrations/index.md). |
 | Data Builder | A widget, and a wrapper, that loads data, for example from an API or a database, and hands it to the widgets inside, with something to show while it loads. See [Show data in your UI](../integrations/show-data.md). |
 | Deploy | The top-bar button that puts your app on the web or builds it for Android and iOS. Cloud projects only. See [Get ready to publish](../publish/index.md). |
 | Design mode | The Nowa AI mode for the look and flow of your app, with demo data. Chip: **Design**. See [Design, Plan and Agent modes](../ai/modes.md#design-mode). |
@@ -35,13 +35,13 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Details panel | The panel on the right of the board that shows the selected item's properties. See [Change widget properties](../design/properties.md). |
 | Embedded preview | Where **Run** shows your real, compiled app, right inside Nowa. See [Run your app](../test/run.md). |
 | Event | A property like **On Pressed** or **On Tap** that starts your logic when something happens. See [Respond to taps and other events](../logic/events.md). |
-| External agent | Claude Code, Claude Desktop or Cursor connected to build in Nowa, from **Connect External Agent** in the **⋮** menu of the **AI Assistant** panel. Desktop app, open to a few accounts for now. See [Connect your own AI agent](../ai/external-agent.md). |
+| External agent | Claude Code, Claude Desktop or Cursor connected to build in Nowa, from **Connect External Agent** in the **⋮** menu of the **AI Assistant** panel. Desktop app, if your plan includes it. See [Connect your own AI agent](../ai/external-agent.md). |
 | Files panel | The sidebar panel labeled **Files**, shown in code mode. It lists the whole project tree. In the designer, the Library takes its place. See [Manage project files](../code/files.md). |
 | Global state | App-wide data and functions that every screen can use, such as a shopping cart. See [Share data across your app](../logic/global-state.md). |
 | Instance | One use of a component. Every instance follows the component's design, and params give each one its own content, such as a different recipe on each card. See [Build reusable components](../design/components.md). |
-| Instant play | The **Run on** target that plays your whole app in place of the board, with no build. There you can **Select** a widget to edit it or ask Nowa AI about it, and **Share** a link. See [Play your app instantly](../test/instant-play.md#instant-play). |
+| Instant play | The **Run on** target that plays your whole app in place of the board, with no build. See [Play your app instantly](../test/instant-play.md#instant-play). |
 | Integrations | The group of project settings for Firebase, Stripe, RevenueCat, AdMob, Google Maps, Google Sign-In and Deep Links. See [Connect data and services](../integrations/index.md). |
-| Library | The sidebar panel with your project's screens, components, models and more, Nowa's built-in widgets, your packages and your assets. Open it with the second icon or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. Search it, add from it and drag from it. **Show packages** lists Nowa's widgets and your packages, which you add and remove there. See [Find and add things with the Library](../design/library.md). |
+| Library | The sidebar panel with your project's screens, components, models and more, and your assets. **Show packages** lists Nowa's built-in widgets and your packages. Open it with the second icon or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. Search it, add from it and drag from it. See [Find and add things with the Library](../design/library.md). |
 | Local project | A project stored in a folder on your computer. Desktop app only. On the dashboard it sits under **On this device**. See [Work with local projects](../code/local-projects.md). |
 | Model | A description of one kind of data in your app, such as a product with a name and a price. Nowa can build one from JSON. Create one with **New Model...** in the **Add** menu of the **Library**. See [Data models](../logic/models.md). |
 | Node | One step in a Circuit function, such as **Show snackbar**. See [Build logic in Circuit](../logic/circuit.md). |
@@ -49,16 +49,16 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Outline | The panel at the top left of the board that shows its widget tree. It starts closed: click it to open it. See [Use the Outline](../design/outline.md). |
 | Parameter | A value a screen or component receives, such as the product to show. Also called a param: the **Variables** panel lists them under **Params**. See [Pass data with parameters](../logic/parameters.md). |
 | Plan mode | The Nowa AI mode that writes a plan you review before anything changes. Chip: **Plan**. See [Design, Plan and Agent modes](../ai/modes.md#plan-mode). |
-| Play | Playing one screen or component right on the board, instantly: hover its title and click **Play**. See [Play your app instantly](../test/instant-play.md). |
+| Play | Playing one screen or component right on the board: hover its title and click **Play**. See [Play your app instantly](../test/instant-play.md). |
 | Playground | The editor you can use without an account, at `app.nowa.dev/playground`. See [Try Nowa without an account](../get-started/playground.md). |
-| Project settings | The settings of one project: name, identifiers, permissions, constants and more. Open them from the account menu (your avatar at the bottom of the left side bar) → **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. See [Project settings](../account/project-settings.md). |
+| Project settings | The settings of one project: name, identifiers, permissions, constants and more. Open them from your avatar at the bottom of the left side bar → **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. See [Project settings](../account/project-settings.md). |
 | Public project | A cloud project that anyone with its link can open in Nowa and keep their own copy of. Turn it on in **Project Details** → **Sharing**. See [Share your app](../test/share.md). |
 | Router | The editor that lists your app's routes, the paths that open your screens, and decides which screen opens first. Open it with the route icon (**Open Router Editor**) under **Route Settings** in a screen's **Details**. See [Set up routes in the Router panel](../logic/router.md). |
-| Run | The top-bar button that runs your app on the target you pick in **Run on**: **Instant play**, the **Embedded preview** (your real, compiled app inside Nowa) or a device. See [Run your app](../test/run.md). |
+| Run | The top-bar button that runs your app on the target you pick in **Run on**: **Instant play**, the **Embedded preview** or a device. See [Run your app](../test/run.md). |
 | Screen | A page of your app, such as a home page, a product page or a checkout. The **Library** lists your screens. See [Create and set up screens](../design/screens.md). |
 | Session | One conversation with Nowa AI. Start one with **New chat**; reopen old ones in **Chat history**. See [Undo AI changes and reopen chats](../ai/undo-and-history.md#start-a-new-session). |
 | Share Preview | A link and QR code that let people try your app in a browser. Click **Share preview** while an item plays on the board. Cloud projects only. See [Share your app](../test/share.md). |
-| Support panel | The panel with **Your tickets**, **Report an issue**, **Chat with support** and more. In a project, open it from **?** (**Help**) at the bottom of the left side bar → **Support**. On the dashboard, click the round **?** button at the bottom right. See [Get help](../account/help.md). |
+| Support panel | The panel with **Your tickets**, **Report an issue**, **Chat with support** and more. Open it from **?** (**Help**) → **Support** at the bottom of the left side bar, or with the round **?** on the dashboard. See [Get help](../account/help.md). |
 | Template | A ready-made screen or component, such as a login flow or a dashboard, that you add and make your own. See [Start from a template](../design/templates.md). |
 | Theme | Your app's colors, text styles and widget styles, edited in the **Themes** panel. See [Create and edit themes](../design/themes.md). |
 | Thinking level | How much Nowa AI reasons before it acts: **Instant** (fastest), **Thinking** (balanced, the default) or **Deep Thinking** (extra reasoning). See [Design, Plan and Agent modes](../ai/modes.md#set-the-thinking-level). |
@@ -190,8 +190,7 @@ If you followed older tutorials, these names changed:
 | Widgets panel | The **Library**, with **Page** and **Component** tiles now shown as rows |
 | Open widget picker (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>P</kbd>) | **Add a widget**: <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>, which opens the Library. <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>P</kbd> runs your app. |
 | Board chip | The **Boards** chip, with a **Search boards** field |
-| Settings gear in the top bar | The account menu (your avatar at the bottom of the left side bar) → **Project settings** |
-| Api, Firestore and Supabase panels | The **Api**, **Firestore** and **Supabase** tabs of the **Data** panel |
+| Settings gear in the top bar | Your avatar at the bottom of the left side bar → **Project settings** |
 | **Built-in** in the Library, Settings → **Packages** | **Show packages** in the **Library** |
 | Move Up, Move Down, Move To Top, Move To Bottom | **Move Up** is now **Send backward**, **Move Down** is **Bring forward**, **Move To Top** is **Send to back** and **Move To Bottom** is **Bring to front** |
 | Fractional Sized Box, Clip Radius, Default text style (wrappers) | **Fractionally Sized Box**, **Clip radius**, **Default Text Style** |

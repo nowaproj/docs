@@ -30,7 +30,7 @@ Select the field. These settings in **Details** matter most:
 | **Min Lines**, **Max Lines** | How many lines of text the box shows. Raise **Max Lines** for a multi-line box, such as a review or a message. |
 | **On Changed** | Runs every time the text changes. The new text arrives as `value`. See [Respond to taps and other events](../../logic/events.md). |
 
-To style every text field in your app at once, use the **Fields** settings of your theme. See [Create and edit themes](../../design/themes.md).
+To style every text field in your app at once, use **Text Field** under **Widgets** in the **Themes** panel. See [Style buttons, fields and other widgets](../../design/themes.md#style-text-fields-and-buttons).
 
 ## Check what people type {#validators}
 

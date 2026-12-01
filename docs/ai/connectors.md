@@ -12,7 +12,7 @@ Connectors let Nowa AI reach beyond your project. With the **Supabase** connecto
 Two icons sit in the chat field next to **+**: the Supabase icon and the Figma icon. Their tooltip is **Enable MCP** when a connector is off and **Manage MCP** when it's on.
 
 - Connectors work in **Agent** mode. **Plan** mode can also read your Supabase database, without changing anything, and **Design** mode doesn't use connectors. See [Design, Plan and Agent modes](modes.md).
-- A connector you turn on stays on for the project: when you reopen it on this device, Nowa turns the connector back on, as long as your account is still connected.
+- A connector you turn on comes back on when you reopen the project on this device, as long as your account is still connected.
 - Nowa AI asks for your approval before it runs a connector action, unless you turn on **Auto-approve tools (all connectors)**. See [Approve what a connector does](#approve-what-a-connector-does).
 
 ## Connect Supabase

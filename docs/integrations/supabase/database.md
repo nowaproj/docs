@@ -102,7 +102,7 @@ The templates don't filter, sort or page the results. For that, ask Nowa AI (see
 
 A data model describes one row of your table: it has one field per column, so your screens can show `title` or `done` directly. Nowa maps each column by the type Supabase reports: string columns become **String** (text), integer columns **int** (whole numbers) and boolean columns **bool** (yes or no). Any other type becomes **dynamic**, which can hold any value, and every field can be empty. **Use Existing Model** lists the data models already in your project. See [Data models](../../logic/models.md).
 
-**Create Record** and **Update Record** send only the fields you fill in, so Supabase fills in the rest itself, such as the automatic `id`, the creation time or the owner. The flip side: **Update Record** can't clear a column, so ask Nowa AI for a function that does (see the next section).
+**Create Record** and **Update Record** send only the fields you fill in. On a new row, Supabase fills in the rest itself, such as the automatic `id`, the creation time or the owner, and an update leaves the other columns as they are. The flip side: **Update Record** can't clear a column, so ask Nowa AI for a function that does (see the next section).
 
 ## Ask Nowa AI for other queries {#ask-nowa-ai}
 

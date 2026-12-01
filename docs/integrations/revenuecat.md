@@ -109,7 +109,7 @@ Prefer to design your own offer screen instead of the paywall? Nowa's setup incl
 - `purchasePackage` buys one package from an offering.
 - `restorePurchases` gets back what someone already bought, for example on a new phone. Call it when they tap your "Restore purchases" button.
 
-The fourth one, `configureRevenuecat`, is the start-up step Nowa already runs each time your app opens, so you don't need it.
+The fourth one, `configureRevenuecat`, is the start-up step Nowa already runs each time your app opens, so you don't need it. Don't see `restorePurchases`? Your project turned RevenueCat on a while ago: [turn RevenueCat off](#turn-revenuecat-off) and on again, then paste your keys again.
 
 These steps work with RevenueCat's own data, such as the package someone picked, so the easiest way to connect them is to ask Nowa AI, for example: "On the Upgrade screen, list the packages of my default RevenueCat offering, buy the one the user taps, and add a Restore purchases button that calls restorePurchases." With your own screen, keep that restore button: Apple's guideline [3.1.1](https://developer.apple.com/app-store/review/guidelines/#in-app-purchase) asks for "a restore mechanism for any restorable in-app purchases".
 

@@ -34,7 +34,7 @@ The orange node at the top of the circuit is the function Nowa made for the even
   <source src="/videos/docs/logic/logic-events-2.mp4" type="video/mp4" />
 </video>
 
-**Play** runs the screen right on the board, so you can try your logic without leaving the editor. See [Play your app on the board](../test/instant-play.md).
+**Play** runs the screen right on the board, so you can try your logic without leaving the editor. See [Play a screen](../test/instant-play.md#play-a-screen).
 
 ## Events you'll use most
 

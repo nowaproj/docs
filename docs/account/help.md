@@ -12,15 +12,15 @@ Stuck, or something looks broken? The **?** button puts the Nowa team one click 
 - In a project, click **?** (tooltip **Help**) at the bottom of the left side bar, then **Support**.
 - On the dashboard, click the round **?** button at the bottom right.
 
-![The bottom of the left side bar with the Help menu open: Docs, Talk to an expert, Support and Shortcuts, above the Notifications bell. When you're signed in, your avatar takes the place of the Settings gear at the very bottom.](/img/whats_new/3.16.1-sidebar-help.png)
+![The Help menu open at the bottom of the left side bar: Docs, Talk to an expert, Support and Shortcuts, above the Notifications bell and the Settings gear, which your avatar replaces once you're signed in.](/img/whats_new/3.16.1-sidebar-help.png)
 
-A red badge on **?** counts your unread replies, and **Support** says how many are new. In the editor in a narrow browser window, such as on a phone, open **More** (⋮) and click **Support** instead.
+A red badge on **?** counts your unread replies. In the editor in a narrow browser window, such as on a phone, open **More** (⋮) and click **Support** instead.
 
 The panel opens on "Hey There" and "Let’s help you build a great app!" with these options:
 
 | Option | What it does |
 |---|---|
-| **Your tickets** | Lists your recent conversations with the team, resolved ones last. Each shows a status (**New**, **In Progress**, **Resolving** or **Resolved**) and its age. When you have more than two, a link such as "Show all 4 tickets" expands the list. Click a ticket to read replies and answer. Answering a resolved ticket opens it again, and one waiting for your answer closes after 7 days without activity. |
+| **Your tickets** | Lists your recent conversations with the team. Each shows a status (**New**, **In Progress**, **Resolving** or **Resolved**) and its age. When you have more than two, a link such as "Show all 4 tickets" expands the list. Click a ticket to read replies and answer. Answering a resolved ticket opens it again, and one waiting for your answer closes after 7 days without activity. |
 | **Report an issue** | Tells the team something is broken. It needs an open project. On the dashboard it reads "Open a project to report an issue". |
 | **Chat with support** | Asks a question ("Have a question? We are here to help"). |
 | **Documentation** | Opens these docs. |
@@ -39,7 +39,7 @@ The clearer your report, the easier it is for the team to help, and a snapshot o
 4. To add screenshots, click the image button and choose files.
 5. Click the send button.
 
-For a local project, the snapshot is a zip of your project's code, without assets and other large files. If it's still too big, your message goes without it. Replies appear on the **?** badge and under **Your tickets**. A dashboard link that carries a ticket ID opens that ticket. If Nowa says "This support conversation isn't accessible with your current account.", sign in with the account that created the ticket.
+For a local project, the snapshot leaves out assets and other large files, and if it's still too big, your message goes without it. Replies appear on the **?** badge and under **Your tickets**. A dashboard link that carries a ticket ID opens that ticket. If Nowa says "This support conversation isn't accessible with your current account.", sign in with the account that created the ticket.
 
 Two other places open the same form with the details filled in: **Report** on Nowa AI's "Bug report ready" card (see [Chat with Nowa AI](../ai/chat.md)), and **Report issue** on a preview error that says the problem is on Nowa's side (see [Run your app](../test/run.md)).
 
@@ -62,9 +62,9 @@ Want hands-on help from someone who knows Nowa well? Click **Hire an Expert** in
 
 The bell (tooltip **Notifications**) sits next to the version number on the dashboard and at the bottom of the left side bar in a project. A badge counts the ones you haven't seen. Open the bell to read the list, which Nowa then marks as read. Click a notification that has an action to follow it, either a link or the full announcement. "No notifications" means you're caught up.
 
-Announcements can also appear as banners at the bottom right. At most two show at a time, and an announcement past its expiration date no longer shows as a banner. Click the close button (**Dismiss announcement**) to hide one, and it stays hidden on your other devices too.
+Announcements can also appear as banners at the bottom right. At most two show at a time, and an announcement past its expiration date no longer shows as a banner. Click the close button (**Dismiss announcement**) to hide one.
 
-When a new version is out, **Read more** on its banner, or its entry under the bell, opens the release notes right inside Nowa, with the video playing in place (the Windows and Linux apps play it in your browser). **Open in browser** opens the same page in [What's new](/new/whats-new).
+When a new version is out, **Read more** on its banner, or its entry under the bell, opens the release notes, video included, right inside Nowa. **Open in browser** opens them in [What's new](/new/whats-new).
 
 ## Join the community and contact us
 

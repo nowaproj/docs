@@ -50,11 +50,11 @@ Select a group, or click a screen's title to change the screen's main group, and
 
 When you turn a Stack into a Row or Column, Nowa lines the widgets up in the order they sit on the screen: top to bottom for a Column, left to right for a Row. The space between the first two becomes the **Gap**. If you don't like the result, <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Z</kbd> switches it back.
 
-On the board, two keys do this in one go. <kbd>Shift</kbd> + <kbd>A</kbd> puts the selected widgets in a Row or a Column, whichever way they're spread out, keeping their order and the space between them, and turns a selected Stack into one. <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>A</kbd> (<kbd>Shift</kbd> + <kbd>Option</kbd> + <kbd>A</kbd> on a Mac) turns a Row or Column back into a Stack, with each widget where it was. The right-click menu has them too: **Add auto layout** and **Remove auto layout**.
+On the board, <kbd>Shift</kbd> + <kbd>A</kbd> (**Add auto layout** in the right-click menu) puts the selected widgets in a Row or Column the same way, whichever way they're spread out, or turns a selected Stack into one. <kbd>Shift</kbd> + <kbd>Alt</kbd>/<kbd>Option</kbd> + <kbd>A</kbd> (**Remove auto layout**) turns a Row or Column back into a Stack, every widget staying where it is.
 
 ![The Group section of Details for the home screen after switching to a Row: the three layout buttons (Stack, Row, Column) are highlighted with the Row arrow on, and below them the Alignment grid, Main Axis Size (max), Spacing (Fixed), Gap, Children and Padding.](/img/docs/design/design-layout-1.png)
 
-To add space inside the group, between its edges and its widgets, click **Add Wrapper** and choose **Padding**. Type one value for the left and right sides and one for the top and bottom, or click **Individual padding** to set each side on its own. Once it's there, you can also point at the padding on the board and drag its edge.
+To add space inside the group, between its edges and its widgets, click **Add Wrapper** and choose [**Padding**](../reference/wrappers.md#padding). You can then also drag the padding's edge on the board (see [Shape widgets on the board](select-and-edit.md#shape-widgets-on-the-board)).
 
 Point at the section and a **⋯** button appears to the left of the three buttons. Its **Replace with...** swaps the group for another widget.
 
@@ -66,7 +66,7 @@ A Stack group also has these settings:
 |---|---|
 | **Alignment** | Where widgets sit in any direction they aren't pinned in. **X** goes from -1 (left) to 1 (right) and **Y** from -1 (top) to 1 (bottom). A stack you make in the editor starts at 0 and 0, the middle, and so does a screen made from **Empty Page**. |
 | **Fit** | How big widgets with no pin and no fixed size get. `loose` lets them keep their own size, `expand` stretches them to fill the stack, and `passthrough` passes on the size limits the stack itself gets. Screens made from **Empty Page** use `expand`. |
-| **Text Direction** | Left to right (`ltr`) or right to left (`rtl`). You rarely need it: on a stack it doesn't flip the widgets or the text inside, so leave it on **Default**. Right-to-left languages flip your screens by themselves, and to mirror a section yourself, use the **Text Direction** wrapper instead: see [Languages and right-to-left text](localization.md#show-text-right-to-left). |
+| **Text Direction** | Left to right (`ltr`) or right to left (`rtl`). You rarely need it: on a stack it doesn't flip the widgets or the text inside, so leave it on **Default**. Right-to-left languages flip your screens by themselves; to mirror a section yourself, use the **Text Direction** wrapper: see [Languages and right-to-left text](localization.md#show-text-right-to-left). |
 | **Clip Behavior** | Whether parts of widgets that stick out past the stack's edges are cut off. `none` lets them show. `hardEdge` (the default), `antiAlias` and `antiAliasWithSaveLayer` cut them off, the last two with smoother edges. |
 | **Children** | The widgets in the stack, in order. Later ones sit on top of earlier ones. |
 
@@ -79,7 +79,7 @@ A Row runs left to right and a Column runs top to bottom. Its settings place the
 | **Alignment** | A 3 × 3 grid that works like a map of the group: click the cell where the widgets should gather, such as bottom center. With **Fixed** spacing all nine cells work. With other spacing, only the position across the group applies: left, center or right in a Column, and top, center or bottom in a Row. |
 | **Main Axis Size** | How long the group is in its own direction. `max` takes all the room available. `min` is only as long as its widgets, for example a row of buttons that's no wider than the buttons themselves. |
 | **Spacing** | How the free space is shared out. **Fixed** keeps the widgets together, with a **Gap** between them. **Between** puts the first and last widgets at the edges and spreads the rest evenly, like a title on the left and an icon on the right. **Around** gives each widget the same space on both sides, so the ends get half as much. **Evenly** makes every space the same, ends included. |
-| **Gap** | The space between widgets. It shows only with **Fixed** spacing and can't go below 0. On the board, drag the space between two widgets to change it: spread-out widgets switch to **Fixed**. |
+| **Gap** | The space between widgets. It shows only with **Fixed** spacing and can't go below 0. You can also drag it on the board, between two widgets. |
 | **Children** | The widgets in the group, in order. Hover a row and drag its handle to reorder. Hover **Children** and click **+** to add a copy of the last widget, handy for repeating a card or a menu item. |
 
 ![Three panels side by side, labelled Between, Around and Evenly, each with a row of three yellow boxes: Between puts the first and last boxes against the row's edges, Around leaves half-size spaces at the two ends, and Evenly makes every space the same, ends included.](/img/ui/layout/spacing.png)
@@ -131,7 +131,7 @@ Every widget has a width and a height. Select it and open **Layout**: **W** and 
 
 **Expand** only works in a **Row** or **Column**. In a **Wrap**, which flows its widgets onto new lines, choose **Fixed** or **Auto**.
 
-On the board, the size of the selected widget shows under it, such as `120 × 48`, with **Auto** or **Expand** in place of a side that fits its content or fills the space.
+The board shows the selected widget's size under it, such as `120 × 48`, or `Auto × 48` for a width that fits its content.
 
 ![The Layout section of Details for a Button inside a Column (the breadcrumbs read HomePage, Column and Button), with the W mode dropdown open (highlighted) listing Fixed, Expand and Auto (Auto is the current choice). The H mode shows Fixed beside it, and the Text section starts below.](/img/docs/design/design-layout-2.png)
 

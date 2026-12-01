@@ -96,7 +96,7 @@ This is the quickest route, and Nowa handles the downloads for you.
 
 **You should see:** each tool you installed with a **Ready** status. The **Flutter** and **Android toolchain** rows also say **Managed by Nowa** when Nowa installed them. If Nowa found a Flutter that was already installed on your computer, its row may say **Found on PATH** instead.
 
-Local projects need the Flutter version Nowa runs on, so Nowa calls an older one outdated: **Local setup** shows **Update Flutter SDK** next to "Flutter SDK is outdated", and the dialog's **Flutter** row reads **Outdated** with an **Update** button. The same goes for an **Android toolchain** that Nowa installed with an older Java. In a local project, the version in the status bar turns amber too: click it to see which Flutter your computer has and which one Nowa needs, then click **Local setup**.
+Nowa needs a Flutter at least as new as the one it runs on, and calls an older one outdated: **Local setup** shows **Update Flutter SDK** next to "Flutter SDK is outdated", and the dialog's **Flutter** row reads **Outdated** with an **Update** button. The same goes for an **Android toolchain** that Nowa installed with an older Java. In a local project, the version in the status bar turns amber too: click it to see which Flutter your computer has and which one Nowa needs, then click **Local setup**.
 
 If an install fails, the error shows in red under its row, and the button changes to **Try again**.
 

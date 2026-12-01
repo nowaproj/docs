@@ -92,7 +92,7 @@ Deleting a workspace cuts off every member's access. Nowa asks you to confirm, a
 A **View Only** member can open and explore a project, but nothing they do changes it:
 
 - The board toolbar shows **View only** instead of the tools. You can select widgets and right-click one to **Copy** it or **Export as image...**.
-- The **Library** is read-only: you can browse it and open what's in it, but not add, insert, rename, move, delete or upload anything.
+- The **Library** is read-only: you can browse and open what's in it, but not add, rename, move or delete anything.
 - The save icon in the status bar is hidden, and the code editor is read-only.
 - In code mode, right-clicking a file in the **Files** panel only offers **Copy as path**.
 - **Project Details** hides the **Sharing** section.
@@ -103,9 +103,9 @@ Ask an owner to change your role if you need to edit.
 
 An organization puts a whole team on one plan, with shared workspaces, billing and AI credits. You only see it if you belong to one.
 
-- **Pick it:** in the dashboard sidebar, the organization picker sits above your name. Choose your organization, or **Personal** for your own account. While it's picked, the workspace switcher lists the organization's workspaces, open to everyone in it, and **Billing**, **Usage** and Nowa AI's credits are the organization's, even in your personal projects.
-- **See who's in it:** **Settings** → **Organization** shows the **Seats** used (such as "4 of 5 used"), the **Members** with their roles (**Owner**, **Admin** or **Member**) and the **Workspaces**.
-- **Invite and manage people** (owners and admins): type an **Email address**, pick **Admin** or **Member**, and click **Invite**. The person shows as **Invited** until they accept with the link in their email, as with a [workspace invitation](#accept-an-invitation). Next to each member, change their role, resend or cancel an invite, or remove them (**Remove from the organization**). Once every seat is taken, Nowa says "All N seats are taken." The owner's role, and your own, can't be changed here.
+- **Pick it:** in the dashboard sidebar, choose your organization in the picker above your name, or **Personal** for your own account. While it's picked, the workspace switcher lists the organization's workspaces, open to everyone in it, and **Billing**, **Usage** and Nowa AI's credits are the organization's, even in your personal projects.
+- **See who's in it:** **Settings** → **Organization** shows the **Seats** used, the **Members** with their roles (**Owner**, **Admin** or **Member**) and the **Workspaces**.
+- **Invite people** (owners and admins): type an **Email address**, pick **Admin** or **Member**, and click **Invite**. They show as **Invited** until they accept with the link in their email. Next to each member, you can change their role, resend or cancel an invite, or remove them. Once every seat is taken, you can't invite anyone else.
 
 ## Next steps
 

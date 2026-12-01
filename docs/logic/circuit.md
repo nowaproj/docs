@@ -147,7 +147,7 @@ A Return also ends the function right there, so nothing can be added after it in
 
 Some actions need extra setup in your project before they work. For example, `showMediaPicker` (lets people pick photos and videos) needs permissions such as access to the camera and the photo library. Such an action's **Details** show a **Dependencies** section listing what's needed under **Permissions:** and **Packages:**, with a check mark next to each item that's already on.
 
-Click **Hot Fix** to switch on everything that's missing in one go. To see the details, click a section title: it opens that part of the [project settings](../account/project-settings.md).
+Click **Hot Fix** to switch on everything that's missing in one go. To see the details, click **Permissions:**, which opens the permissions in the [project settings](../account/project-settings.md#set-permissions). Packages are managed in the Library: see [Add packages](../code/packages.md).
 
 :::tip Or ask Nowa AI
 In **Agent** mode, describe the steps in your own words, such as "When Save is tapped, check that the name isn't empty. If it is, show a message. Otherwise save it and go back." Then open what Nowa AI built in Circuit to check or change it. See [Design, Plan and Agent modes](../ai/modes.md).

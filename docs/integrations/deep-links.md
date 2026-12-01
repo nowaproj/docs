@@ -45,7 +45,7 @@ Things to know:
 
 Nowa registers your links, but it doesn't add the logic that opens the right screen when a link arrives. Nowa AI can add that part for you.
 
-New projects use GoRouter, where each screen has a route **Path** (**Route Settings** in **Details**), such as `/products`, that a link can point to. See [Navigate between screens](../logic/navigation.md). An older project that uses Navigator shows **Enable GoRouter** in the **Router** panel, which lists deep linking as built in for GoRouter and "Not supported out of the box" for Navigator. See [Switch an older project to GoRouter](../logic/router.md#switch-an-older-project-to-gorouter).
+New projects use GoRouter, where each screen has a route **Path** (**Route Settings** in **Details**), such as `/products`, that a link can point to. See [Navigate between screens](../logic/navigation.md). Older projects that use the Navigator have no route paths for a link to point to: see [Older projects that use the Navigator](../logic/router.md#switch-an-older-project-to-gorouter).
 
 :::tip[Or ask Nowa AI]
 In **Agent** mode, try: "Handle incoming deep links (the app_links package is already added) and open the screen whose route path matches the link." Then open a link on a device to check that the right screen appears.

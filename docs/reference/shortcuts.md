@@ -124,7 +124,7 @@ In a Stack, later widgets are drawn in front, so <kbd>]</kbd> brings a widget fo
 | Resize or draw from the center | Hold <kbd>Alt</kbd> | Hold <kbd>Option</kbd> |
 | Round only the corner you drag (the dot inside a corner) | Hold <kbd>Alt</kbd> | Hold <kbd>Option</kbd> |
 | Turn a widget in 15° steps (drag just outside a corner) | Hold <kbd>Shift</kbd> | Hold <kbd>Shift</kbd> |
-| Drag a padding on two opposite sides, or on all four | Hold <kbd>Alt</kbd>, or <kbd>Alt</kbd> + <kbd>Shift</kbd> | Hold <kbd>Option</kbd>, or <kbd>Option</kbd> + <kbd>Shift</kbd> |
+| Drag two opposite paddings at once, or all four | Hold <kbd>Alt</kbd>, or <kbd>Alt</kbd> + <kbd>Shift</kbd> | Hold <kbd>Option</kbd>, or <kbd>Option</kbd> + <kbd>Shift</kbd> |
 | Close a tab in code mode | Middle-click the tab | Middle-click the tab |
 
 Snapping is off while you hold <kbd>Shift</kbd> or <kbd>Alt</kbd>/<kbd>Option</kbd> to resize. For more on panning and zooming, see [Work with boards](../design/boards.md).

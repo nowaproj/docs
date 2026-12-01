@@ -76,7 +76,7 @@ The toolbar floats at the bottom of the board.
 | **Screen** | none | Opens the template picker to create a screen. See [Create and set up screens](screens.md). |
 | **Text** | <kbd>T</kbd> | Place a text. |
 | **Widget** | <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd> | Opens the Library to add a widget. See [Add widgets](add-widgets.md). |
-| Zoom level, such as **100%** | <kbd>+</kbd>, <kbd>-</kbd> | Opens the zoom menu. See [Move around the board](#move-around-the-board). |
+| Zoom level, such as **100%** | none | Opens the zoom menu. |
 
 The **Screen** tool is hidden when a screen or component is open on its own. While something is playing, the toolbar gives way to the Play bar.
 

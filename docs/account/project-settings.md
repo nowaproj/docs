@@ -22,7 +22,7 @@ The **General** group has these pages:
 | **Permissions** | The phone features your app may ask to use, such as the camera or location | This page |
 | **Git** | Settings for Git, which keeps a history of saved snapshots of your project: the name and email on each snapshot, and this project's GitHub connection and sign-in details. It needs a plan that includes Git. | [Use Git](../code/git.md), [Connect GitHub](../code/github.md) |
 | **Project Sync** | Keep a cloud copy and a copy on your computer in step (desktop app) | [Work with local projects](../code/local-projects.md) |
-| **Run** | Extra options Nowa adds when it runs your app on a device (local projects in the desktop app) | [Run on a device or emulator](../test/devices.md) |
+| **Run** | Your own extra options for when Nowa runs your app on a device (local projects in the desktop app) | [Add run arguments](../test/devices.md#run-settings) |
 | **Constants** | Keys for the services you connect, and fixed values of your own | This page |
 
 The **Integrations** group lists **Google Maps**, **AdMob**, **RevenueCat**, **Deep Links**, **Google Sign-In**, **Stripe** and **Firebase**. Each page holds that service's keys and setup. To pick the right one for your app, start at [Connect data and services](../integrations/index.md). Looking for packages? They live in the **Library**: see [Add packages](../code/packages.md).

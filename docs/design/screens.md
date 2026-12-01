@@ -11,13 +11,13 @@ Screens are the pages of your app: a home page, a settings page, a profile page.
 
 1. Click **Screen** in the toolbar at the bottom of the board, or right-click empty board space and choose **Create a page**. The template picker opens.
 2. Next to **Search for:**, keep **Screens** selected. The other choice, **Components**, lists templates for components. Type in **Search for templates** or scroll, and highlight a template to preview it on the right.
-3. Click a template. **Empty Page** gives you a blank screen to fill yourself.
+3. Click a template. **Empty Page** gives you a blank screen to fill yourself. To start it at another size, highlight it and click a device size in the list on the right, such as **iPhone 12**.
 4. Type a name, such as `SettingsPage`, and click **Submit**. The dialog is titled after the template, such as **New Empty Page**. Its **Class name** and **Path** lines show how the screen is named and stored in your project's code, and you can leave them as they are.
-5. The screen appears on the board, ready to fill. In projects that use GoRouter, the navigation system new projects start with, Nowa also gives it a route, its address in your app (see [Name the route](#name-the-route)).
+5. The screen appears in the middle of your view, ready to fill. In projects that use GoRouter, the navigation system new projects start with, Nowa also gives it a route, its address in your app (see [Name the route](#name-the-route)).
 
 ![The template picker for new screens with Onboarding Screen highlighted: the Search for templates box and the Screens and Components chips (highlighted together), the template list with Premium badges on Article and Dashboard, and the preview pane showing the Onboarding Screen template.](/img/docs/design/design-screens-1.png)
 
-A new screen is 393 × 808 (the **Pixel 3a** size) unless the template sets its own. It doesn't become your home screen by itself: see [Choose the home screen](#choose-the-home-screen).
+A new screen is 393 × 808 (the **Pixel 3a** size) unless the template sets its own or you pick another size for **Empty Page**. It doesn't become your home screen by itself: see [Choose the home screen](#choose-the-home-screen).
 
 Some templates add several files. The dialog is then titled **Add** plus the template name and lists the files. Review them and click **Import**. Nowa asks before it overwrites a file with the same name, so nothing is replaced by surprise.
 
@@ -40,7 +40,7 @@ Click the screen's title to select it. In **Details**, the **Screen** section ho
 | **Bottom Navigation Bar** | A bar at the bottom for switching between the main parts of your app. |
 | **Size** | Resizes the screen on the board. Presets: **Pixel 3a**, **iPhone 11 Pro**, **Galaxy S20+**, **iPhone 12**, **MacBook Pro** and **1920x1080**. |
 
-Fill the other slots the same way: click the slot, which reads **null** (empty) until you fill it, and pick a widget. Dragging one of these widgets onto the screen fills its slot only where none of the screen's groups is under the pointer. Over the **Stack** that fills the body of an **Empty Page** screen, it lands in the **Stack** instead, so use the slot in **Details** for those.
+Fill the other slots the same way: click the slot, which reads **null** (empty) until you fill it, and pick a widget. You can also drag one of these widgets anywhere onto the screen, and it goes into its slot.
 
 **Size** only changes how big the screen looks on the board. Your app fills the real device, whatever its size. See [Design for every screen size](responsive.md).
 
@@ -54,11 +54,11 @@ A widget counts as a screen when it has the **Screen** wrapper. Without it, it's
 
 A route is a screen's address in your app, such as `/settings`. Other screens use it to open this one, and on the web it becomes part of the page's link. **Route Settings**, in the **Screen** section, sets it. It appears in projects that use GoRouter, which all new projects do. For an older project, see [Switch an older project to GoRouter](../logic/router.md#switch-an-older-project-to-gorouter).
 
-1. Click the route icon next to **Route Settings** (**Open Router Editor**). In the Router panel, select the screen's route, type a path such as `/settings` in **Path** and press <kbd>Enter</kbd>. Don't type it in the **Path** field of **Route Settings**: in Nowa 3.13 that field drops every `/` you type.
-2. To pass data in the address, such as which recipe to show, expand **Route Parameters** and click **+** (**Add Route Parameter**).
+1. In **Route Settings**, type a path such as `/settings` in **Path** and press <kbd>Enter</kbd>. If the path can't be used, the field tells you why, for example **The path must start with '/'**. You can also set it in the Router panel: click the route icon next to **Route Settings** (**Open Router Editor**).
+2. To pass data in the address, such as which recipe to show, expand **Route Parameters** and click **+** (**Add Route Parameter**). It works once the screen has a path.
 3. Type a **Param name** and link it to one of the screen's params (the values the screen receives) with the link button. See [Pass data with parameters](../logic/parameters.md).
 
-A screen without a route shows the default path as the hint in **Path**: its name in lowercase words joined by hyphens, for example `/home-page`. To add its route, see [Set up routes in the Router panel](../logic/router.md#add-nest-and-delete-routes).
+A screen without a route shows the default path as the hint in **Path**: its name in lowercase words joined by hyphens, for example `/home-page`. Type a path there to give it a route, or see [Set up routes in the Router panel](../logic/router.md#add-nest-and-delete-routes).
 
 ## Choose the home screen
 
@@ -71,10 +71,10 @@ The current home screen shows **This is the home screen** instead of the button.
 
 ## Rename, describe, copy and open
 
-- **Rename.** Double-click the title on the board, type the new name and press <kbd>Enter</kbd>. Or click the pencil (**Rename**) next to the name in **Details**. Nowa updates every place that uses the screen for you.
+- **Rename.** Double-click the title on the board, or the name at the top of **Details**, type the new name and press <kbd>Enter</kbd>. Nowa updates every place that uses the screen for you.
 - **Add description.** Click **Add description** under the name in **Details**, write a short note about what the screen is for, then click the back arrow (**Back to fields**). It's a handy note for your teammates and for Nowa AI. It shows in the details card of the [Library](library.md) and in the widget picker dialog when you pick the screen.
 - **Copy as new widget.** Right-click the screen's title and choose **Copy as new widget**, name it and click **Submit**. You get a separate screen, placed on the board, that you can change without touching the original.
-- **Open in new tab.** Hover the title and click **Open in new tab**, or select the screen and press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>I</kbd>. The screen opens on its own, with the **Outline** floating at the top left, which helps when you want to focus on one screen. To go back, click **Back** in the top bar, or open the **Boards** chip and pick the board.
+- **Open in new tab.** Hover the title and click **Open in new tab**, or select the screen and press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>I</kbd>. The screen opens on its own, which helps when you want to focus on one screen. To go back, click **Back** in the top bar, or open the **Boards** chip and pick the board.
 
 ### One screen, many places
 

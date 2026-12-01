@@ -93,7 +93,7 @@ Both take a project off your list. Only **Delete** can touch your files, and onl
 
 | | **Remove from list** | **Delete** |
 |---|---|---|
-| What happens | The project leaves your list. The folder and its files stay on disk. | A project you created in Nowa leaves your list and its folder is erased from disk. One you imported, opened or cloned only leaves your list. |
+| What happens | The project leaves your list. The folder and its files stay on disk. | A project you created in Nowa leaves your list and its folder is erased from disk. One you imported or cloned only leaves your list. |
 | Confirmation | None. It happens right away. | When it erases the folder, the dialog names it ("This also deletes … from your disk. This action cannot be reversed."): click **Delete Project and Files**. Otherwise it asks **Remove "name" from Nowa?**, says "The files stay on disk." and you click **Remove**. |
 | Getting it back | Add the folder again with **Import project**. | An erased folder can't come back from Nowa: it isn't moved to the Trash or Recycle Bin. A removed project comes back with **Import project**. |
 

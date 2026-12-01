@@ -10,7 +10,7 @@ keywords: [run, run app, run on, run target, embedded preview, nowa run, app run
 This page covers the **Embedded preview**, which earlier release notes call Nowa Run or App Run. To try your app on a phone or an emulator, see [Run on a device or emulator](devices.md).
 
 :::note
-In the [playground](../get-started/playground.md), and in a project you opened from someone's public link, **Run** plays your app with [Instant play](instant-play.md#instant-play), and **Save** sits where **Deploy** would be. Save the app to your account to build and run it for real.
+In the [playground](../get-started/playground.md), and in a project you opened from someone's public link, **Run** plays your app with [Instant play](instant-play.md#instant-play), and **Save** sits where **Deploy** would be. Save the app to your account to run it for real.
 :::
 
 ## Run your app
@@ -25,13 +25,13 @@ A dot next to **Run** shows the state. Hover it to read it, for example "Running
 
 ## Choose where to run
 
-**Run** is a split button. The arrow next to it opens the **Run on** menu, and **Run** then acts on the target you picked last. One target runs at a time.
+**Run** is a split button. The arrow next to it opens the **Run on** menu, and **Run** then acts on the target you picked last.
 
 | Target | What it does |
 |---|---|
 | **Instant play** | Plays your whole app in place of the board, with no build. See [Play your app instantly](instant-play.md#instant-play). |
 | **Embedded preview** | Builds your real app and shows it inside Nowa, as on this page. It's where **Run** starts out. |
-| Your devices and emulators | Runs the real app on a phone, an emulator or your computer, in the desktop app. See [Run on a device or emulator](devices.md). In the web app, **Devices** shows **iOS & Android devices** with "Download the desktop app" instead. |
+| Your devices and emulators | Runs the real app on a phone, an emulator or your computer, in the desktop app. See [Run on a device or emulator](devices.md). The web app shows **iOS & Android devices** with "Download the desktop app" instead. |
 
 While Instant play or the preview is open, its row has **Hide**, which takes you back to the board.
 
@@ -39,7 +39,7 @@ In the Linux desktop app, the app shows in your browser instead of inside Nowa. 
 
 ## Use the run toolbar
 
-While the preview is open, the size menu sits at the left of the top bar, after the back and forward arrows, and the preview's own buttons take **Run**'s place.
+While the preview is open, its size menu sits at the left of the top bar, after the back and forward arrows, and its own buttons take **Run**'s place.
 
 | Button | What it does |
 |---|---|
@@ -63,7 +63,7 @@ If the app starts but fails, the preview shows one of these screens.
 |---|---|---|
 | "Your app couldn't start because of a code error" | Something in your project stops the app from starting. | Click **Fix with AI**, or fix the error yourself, then click **Retry**. |
 | "The app preview failed to start" | Nowa can't tell whether your project or Nowa is at fault, or the app stopped unexpectedly. | Click **Fix with AI**, which first works out where the problem is, or click **Retry**. |
-| "Your app needs more memory" | Your app used more memory than the preview gives your plan, so the preview stopped. Your app itself is fine. | On a free plan, click **Upgrade** for a bigger preview, or **Retry**. On a paid plan, click **Retry**, and **Report issue** if it keeps happening. |
+| "Your app needs more memory" | Your app used more memory than your plan's preview has. The app itself is fine. | Click **Retry**. On a free plan, **Upgrade** gets you a bigger preview. On a paid plan, click **Report issue** if it keeps happening. |
 | "The preview hit a problem on our side — your app is fine" | A problem on Nowa's side. | Click **Retry**. If it keeps happening, click **Report issue**. |
 | "Your preview session timed out" | The session closed after a while without use. | Click **Restart**. |
 
@@ -87,15 +87,7 @@ Messages from a `print` step, which writes a message of your choice to the logs,
 2. Drag the title bar to move the **Console**, drag an edge to resize it, and select text to copy it.
 3. Use the buttons at the top right of **Logs**. **Pub get** (the terminal icon) downloads your project's packages (the ready-made add-ons it uses) again, the filter button (**Show: All sources**) shows one source at a time, and **Clear** empties the list.
 
-| Source | What it shows |
-|---|---|
-| **App in Nowa** | Your app on the board, in **Play** and in Instant play. |
-| **Nowa Run** | Your app in the **Embedded preview**. |
-| **Local run** | Your app on a device, an emulator or your computer. |
-| **Web publish** | Publishing your app to the web. |
-| **Nowa** | Nowa's own messages. |
-
-When a run on a device can't start, a separate **Log** panel opens by itself, with the same filter. The **Problems** tab is covered in [Find and fix problems](problems.md).
+The filter's sources are **App in Nowa** (the board, **Play** and Instant play), **Nowa Run** (the **Embedded preview**), **Local run** (a device, an emulator or your computer), **Web publish** and **Nowa** (Nowa's own messages). When a run on a device can't start, a separate **Log** panel opens by itself, with the same filter. The **Problems** tab is covered in [Find and fix problems](problems.md).
 
 :::tip
 You don't have to read the logs yourself. Run the app, then ask Nowa AI in **Agent** mode: "Why does the app show an error when I tap Sign in? Check the logs and fix it." The agent can read your app's logs once you have run the app.

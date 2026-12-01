@@ -28,7 +28,7 @@ Nowa AI, Android and iOS builds, and code downloads also come with an allowance 
 
 ## See your plan and invoices
 
-1. On the dashboard, click **Settings** in the sidebar. In a project, click your avatar, then **General Settings**.
+1. On the dashboard, click **Settings** in the sidebar. In a project, click your avatar at the bottom of the left side bar, then **Account settings**.
 2. Click **Billing**.
 
 The page shows:
@@ -40,13 +40,15 @@ The page shows:
 
 If your account has no subscription yet, the plan part of **Billing** stays empty. Use **Upgrade your plan** in the dashboard sidebar to see the plans.
 
-The badge next to your name on the dashboard and in the avatar menu shows your plan name too.
+The badge next to your name on the dashboard, in the account menu and in **Account details** shows your plan name too.
+
+If your team uses an [organization](./workspaces.md#organizations), picking it in the dashboard sidebar switches **Billing** and **Usage** to the organization's plan and credits, and Nowa AI uses those credits while it's picked.
 
 ## Change your plan {#change-plan}
 
-1. Open **Billing** and click **Adjust Plan**. Two shortcuts lead to the same page: **Upgrade your plan** in the dashboard sidebar, and **Upgrade** in the editor's top bar on the free plan.
+1. Open **Billing** and click **Adjust Plan**. Shortcuts lead to the same page: **View plans** in **Account details**, **Upgrade your plan** in the dashboard sidebar, and **Upgrade** in the editor's top bar on the free plan.
 2. Choose **Monthly** or **Annually** under "Plans that grow with you".
-3. Click **Subscribe** on the plan you want. Your browser opens the payment page. Once you've paid, you see "Payment Successful!" and can close the tab (the desktop app has a **Close Tab** button). If the payment didn't go through, the page says "Payment Failed" with the reason.
+3. Click **Subscribe** on the plan you want. The payment page opens in a new browser tab. Once you've paid, you see "Payment Successful!" and can close the tab (the desktop app has a **Close Tab** button). If the payment didn't go through, the page says "Payment Failed" with the reason. Back in Nowa, your new plan shows up on its own.
 
 Your current plan is marked **Current**, and on a paid plan its button reads **Manage**. A card with a long feature list has a **Show** / **Hide** link. If your subscription is managed in the billing portal, every plan button opens that portal in your browser instead of a new checkout.
 
@@ -63,11 +65,9 @@ Open **Settings** → **Usage** to see how much you have left. It has two parts:
 
 Inside a project, the **AI Assistant** panel keeps you posted as you work, so you can see a limit coming:
 
-- Once you've used most of your plan's AI allowance, a ring with "N% used" appears. Point at it to see when it resets.
+- Once you've used most of your plan's AI allowance, a ring with "N% used" appears just above the message field. Point at it to see when it resets.
 - When the plan is used up, it reads "100% used · Using extra credits" if you have extra credits to keep going, or "100% used · No extra credits".
-- After your first request in a session, two counters show input and output tokens (tooltips **Input Tokens** and **Output Tokens**). Tokens are the small chunks of text an AI reads and writes, so the counters show how much went in and out. The info button next to them (tooltip **Session Details**) opens **Details**: the **Session ID**, tokens in and out, **Credits Used** for this session, and **Global Usage**, which opens **Usage**.
-
-The token counters and **Details** are for the current session.
+- After your first request in a chat, an info button appears in the panel header. Point at it to see the tokens in and out ("N in · N out"). Tokens are the small chunks of text an AI reads and writes. Click it to open **Details**: the **Session ID**, tokens in and out, **Credits Used** for this chat, and **Global Usage**, which opens **Usage**.
 
 ## Buy extra AI credits {#buy-credits}
 
@@ -76,7 +76,7 @@ Extra credits keep Nowa AI working after you've used your plan's allowance, so y
 1. Open **Usage** or **Billing** and click **Buy credits**.
 2. Under **Need more usage?**, pick one of the amounts, or pick **Other** and type a number under **Enter custom amount**.
 3. Check the summary: **Credits**, **Discount** when one applies, and **Subtotal**. Taxes may apply at checkout.
-4. Click **Checkout**. The payment page opens in your browser.
+4. Click **Checkout**. The payment page opens in a new browser tab.
 
 Not every plan can buy extra credits. If yours can't, the page says "Your current plan doesn't support buying additional credits. Upgrade to a higher tier plan to unlock this feature." with an **Upgrade Plan** button.
 
@@ -90,7 +90,7 @@ When no credits are left, the chat says "You ran out of credits." and tells you 
 
 Once your credits are back, after the reset or a top-up, **Send** works again by itself, and the banner says "Your credits are available again." Click **Continue** to let Nowa AI pick up where it stopped.
 
-The usage row under the chat also has an **Upgrade** or **Buy credits** button. It opens the list of plans or the **Buy credits** page directly.
+The usage ring above the message field also gets an **Upgrade** or **Buy credits** button. It opens the list of plans or the **Buy credits** page directly.
 
 ## Invite a friend {#invite-a-friend}
 

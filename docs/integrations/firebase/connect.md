@@ -12,7 +12,7 @@ Once you're connected, sign-in and push notifications are each a switch away, an
 ## Before you start
 
 - **A Firebase project**, and a Google account that can manage it. Nowa can't create the project for you, but it only takes a minute: see [Create a Firebase project](#create-a-firebase-project) below.
-- **Your Bundle Identifier**, set in **Settings** → **Project Details** before you connect. It's your app's unique ID, such as `com.yourcompany.recipes`. Nowa registers your Android app in Firebase under this ID and builds your iOS app's ID from it, so settle on it first. Write it in lowercase: in Nowa 3.13, capital letters can change when Nowa registers your iOS app in Firebase, and then the two IDs don't match. See [Project settings](../../account/project-settings.md).
+- **Your Bundle Identifier**, set in **Settings** → **Project Details** before you connect. It's your app's unique ID, such as `com.yourcompany.recipes`. Nowa registers your Android and iOS apps in Firebase under this ID, so settle on it first. See [Project settings](../../account/project-settings.md).
 - **On Windows?** You can connect Firebase in the Windows desktop app, but you can't test Firestore queries inside Nowa there. See [Firebase on Windows](../../troubleshooting/known-issues.md#firebase-on-windows).
 
 ## Create a Firebase project
@@ -30,7 +30,7 @@ That's all you need in the console for now. You don't have to add any apps there
 
 ## Connect your project
 
-1. Click the gear in the top bar (tooltip **Settings**), or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>.
+1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>.
 2. In the **Settings** list, click **Firebase** under **Integrations**.
 3. Click **Continue with Google**. Google's sign-in opens in a window, or in your browser if you use the desktop app.
 4. Approve the request, so Nowa can see and set up your Firebase projects. Your projects appear under **Projects**.
@@ -41,7 +41,7 @@ That's all you need in the console for now. You don't have to add any apps there
 
 Nowa names the apps it creates after your **App Name**, such as "My App (Android)-nowa", so you can spot them in the Firebase console.
 
-Why step 8 matters: in Nowa 3.13, reloading the page or closing Nowa soon after **Connect Apps** can lose the connection before it's saved. The Firebase setup then disappears from your project, your app stops building (the status bar reports that a file named `firebase_options.dart` is missing) and the **Firebase** page asks for your project again. If that happens, connect again: Nowa reuses the apps it already created. See [Known issues](../../troubleshooting/known-issues.md#firebase-reload-after-connect).
+Why step 8 matters: reloading the page or closing Nowa soon after **Connect Apps** can lose the connection before it's saved. The Firebase setup then disappears from your project, your app stops building (the status bar reports that a file named `firebase_options.dart` is missing) and the **Firebase** page asks for your project again. If that happens, connect again: Nowa reuses the apps it already created. See [Known issues](../../troubleshooting/known-issues.md#firebase-reload-after-connect).
 
 ![The Firebase page in Settings after picking a Firebase project: under Apps, the lines Android App, iOS App and Web App will be automatically created and the Connect Apps button, all highlighted.](/img/docs/integrations/integrations-firebase-connect-1.png)
 
@@ -52,7 +52,7 @@ Nowa AI can't connect Firebase for you. If you ask, it points you to **Settings*
 ## If something goes wrong
 
 - **No projects listed.** The page says "You don't have any Firebase project, please create one using firebase console!" [Create a project](#create-a-firebase-project), then click **Reload Projects**.
-- **An app can't be created.** A red banner says "Error creating apps, you  have finished your limits of apps on Firebase". Nowa shows it whenever creating one of the apps fails, not only when you've hit a limit. If your Firebase project is at its app limit, remove apps you don't use in the Firebase console. Then click the back arrow, pick your project again and click **Connect Apps**. Clicking **Connect Apps** again on the same screen doesn't finish the connection.
+- **An app can't be created.** A red banner says "Could not create the Firebase apps:" followed by Firebase's reason. If your Firebase project is at its app limit, remove apps you don't use in the Firebase console. Once you've fixed the cause, click **Connect Apps** again.
 - **The page asks you to sign in again.** Nowa remembers your Google sign-in on the device or browser you used, but Google's sign-in expires after about an hour. When it has expired, or you open the project somewhere else, the **Firebase** page shows **Connect Firebase** with **Continue with Google** again, for example after you click **Refresh/Update apps and config files**. Sign in with the same account. Your project stays connected.
 
 ## What connecting sets up
@@ -63,7 +63,7 @@ Connecting does the setup that Firebase's own guides walk developers through by 
 - **Firebase's settings files.** Nowa downloads each app's Firebase settings into your project, so your app knows which Firebase project to talk to. Android, iOS and the web each get their own settings. The macOS version of your app uses the iOS settings, and Windows and Linux versions get none.
 - **Firebase starts with your app.** As soon as your app opens, it's connected to Firebase.
 - **A home for your Firebase functions.** The sign-in functions Nowa adds later show up in Circuit under **FIREBASE**.
-- **A place for your Cloud Firestore collections and queries.** Both start empty. In Nowa 3.13 the designer has no button for adding them: see [Use Cloud Firestore](firestore.md#add-collections-and-queries).
+- **A place for your Cloud Firestore collections and queries.** Both start empty. You add them in the **Firestore** tab of the **Data** panel: see [Use Cloud Firestore](firestore.md#add-collections-and-queries).
 - **iOS 15 or later.** From now on, the iOS version of your app needs iOS 15 or later, because Cloud Firestore requires it.
 
 Working in the code? See [What Nowa adds to your code](../../code/generated-code.md#firebase).

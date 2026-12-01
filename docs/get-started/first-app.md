@@ -2,7 +2,7 @@
 title: Build your first app
 description: "Go from one sentence to a running app in about 15 minutes, without code: describe your idea, watch Nowa AI build it, change it by hand, and run it."
 sidebar_label: Build your first app
-keywords: [quickstart, first app, tutorial, get started, prompt to app, build with AI, Design mode, Make it real, Instant Play, Run, New Cloud Project, first project, no code]
+keywords: [quickstart, first app, tutorial, get started, prompt to app, build with AI, Design mode, Agent mode, Make it real, Play, Run, New Cloud Project, first project, no code]
 ---
 
 You describe an app in plain words, Nowa AI builds it on your board, and you finish with a real app running in your browser. You won't write any code along the way. The walkthrough takes about 15 minutes, and most of that is Nowa AI working while you watch.
@@ -21,8 +21,8 @@ You describe an app in plain words, Nowa AI builds it on your board, and you fin
    > A habit tracker. The home screen lists today's habits with a checkbox for each one. Another screen adds a new habit.
 
    Not sure where to start? Click one of the examples under **Or try an example prompt**. It fills the box with a full prompt you can edit, and the refresh button shows more examples.
-3. Check the mode chip at the bottom left of the box. It says **Design · Thinking**, and its menu marks **Design** with **Start here**. Keep Design: Design builds the look and flow of your app first, with demo data (sample content), so you can see and change everything before it's wired up to real data. [Modes](../ai/modes.md) explains **Plan** and **Agent**.
-4. Check the thinking level, on the slider in the same menu. Keep it on **Thinking**, or pick **Deep Thinking** for a big, complex app, so Nowa AI reasons more before it builds. On the free plan, Nowa AI uses **Instant**.
+3. Check the mode chip at the bottom left of the box. It shows the mode and the thinking level, such as **Design · Thinking**, and its menu marks **Design** with **Start here**. Keep Design: Design builds the look and flow of your app first, with demo data (sample content), so you can see and change everything before it's wired up to real data. [Modes](../ai/modes.md) explains **Plan** and **Agent**.
+4. Check the thinking level, on the slider in the same menu. Keep it on **Thinking**, or pick **Deep Thinking** for a big, complex app, so Nowa AI reasons more before it builds. Both need a paid plan: on the free plan, Nowa AI uses **Instant**.
 5. Click the send button at the bottom right of the box (tooltip **Build it**).
 
 ![The dashboard prompt box under What do you want to build? with a short habit tracker prompt typed, and the mode menu open under the Design chip (highlighted): Design marked Start here, Plan and Agent. The Thinking chip, the send button and the example prompt chips (Split the Bill and part of Shared Grocery List) are around it.](/img/docs/get-started/get-started-first-app-1.png)
@@ -39,13 +39,13 @@ The **AI Assistant** panel on the left shows each step as it happens, and new sc
 - To stop, click the red stop button at the bottom right of the chat (tooltip **Abort**). Changes made before you stop stay.
 - You don't need to save. Nowa saves your project when each run ends.
 
-**You should see:** one or more screens on the board and, at the end of the chat, a card titled **Your app design is complete**.
+**You should see:** one or more screens on the board and, at the end of the chat, a line that sums up what Nowa AI built. **Suggested next steps** often appear above the chat field with ideas for what to do next.
 
 ## 3. Change something by hand
 
 Nowa AI gave you a first version. Now make it yours: everything on the board changes with a click, and you can always undo.
 
-1. Click a widget on a screen, such as a heading or a button. The **Details** panel on the right shows its settings. If it's hard to click, or the click selects something bigger (a heading in the app bar selects the whole app bar), pick it in the **Outline** panel instead (sidebar → **Outline**), which lists every widget on the board.
+1. Click a widget on a screen, such as a heading or a button. The **Details** panel on the right shows its settings. If it's hard to click, or the click selects something bigger (a heading in the app bar selects the whole app bar), pick it in the **Outline** instead: click **Outline** at the top left of the board to open the list of every widget on it.
 2. Change a property. For a text, edit **Text** in **Details**, or double-click the text on the board and type. Colors, sizes and spacing have their own fields in **Details**.
 3. Don't like it? Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Z</kbd> to undo. Selecting counts as a step too, so press it again if the first press only changes the selection.
 
@@ -69,16 +69,15 @@ Select a widget, then type in the chat: "Make this button orange with rounded co
 
 **Play** is instant but approximate. The warning icon in the bar says "In board preview is not 100% accurate, run the app to see the real output". You run the real app in step 6.
 
-## 5. Make it real
+## 5. Make it work {#5-make-it-real}
 
-Design mode builds every screen with demo data, so your app doesn't save anything yet. **Make it real** hands your design to **Agent** mode, which makes the features work, starting with the one you pick. To keep data online and let people sign in, you also connect a backend (an online service that stores your app's data and handles sign-in, such as Supabase or Firebase): see [Connect data and services](../integrations/index.md).
+Design mode builds every screen with demo data, so your app doesn't save anything yet. **Agent** mode makes the features work, one at a time. To keep data online and let people sign in, you also connect a backend (an online service that stores your app's data and handles sign-in, such as Supabase or Firebase): see [Connect data and services](../integrations/index.md).
 
-1. On the **Your app design is complete** card, pick the feature you want first under **Pick what to make work first:**, or click **Make it real** and let Nowa AI choose. Want to change the design first? Type what you want in the chat instead.
-2. Watch the steps in the chat.
+1. Click the mode chip at the bottom left of the chat field and choose **Agent**.
+2. Ask for the feature you want first, for example: "Make the add habit screen work: save the new habit and show it on the home screen." Or pick a **Suggested next steps** entry marked **Agent**: it fills in the prompt and switches the mode for you, and nothing is sent until you click send. Want to change the design first? Ask for that instead.
+3. Watch the steps in the chat.
 
-![The editor after a finished Design-mode run of the recipe app: the board shows three screens (HomePage, SignInPage and RecipeDetailPage) side by side, and the AI Assistant panel shows the Your app design is complete card (highlighted) with the Pick what to make work first chips and the Make it real button.](/img/docs/get-started/get-started-first-app-2.png)
-
-**You should see:** **Switched to Agent mode** on the card, then new steps as Nowa AI starts making the features work.
+**You should see:** **Agent** on the mode chip, then new steps as Nowa AI makes the feature work.
 
 If you picked **Agent** on the dashboard, skip this step: Agent mode builds features as it goes.
 
@@ -90,8 +89,8 @@ Changed your mind about something Nowa AI did? Hover the dotted line above its r
 
 1. Click **Run** at the right of the top bar.
 2. Wait while Nowa starts your app. The first start can take a few minutes.
-3. Use the app in the phone frame. To change something, click **Back to board**, edit, and save. The preview restarts with your changes.
-4. To try it on your phone, click **Open on Mobile** (the QR icon in the top bar) and scan the code.
+3. Use the app in the phone frame. To change something, click the back arrow at the top left (or press <kbd>Esc</kbd>), edit, and save. The preview restarts with your changes.
+4. To try it on your phone, click **Open on mobile** (the QR icon in the top bar) and scan the code.
 
 **You should see:** your app running for real in a phone frame inside the editor.
 

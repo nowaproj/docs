@@ -7,7 +7,7 @@ keywords: [navigation, navigate, open screen, go back, back button, route, path,
 
 Navigation takes people from one screen to another and back, like from a recipe list to one recipe and back again. You add it as a step in your logic, usually on a button or a list item.
 
-New projects use GoRouter, where every screen has a path, like a web address, such as `/settings`. Older projects use Flutter's Navigator, where you pick the screen itself. You can [switch an older project to GoRouter](./router.md#switch-an-older-project-to-gorouter).
+New projects use GoRouter, where every screen has a path, like a web address, such as `/settings`. Older projects use Flutter's Navigator, where you pick the screen itself.
 
 ## How screens stack
 
@@ -21,7 +21,7 @@ The screens people open pile up like a stack of cards. Opening a screen with `pu
 | You point to a screen by | Its path, such as `/settings` | Picking the screen |
 | Web addresses, the browser's back button, deep links | Supported | Limited or not out of the box |
 
-Not sure which one your project uses? Click **Router** in the sidebar. A GoRouter project opens **Router Settings**. An older project opens **New Router System**. See [Switch an older project to GoRouter](./router.md#switch-an-older-project-to-gorouter).
+Not sure which one your project uses? Select a screen: in a GoRouter project, its **Details** shows **Route Settings**. See [Older projects that use the Navigator](./router.md#switch-an-older-project-to-gorouter).
 
 ## Give a screen a path
 
@@ -29,11 +29,10 @@ Each screen needs a route, the path that opens it. A new screen from the **Empty
 
 To set or change a path:
 
-1. Click **Router** in the sidebar. See [Open the Router panel](./router.md#open-the-router-panel).
-2. In the **Routes** list, select the screen's route.
-3. Type the path in **Path**, such as `/settings`, and press <kbd>Enter</kbd>.
+1. Select the screen by clicking its title on the board.
+2. In **Details**, under **Route Settings**, type the path in **Path**, such as `/settings`, and press <kbd>Enter</kbd>. If the screen has no route yet, this adds one.
 
-If the screen has no route yet, click **+** (**Add Route**) and choose **Route**. Select the new `/` route, type its **Path**, then click the name next to **Screen** to pick the screen. The screen's **Details** also has a **Path** field under **Route Settings**, but in Nowa 3.13 it drops every `/` you type: see [Known issues](../troubleshooting/known-issues.md#slash-in-details).
+A route nested under another starts with its parent's path, and **Path** tells you in red when it doesn't. To see all your routes at once, click the route icon (**Open Router Editor**) next to **Route Settings**: see [Set up routes in the Router panel](./router.md).
 
 To make a screen the one your app opens first, click **Make home screen** in the screen's **Details**. Nowa adds a route if the screen has none and sets it as the start location. To open the home screen only for signed-in people, see [Start on the login screen or the home screen](./router.md#start-on-login-or-home).
 
@@ -88,8 +87,8 @@ The destination screen receives data through its **Params**, so add one there fi
 
 **Path parameter**, like the `42` in `/product/42`:
 
-1. Select the destination screen, which needs a path. In **Details** → **Route Settings**, hover the **Route Parameters** row and click **+** (**Add Route Parameter**). Nowa adds `/:param1` to the **Path**. To type a path such as `/product/:id` yourself, use **Path** in the Router panel (step 2): in Nowa 3.13 the **Path** in **Details** drops every `/` you type.
-2. Open the [**Router** panel](./router.md#open-the-router-panel) and select the route. Drag the parameter's chip onto the screen's parameter under **Screen Parameters**.
+1. Select the destination screen, which needs a path. In **Details** → **Route Settings**, hover the **Route Parameters** row and click **+** (**Add Route Parameter**). Nowa adds `/:param1` to the **Path**. Or type the whole path in **Path** yourself, such as `/product/:id`.
+2. Click the route icon (**Open Router Editor**) next to **Route Settings** to open the [**Router** panel](./router.md#open-the-router-panel), and select the route. Drag the parameter's chip onto the screen's parameter under **Screen Parameters**.
 3. Navigate to `/product/` followed by `$` and a variable.
 
 **Query parameter**, like the `shoes` in `/search?q=shoes`:
@@ -110,7 +109,7 @@ Before you drag the parameter's chip onto the screen's param, set that param's *
 
 1. Select the item in the list. A **List Tile** has **On Tap** in **Details**. For any other widget, click **Add Wrapper** and choose **Gesture Detector** or **Ink Well**. See [Respond to taps and other events](./events.md).
 2. Click the button next to **On Tap**, then add a **GoRouter** node as in [Go to another screen](#go-to-another-screen). Keep **Type** on `push`, so people can come back to the list.
-3. In **Location**, type `/product/` and then `$`. In the menu, open **LOCALS**, near the end of the list, and click `element`, the tapped row. The text now reads `/product/${element}`, all of it selected, so typing now would replace it. Click right before the closing `}` (or press <kbd>End</kbd>, then <kbd>←</kbd>) and type `.id`, so it reads `/product/${element.id}`. Use the field that holds your id. If the name is wrong, the GoRouter node shows a red mark: point at it to see why. If the item is a [component](../design/components.md) with an `id` param, add the tap inside the component and pick that param after `$` instead.
+3. In **Location**, type `/product/` and then `$`. In the menu, open **LOCALS**, near the end of the list, and click `element`, the tapped row. The text now reads `/product/${element}`, with the cursor right before the closing `}`. Type `.id`, so it reads `/product/${element.id}`. Use the field that holds your id. If the name is wrong, the GoRouter node shows a red mark: point at it to see why. If the item is a [component](../design/components.md) with an `id` param, add the tap inside the component and pick that param after `$` instead.
 4. On the detail screen, wrap the widget that shows the row in a **Data Builder**. Set **Source** to **Supabase** and pick the function you made from the **Get Record by ID** template as the **Query**. Link its id input to the screen's param under **LOCALS**, then link the widgets inside to `data`. See [Show data in your UI](../integrations/show-data.md).
 5. Click **Play** on the list screen and tap a row. The list screen needs a route for navigation to work in **Play**.
 
@@ -143,7 +142,7 @@ Navigator and GoRouter nodes work in a screen's or a component's logic, such as 
 
 ## Set up routes in the Router panel {#manage-routes-in-the-router-panel}
 
-Add, nest and edit routes, choose the first screen, and switch an older project to GoRouter in [Set up routes in the Router panel](./router.md).
+Add, nest and edit routes and choose the first screen in [Set up routes in the Router panel](./router.md).
 
 ## Next steps
 

@@ -25,7 +25,7 @@ Firebase only lets people sign in with methods you've switched on in your Fireba
 A few methods need one more thing, depending on where your app runs:
 
 - **Google or Phone on Android:** add your app's fingerprints. See [Add SHA fingerprints](#sha-fingerprints) below.
-- **Phone on iPhone:** Firebase checks that each request really comes from your app. With the same Apple push setup as notifications, it checks silently: see [Set up notifications for iPhone](notifications.md#set-up-notifications-for-iphone). Without it, Firebase falls back to a reCAPTCHA check (Google's "I'm not a robot" test). Nowa 3.13 also has an iPhone catch here: see [Functions Nowa adds](#functions-nowa-adds).
+- **Phone on iPhone:** Firebase checks that each request really comes from your app. With the same Apple push setup as notifications, it checks silently: see [Set up notifications for iPhone](notifications.md#set-up-notifications-for-iphone). Without it, Firebase falls back to a reCAPTCHA check (Google's "I'm not a robot" test). There's one more iPhone catch: see [Functions Nowa adds](#functions-nowa-adds).
 - **Google or Phone on the web:** Firebase only allows them on web addresses it knows. In the console, open the **Settings** tab of **Authentication**, find **Authorized domains** and click **Add domain** for each address your web app uses, such as the one Nowa gives you when you [publish to the web](../../publish/web.md) or your own domain.
 
 Firebase's guides cover each method: [Email/Password](https://firebase.google.com/docs/auth/flutter/password-auth), [Google](https://firebase.google.com/docs/auth/flutter/federated-auth) and [Phone](https://firebase.google.com/docs/auth/flutter/phone-auth).
@@ -42,9 +42,9 @@ Now tell Nowa which methods to set up in your app.
 
 ![The Available Providers page opened from Add Provider: the note about enabling the selected providers in Firebase Authentication, then the Email/Password tile with a green check mark and the Google and Phone tiles with plus buttons. The note and the three tiles are highlighted.](/img/docs/integrations/integrations-firebase-auth-1.png)
 
-If adding **Google** shows the red message "Exception: Must Enable Google Authentication on Firebase", Google isn't switched on in the Firebase console yet. Turn it on there, then try again.
+If adding **Google** shows the red message "Must Enable Google Authentication on Firebase", Google isn't switched on in the Firebase console yet. Turn it on there, then try again.
 
-If your iOS app offers **Google** sign-in, read [App Store Review Guideline 4.8 Login Services](https://developer.apple.com/app-store/review/guidelines/#login-services) before you submit it. It names Google Sign-In. And if people can create accounts in your iOS app, Apple also requires a way to delete the account inside the app. The functions Nowa adds don't include one: see [Follow Apple's rules](../../publish/ios.md#store-rules).
+If your iOS app offers **Google** sign-in, read [App Store Review Guideline 4.8 Login Services](https://developer.apple.com/app-store/review/guidelines/#login-services) before you submit it. It names Google Sign-In. And if people can create accounts in your app, the App Store and Google Play both require a way to delete the account in it: that's what `deleteAccount()` is for. See [Follow Apple's rules](../../publish/ios.md#store-rules) and [Follow Google Play's rules](../../publish/android.md#store-rules).
 
 ## Functions Nowa adds
 
@@ -56,6 +56,7 @@ Each switch and provider adds ready-made functions. You find them in Circuit, in
 | `isUserSignedIn()` | **Authentication** | Answers yes (true) when someone is signed in. |
 | `currentUser` | **Authentication** | The signed-in user, such as their email, or nothing when nobody is signed in. |
 | `sendVerificationEmail()` | **Authentication** | Emails the signed-in user a link to confirm their address, if it isn't confirmed yet. |
+| `deleteAccount()` | **Authentication** | Deletes the signed-in user's account. Answers true once it's gone, and false when nobody is signed in or Firebase wants a recent sign-in: sign the person in again, then call it again. |
 | `signUpWithEmailAndPassword(email, password)` | **Email/Password** | Creates an account with that email and password. The new user is signed in right away. |
 | `signInWithEmailAndPassword(email, password)` | **Email/Password** | Signs in someone who already has an account. |
 | `sendPasswordResetEmail(email)` | **Email/Password** | Emails a link to choose a new password. |
@@ -63,11 +64,7 @@ Each switch and provider adds ready-made functions. You find them in Circuit, in
 | `verifyPhoneNumber(phoneNumber)` | **Phone** | Texts a code to that number and returns a verification ID. |
 | `signInWithPhoneNumber(verificationId, smsCode)` | **Phone** | Signs in with the verification ID and the code the user typed. |
 
-**Google** also adds the settings your iOS app needs for it. **Phone** needs one too (Firebase uses it for the reCAPTCHA check), but in Nowa 3.13 it's only added while **Google** is on as well. Without it, your iPhone app closes as soon as it tries to send the code, so try phone sign-in on an iPhone before you offer it there.
-
-:::note
-In Nowa 3.13, the **Google** provider writes `signInWithGoogle()` for an older version of Google's sign-in package than the one Nowa installs. Instant Play doesn't show it, but a real build of your app (**Run** or a cloud build) fails with errors that mention `GoogleSignIn`. If you see them, this is the cause. Turning **Google** off removes the function and the package.
-:::
+**Google** also adds the settings your iOS app needs for it. **Phone** needs one too (Firebase uses it for the reCAPTCHA check), but Nowa only adds it while **Google** is on as well. Without it, your iPhone app closes as soon as it tries to send the code, so try phone sign-in on an iPhone before you offer it there.
 
 ## Use the functions in your screens
 
@@ -97,6 +94,7 @@ A complete email sign-in is a handful of small screens and buttons. Here's how e
 | **Sign in** button on your sign-in screen | `signInWithEmailAndPassword` |
 | **Forgot password?** button | `sendPasswordResetEmail`, with the email the person typed. |
 | **Sign out** button, for example on a profile screen | `signOut`. Then open your sign-in screen. |
+| **Delete account** button on the same screen | `deleteAccount`. If it answers false, ask the person to sign in again first. |
 
 For each screen, add the text fields first and keep what people type in [variables](../../logic/variables.md) (a variable is a value your screen remembers, such as the email someone typed). Then wire the button as in the steps above. In **onError**, show a short message, for example with a [snackbar](../../logic/popups.md), so people know when their password is wrong or the email is already taken.
 
@@ -104,7 +102,7 @@ For each screen, add the text fields first and keep what people type in [variabl
 
 ## Test sign-in in Nowa
 
-In Instant Play (**Play**), `signInWithGoogle()`, `signUpWithEmailAndPassword()`, `signInWithEmailAndPassword()` and `signInWithPhoneNumber()` don't contact Firebase. Each opens a preview dialog instead, so you can try both outcomes without real accounts. Choose **Test with fake user** to simulate success, or the other button to simulate an error. The Google dialog uses **Test with fake Google user** and **Test error signing in**.
+When you try a screen with [**Play**](../../test/instant-play.md), `signInWithGoogle()`, `signUpWithEmailAndPassword()`, `signInWithEmailAndPassword()`, `signInWithPhoneNumber()` and `deleteAccount()` don't contact Firebase. Each opens a preview dialog instead, so you can try each outcome without real accounts. Choose **Test with fake user** to simulate success, or the other button to simulate an error. The Google dialog uses **Test with fake Google user** and **Test error signing in**, and **Delete Account Preview** has **Test account deleted**, **Test recent sign-in needed** and **Test error deleting**.
 
 In the same way, `currentUser` returns a placeholder user whose values read `[email]` and `[displayName]`, and `isUserSignedIn()` returns false. To try real sign-in, run your app on a simulator or a device. See [Run on a device or emulator](../../test/devices.md).
 
@@ -132,7 +130,7 @@ Your Android app can be signed with different keys, depending on how it reaches 
 
 Rather not use a terminal? Test sign-in with a release build instead: its `.apk` installs straight on your phone and is signed with your Nowa key from step 3. See [Download your files](../../publish/android.md#download-your-files).
 
-When you paste a fingerprint, keep its colons but leave out the `SHA1:` label that `keytool` prints in front of it. Nowa treats a value of exactly 59 characters as SHA-1 and anything else as SHA-256.
+When you paste a fingerprint, leave out the `SHA1:` label that `keytool` prints in front of it. Colons and spaces don't matter: Nowa tells a SHA-1 from a SHA-256 by its length. A value that's neither shows "Enter a SHA-1 (40 hex digits) or SHA-256 (64 hex digits) fingerprint."
 
 ![The SHA fingerprints page after clicking Setup: No keys found, the Release key section with SHA-1 and SHA-256 values and an Add button on each (highlighted), and the Add a key section with the keytool command, the Enter SHA-1 or SHA-256 field and Add Key (highlighted).](/img/docs/integrations/integrations-firebase-auth-2.png)
 
@@ -140,7 +138,7 @@ Google's own guides explain the keys: [Client authentication](https://developers
 
 ## Turn Authentication off
 
-Turn off **Authentication** to remove every function in the table above except `sendPasswordResetEmail()`, which stays behind. Nowa also switches the providers off and removes the sign-in package that function relies on, so it can't work any more and can break your app's build. To remove it, ask Nowa AI in **Agent** mode, for example "Delete the sendPasswordResetEmail function from my Firebase service", then check that **Problems** shows no errors and that your app runs. If you work in code yourself, you can delete it in [code mode](../../code/code-mode.md).
+Turn off **Authentication** to remove every function in the table above. Nowa also switches the providers off and takes the sign-in packages out of your app, so remove any buttons or logic that still call these functions first.
 
 ## Next steps
 

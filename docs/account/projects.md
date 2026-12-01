@@ -75,14 +75,14 @@ The number next to **Projects** counts the cloud projects in the workspace you'r
 - The grid and list buttons switch the layout.
 - **Load More** appears at the bottom when you have more projects than fit.
 
-Each card shows a cover picture (or the project's first letter) and the name. Under the name you see the project's internal name, such as `my_app`, when it differs from the name you gave it. Otherwise, and while you point at the card, that line says when you last edited the project, such as "Edited 5m ago". List rows show the name, a **Cloud** or **Local** badge and, unless the window is narrow, the edit time. The cover is a snapshot of your board, updated each time you save, unless you pick your own under **Project Details** → **Sharing**.
+Each card shows a cover picture (or the project's first letter), the name and when you last edited the project, such as "Edited 5m ago", or "Edited Jan 11" after a month. List rows show the name, a **Cloud** or **Local** badge and, unless the window is narrow, the edit time. The cover is a snapshot of your board, updated each time you save, unless you pick your own under **Project Details** → **Sharing**.
 
 **RECENTS** in the sidebar lists up to five recently edited projects from the workspace you're viewing, with their edit times. Click one to jump straight back in.
 
 Nowa remembers the workspace and the sort order you chose, on this device.
 
 :::tip
-Can't see a project? Check the workspace switcher in the sidebar: each workspace lists only its own projects. Local projects appear only in the desktop app, under **On this device**, and only while **Personal** is selected.
+Can't see a project? Check the workspace switcher in the sidebar, and the organization picker if you have one: each workspace lists only its own projects. Local projects appear only in the desktop app, under **On this device**, and only while **Personal** is selected.
 :::
 
 ## Use the project menu {#project-menu}
@@ -104,14 +104,14 @@ Click ⋮ on a project card or row.
 **Delete** opens a confirmation that says "This action cannot be reversed." Click **Delete Project** to go ahead. A cloud project is removed from your account.
 
 :::warning
-**Delete** on a local project also erases its folder from your computer, and Nowa can't bring it back, although the confirmation doesn't mention the folder. To keep the files, use **Remove from list**. If the project sits inside a larger Git repository, **Delete** only removes it from the list and says "The files stay on disk." The exact rules are in [Work with local projects](../code/local-projects.md#remove-from-list-or-delete).
+**Delete** on a local project that Nowa created also erases its folder from your computer, and Nowa can't bring it back. The confirmation names the folder, and its button reads **Delete Project and Files**. To keep the files, use **Remove from list**. A local project you imported or cloned, or one inside a Git repository, is only taken off the list: Nowa asks **Remove "name" from Nowa?** and says "The files stay on disk." The exact rules are in [Work with local projects](../code/local-projects.md#remove-from-list-or-delete).
 :::
 
 ## Fix "Project not found" {#project-not-found}
 
 If a local project's folder was moved, renamed or deleted, opening it shows **Project not found** and the old location. Point Nowa at the folder's new place and you're back where you left off:
 
-- Click **Locate folder** and pick the project's folder. If the folder you pick isn't a Flutter project, Nowa says "Exception: Chosen folder is not a nowa project or a flutter project".
+- Click **Locate folder** and pick the project's folder. If the folder you pick isn't a Flutter project, Nowa says "Chosen folder is not a nowa project or a flutter project".
 - If Nowa found a matching folder next to the old one, click its button, such as **Use my_app**.
 
 **Remove from projects** drops the project from your list, and **Back to dashboard** leaves it for now. A cloud project shows **Try again** instead. [Work with local projects](../code/local-projects.md) covers this screen in full.

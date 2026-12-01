@@ -2,7 +2,7 @@
 title: Read and write Supabase data
 description: Create a Supabase table with the right access rules, turn it into ready-made queries with templates or Nowa AI, test them in the editor and show the results in your app.
 sidebar_label: Read and write data
-keywords: [Supabase database, Supabase table, create table, Table Editor, SQL Editor, Query Templates, Generate a Query, CRUD, getAll, getById, create, update, delete, select, insert, stream, realtime, Enable Realtime, RPC, Other Functions, Edit Code, Query Source Code, Testing values, RLS, row level security, policy, model, Data Builder, Supabase queries]
+keywords: [Supabase database, Supabase table, create table, Table Editor, SQL Editor, Query Templates, Generate a Query, Add query, CRUD, getAll, getById, create, update, delete, select, insert, stream, realtime, Enable Realtime, RPC, Edge functions, Other Functions, Run, Edit Code, Query Source Code, Testing values, RLS, row level security, policy, model, Data Builder, Supabase queries]
 ---
 
 Your app's data lives in tables in your Supabase database, a bit like spreadsheets: a `todos` table has a column for each detail, such as the title and whether it's done, and a row for each to-do. Your app works with those rows through queries, requests such as "give me all my to-dos". Query Templates turn a table into ready-made functions that run them, Nowa AI writes any other query you need, and you can test each one right in the editor before you build a screen around it.
@@ -19,13 +19,13 @@ Nowa has no table editor, so you create tables in Supabase, or let Nowa AI do it
 
 ### With Nowa AI
 
-This is the quickest way. Turn on the Supabase connector with the Supabase icon in the chat field, switch to **Agent** mode and describe the table and who may use it, for example: "Create a todos table with a title and a done column, where each signed-in user can only see, add, change and delete their own rows." Nowa AI shows you each change for approval before it runs it, unless **Auto-approve tools** is on. Then open ⋮ → **Tables** in the **Supabase** panel to see the new table. See [Connect Figma and Supabase to Nowa AI](../../ai/connectors.md).
+This is the quickest way. Turn on the Supabase connector with the Supabase icon in the chat field, switch to **Agent** mode and describe the table and who may use it, for example: "Create a todos table with a title and a done column, where each signed-in user can only see, add, change and delete their own rows." Nowa AI shows you each change for approval before it runs it, unless **Auto-approve tools** is on. Then open **More** (⋯) → **Tables** in the **Supabase** tab of the **Data** panel to see the new table. See [Connect Figma and Supabase to Nowa AI](../../ai/connectors.md).
 
 ### In the Supabase dashboard
 
 Prefer to set it up yourself? Supabase's **SQL Editor** runs ready-made instructions for you, so you can create the table and its rules in one go:
 
-1. In Nowa, click ⋮ in the **Supabase** panel, then **Open Supabase**.
+1. In Nowa, click **More** in the **Supabase** tab, then **Open Supabase**.
 2. Open the **SQL Editor**.
 3. Paste the snippet below and click **Run**.
 4. Open the **Table Editor** to check that `todos` is there.
@@ -75,12 +75,12 @@ Prefer clicking? In the **Table Editor**, click **New table**, enter a **Name** 
 
 Supabase is also changing how new tables are shared: on newer projects, and on every project from 30 October 2026, a new table doesn't let your app in until access is granted. Without that access, tests show **RLS Policy Error** even when your policies are right. The snippet above grants that access. If a table you made in the Table Editor shows this, ask Nowa AI, for example: "Give signed-in users access to the shop_items table."
 
-Tables you make in the SQL Editor or the Table Editor aren't recorded as migrations (the saved, step-by-step history of how your tables were built), so **Pull Backend Files** can't save them into your project later. If you plan to share or copy your backend, ask Nowa AI to create the tables through migrations instead (see [Manage your Supabase backend](backend.md)).
+Tables you make in the SQL Editor or the Table Editor aren't recorded as migrations (the saved, step-by-step history of how your tables were built), so **Pull backend files** can't save them into your project later. If you plan to share or copy your backend, ask Nowa AI to create the tables through migrations instead (see [Manage your Supabase backend](backend.md)).
 
 ## Add a query from a template
 
-1. In the **Supabase** panel, click **+** next to **Generate a Query**. The **Add Supabase Function** dialog opens.
-2. Click **Query Templates** ("CRUD operations": create, read, update and delete). If you see **No Tables Found**, click **Fetch Tables**. Created a table after you connected? Open ⋮, then **Tables**, which refreshes the list. Connected with **Use Keys** and still no tables after **Fetch Tables**? Authorize Nowa once with **Connect** (see [Connect with keys](connect.md#connect-with-keys)).
+1. In the **Supabase** tab, click **+** (**Add query**) next to the search field. The **Add Supabase Function** dialog opens.
+2. Click **Query Templates** ("CRUD operations": create, read, update and delete). If you see **No Tables Found**, click **Fetch Tables**. Created a table after you connected? Open **More**, then **Tables**, which refreshes the list. Connected with **Use API keys** and still no tables after **Fetch Tables**? Authorize Nowa once with **Connect** (see [Connect with keys](connect.md#connect-with-keys)).
 3. Click a template from the table below.
 4. Click the table you want. You can search the list.
 5. Choose a model. Click **Create new model class** (Nowa suggests a name such as `TodosModel`) or pick one under **Use Existing Model**. Nothing is selected until you click.
@@ -96,17 +96,17 @@ Tables you make in the SQL Editor or the Table Editor aren't recorded as migrati
 | **Update Record** | Updates an existing record by ID | `updateTodos(id, data)` returns the updated row |
 | **Delete Record** | Deletes a record by ID | `deleteTodos(id)` |
 
-Each function is named after its action and the table, with the first letter of the table name capitalized. That's the name you'll pick in Circuit and in a Data Builder. The ID templates look for a column named `id`, and its type decides whether `id` is a number or text.
+Each function is named after its action and the table, with each word of the table name capitalized: `shop_items` gives `getAllShopItems`. That's the name you'll pick in Circuit and in a Data Builder. The ID templates look for a column named `id`, and its type decides whether `id` is a number or text.
 
 The templates don't filter, sort or page the results. For that, ask Nowa AI (see the next section) or change the code with **Edit Code**. Generating the same template for the same table again replaces the earlier function. For the other templates on that table, pick the model you already made under **Use Existing Model**, so they share it.
 
 A data model describes one row of your table: it has one field per column, so your screens can show `title` or `done` directly. Nowa maps each column by the type Supabase reports: string columns become **String** (text), integer columns **int** (whole numbers) and boolean columns **bool** (yes or no). Any other type becomes **dynamic**, which can hold any value, and every field can be empty. **Use Existing Model** lists the data models already in your project. See [Data models](../../logic/models.md).
 
-Before you test **Create Record** or **Update Record**, know that they send every field of the data model, including the ones you leave empty, and Supabase doesn't fill in an empty field for you. So on a table where Supabase fills in some columns itself, such as the automatic `id`, the creation time or the owner, the test can fail. To add or change rows, a function from Nowa AI that only sends the columns you need is often simpler (see the next section).
+**Create Record** and **Update Record** send only the fields you fill in, so Supabase fills in the rest itself, such as the automatic `id`, the creation time or the owner. The flip side: **Update Record** can't clear a column, so ask Nowa AI for a function that does (see the next section).
 
 ## Ask Nowa AI for other queries {#ask-nowa-ai}
 
-Templates cover the basics. For anything else, such as a filtered list, a sorted feed, or several queries at once, ask Nowa AI in **Agent** mode. Ask for the functions in `SupabaseService`, so they show up in the panel with the right badge, ready to test. With the Supabase connector on, Nowa AI can also look at your tables. Try:
+Templates cover the basics. For anything else, such as a filtered list, a sorted feed, or several queries at once, ask Nowa AI in **Agent** mode. Ask for the functions in `SupabaseService`, so they show up in the **Supabase** tab, ready to test. With the Supabase connector on, Nowa AI can also look at your tables. Try:
 
 - "Add a function to SupabaseService that adds a todo with a title for the signed-in user."
 - "Create functions to update a todo's title, mark a todo as done, and delete a todo."
@@ -117,13 +117,15 @@ Then test each new function, as the next section shows.
 
 ## Test a function {#test-a-function}
 
-1. Click a function in the **Supabase** panel. A panel opens at the bottom of the editor, titled with the function's name, for example **Testing getAllTodos**.
+1. Click a function in the **Supabase** tab. A panel opens at the bottom of the editor, titled with the function's name, for example **Testing getAllTodos**.
 2. Under **Testing values**, fill in one field for each input of the function. A function without inputs shows "No parameters to test". For a function that needs a row's ID, copy it from your table in Supabase's **Table Editor**.
 3. Click **Run** to run the function on your real project. Until then the result area says "Run test to see result".
 
+To test faster, point at a function in the tab and click **Run**. The test panel opens and runs it straight away.
+
 ![The bottom panel titled Testing getAllTodos (highlighted) after Run: on the left the result, a list of 3 items, each an instance of TodosModel with id, created_at, title (Buy milk, Write docs, Walk the dog) and done. On the right, Testing values reads No parameters to test, above the Run button (highlighted) and Edit Code.](/img/docs/integrations/integrations-supabase-database-2.png)
 
-Ran a function that adds, changes or deletes rows? Open the table in Supabase's **Table Editor** (⋮ → **Open Supabase**) to see the change for yourself.
+Ran a function that adds, changes or deletes rows? Open the table in Supabase's **Table Editor** (**More** → **Open Supabase**) to see the change for yourself.
 
 What the result area can show:
 
@@ -157,12 +159,12 @@ A live query keeps your screen up to date: when a row changes in Supabase, your 
 2. Ask Nowa AI in **Agent** mode, for example: "Add a function that streams my todos, so the list updates live." If you edit code yourself, see [What Nowa adds to your code](../../code/generated-code.md#supabase).
 3. Click the function and click **Run**. The panel shows **Streaming** and updates as rows change. It keeps listening until you run it again or close the panel.
 
-## RPC and other functions
+## RPC and edge functions {#rpc-and-other-functions}
 
-Two sections fill up from code, not from templates:
+Two groups fill up from code, not from templates:
 
 - **RPC** lists functions that run a database function, a small program stored in your Supabase database, for example one that totals an order.
-- **Other Functions** lists functions that call a Supabase Edge Function, a small program that runs on Supabase's servers, for example one that sends a welcome email.
+- **Edge functions** lists functions that call a Supabase Edge Function, a small program that runs on Supabase's servers, for example one that sends a welcome email.
 
 Ask Nowa AI to create them with the Supabase connector. You test them and use them in your app like any other function.
 

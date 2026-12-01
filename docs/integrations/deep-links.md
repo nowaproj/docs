@@ -1,6 +1,6 @@
 ---
 title: Deep links
-description: Let links open your app, from a custom URL scheme such as myapp:// or from https links on your own domain, and send people straight to the right screen.
+description: Let links open your app, from a custom URL scheme such as myapp:// or from https links on your own domain, then add the logic that takes people to the right screen.
 sidebar_label: Deep links
 keywords: [deep links, deep linking, app links, universal links, url scheme, custom scheme, host, open app from link, assetlinks.json, route path]
 ---
@@ -16,7 +16,7 @@ Decide which links you need:
 
 ## Turn on deep links
 
-1. Click the gear in the top bar (**Settings**) or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Deep Links**.
+1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Deep Links**.
 2. Turn on **Enabled**.
 3. Under **Configuration**, fill in **URL Scheme**, **Host** or both.
 4. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark confirms the save.
@@ -32,26 +32,14 @@ From now on, your app handles these links itself, so the next step is the logic 
 
 | Field | Opens your app from | Works on |
 |---|---|---|
-| **URL Scheme** | Links like `myapp://open.my.app/products/12` | iOS and Android |
+| **URL Scheme** | Links like `myapp://products/12` | iOS and Android |
 | **Host** | Links like `https://example.com/products/12` | Android only |
-
-:::note[Save Host too, so Android gets your scheme]
-Currently, saving **URL Scheme** updates only your iOS app right away. Android gets your scheme the next time Nowa updates its Android settings, for example when you save **Host**. To add a scheme without a host, save any **Host**, then clear it again. Before you rely on it, open a link on an Android device or emulator.
-:::
 
 Things to know:
 
-- **Write your links with `open.my.app`.** On Android, Nowa registers your scheme together with the host `open.my.app`, so a link looks like `myapp://open.my.app/products/12`. The same link works on iOS, which only looks at the scheme.
 - **Web links open your app on Android only.** On iPhone, web links need Apple's Universal Links, which Nowa doesn't set up. Apple's guide explains them: [Supporting universal links in your app](https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app).
 - **For web links, Android checks that the domain is yours.** Your website must publish a small verification file, `https://example.com/.well-known/assetlinks.json` for the domain `example.com`. Android's [App Links guide](https://developer.android.com/training/app-links) shows what goes in it.
-
-## Use deep links with Google Sign-In {#with-google-sign-in}
-
-Google sign-in adds its own link entry to your iPhone app: once you save the **iOS Client ID** on the [Google Sign-In](./google-sign-in.md) page, or when Firebase handles Google sign-in for you. Together with a **URL Scheme**, Nowa currently writes two separate entries where iOS expects one, so iOS may ignore one of them: either your links or Google sign-in may not work on iPhone.
-
-You can ask Nowa AI in **Agent** mode to combine them, for example: "In ios/Runner/Info.plist, merge the two CFBundleURLTypes entries into one, so both my deep link scheme and Google Sign-In keep working." Nowa can't check the result for you, so afterwards try both a link and Google sign-in on an iPhone or the iOS simulator. If something goes wrong, **Restore Checkpoint** in the chat undoes Nowa AI's changes.
-
-Nowa can undo the merge later. It rebuilds your iPhone app's settings file from your project settings each time you change something that goes into it, such as the **URL Scheme**, the **iOS Client ID**, the AdMob **iOS App ID**, an iOS permission or the **App Name** (see the warning in [Set permissions](../account/project-settings.md#set-permissions)). That brings the two entries back, so after such a change, merge them again and test once more.
+- <Anchor id="with-google-sign-in" />**Deep links and Google sign-in work together.** [Google Sign-In](./google-sign-in.md), on its own or through Firebase, adds a link of its own to your iPhone app. Nowa keeps it next to your **URL Scheme**, so both keep working.
 
 ## Handle the link in your app
 

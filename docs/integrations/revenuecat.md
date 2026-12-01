@@ -34,7 +34,7 @@ The real stores each need a little setup of their own before you can sell. Apple
 
 ## Turn on RevenueCat and add your keys {#turn-on-revenuecat}
 
-1. Click the gear (**Settings**) in the top bar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **RevenueCat**.
+1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **RevenueCat**.
 2. Turn on **Enabled**. Nowa sets up everything your app needs to talk to RevenueCat and starts it each time your app opens, so you can go straight to your keys.
 3. Under **Configuration**, paste the public key for each platform you ship. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark shows it's saved.
 
@@ -103,14 +103,15 @@ Once Nowa AI is done, open **Problems** to make sure nothing is flagged, then te
 
 ### Build your own buy buttons
 
-Prefer to design your own offer screen instead of the paywall? Nowa's setup includes two RevenueCat steps for that, grouped under `RevenuecatService`. In Circuit, hover the dot under the top node, click **+** and search for `RevenuecatService`. Click it to see its steps:
+Prefer to design your own offer screen instead of the paywall? Nowa's setup includes three RevenueCat steps for that, grouped under `RevenuecatService`. In Circuit, hover the dot under the top node, click **+** and search for `RevenuecatService`. Click it to see its steps:
 
 - `fetchOfferings` loads the offerings you set up in RevenueCat.
 - `purchasePackage` buys one package from an offering.
+- `restorePurchases` gets back what someone already bought, for example on a new phone. Call it when they tap your "Restore purchases" button.
 
-The third one, `configureRevenuecat`, is the start-up step Nowa already runs each time your app opens, so you don't need it.
+The fourth one, `configureRevenuecat`, is the start-up step Nowa already runs each time your app opens, so you don't need it.
 
-Both steps work with RevenueCat's own data, such as the package someone picked, so the easiest way to connect them is to ask Nowa AI, for example: "On the Upgrade screen, list the packages of my default RevenueCat offering, buy the one the user taps, and add a Restore purchases button." With your own screen, keep that restore button: Apple's guideline [3.1.1](https://developer.apple.com/app-store/review/guidelines/#in-app-purchase) asks for "a restore mechanism for any restorable in-app purchases".
+These steps work with RevenueCat's own data, such as the package someone picked, so the easiest way to connect them is to ask Nowa AI, for example: "On the Upgrade screen, list the packages of my default RevenueCat offering, buy the one the user taps, and add a Restore purchases button that calls restorePurchases." With your own screen, keep that restore button: Apple's guideline [3.1.1](https://developer.apple.com/app-store/review/guidelines/#in-app-purchase) asks for "a restore mechanism for any restorable in-app purchases".
 
 ## Before you publish
 

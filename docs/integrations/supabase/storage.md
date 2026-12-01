@@ -17,7 +17,7 @@ Supabase Storage keeps your app's files, such as profile photos, product picture
 
 The templates don't create buckets, so make one in Supabase first, or ask Nowa AI to do it with the Supabase connector.
 
-1. In Nowa, click ⋮ in the **Supabase** panel, then **Open Supabase**.
+1. In Nowa, click **More** (⋯) in the **Supabase** tab of the **Data** panel, then **Open Supabase**.
 2. Open the **Storage** page and click **New bucket**.
 3. Enter a name for the bucket, such as `avatars`.
 4. Choose whether the bucket is public. Buckets are private unless you make them public.
@@ -65,7 +65,7 @@ These policies let every signed-in user work with every file in the bucket, so y
 
 ## Add the storage functions
 
-1. In the **Supabase** panel, click **+** next to **Generate a Query**.
+1. In the **Supabase** tab, click **+** (**Add query**) next to the search field.
 2. Click **Storage Templates** ("File operations").
 3. Click a template. Nowa generates the function straight away, shows `Function "uploadFile" generated successfully!` and closes the dialog. The function appears under **Storage**.
 

@@ -2,7 +2,7 @@
 title: What Nowa adds to your code
 description: The files, classes, functions, packages and platform settings Nowa adds to your Flutter project for each feature, for when you read or edit the code yourself.
 sidebar_label: What Nowa adds
-keywords: [generated code, files, classes, services, lib folder, main.dart, packages, pubspec, platform files, Info.plist, AndroidManifest, integrations code, hybrid approach, .nowa, settings.json, router.dart, GoRouter, AppConstants, SupabaseService, FirebaseService, FirestoreService, NotificationService, StripePaymentService, RevenuecatService, codemagic.yaml, Podfile, MainActivity]
+keywords: [generated code, files, classes, services, lib folder, main.dart, packages, pubspec, platform files, Info.plist, AndroidManifest, integrations code, hybrid approach, .nowa, settings.json, router.dart, GoRouter, AppConstants, SupabaseService, FirebaseService, FirestoreService, NotificationService, StripePaymentService, RevenuecatService, codemagic.yaml, Podfile, MainActivity, material_ui, cupertino_ui, nowa_runtime, Flutter 3.50.1, ARB, l10n.yaml, AppLocalizations, NowaWebView, VideoPlayerView]
 ---
 
 Everything you build in Nowa ends up as ordinary Flutter code in your project, and this page shows you where it lives. Look up a feature to see the files, classes, packages and platform settings Nowa added when you turned it on, and what goes away when you turn it off. You never need any of this to build your app with Nowa AI and the board: it's here for the moments you open the code yourself, in [code mode](code-mode.md) or [VS Code](vs-code.md).
@@ -57,53 +57,57 @@ See [Find and fix problems](../test/problems.md#fix-a-problem-with-one-click).
 | `name` | The **Package Name**. For a new local project Nowa builds it from the project name: lowercase, spaces become underscores, and a leading digit is spelled out, so `1project` becomes `one_project`. An imported project keeps the name it has. |
 | `version` | **Build version** and **Build number** together, as in `1.3.4+7`. Flutter passes them to iOS as `CFBundleShortVersionString` and `CFBundleVersion`, and to Android as `versionName` and `versionCode`. New projects start at `1.0.0+1`. |
 | `dependencies` | Your packages. See [Packages](#packages). |
-| `flutter:` → `assets:` and `fonts:` | Rebuilt from your `assets/` folder. See [Images and other assets](#assets) and [Fonts and icons](#fonts-and-icons). Nowa also keeps `uses-material-design: true`. |
+| `flutter:` → `assets:` and `fonts:` | Kept in step with your `assets/` folder. See [Images and other assets](#assets) and [Fonts and icons](#fonts-and-icons). Nowa also keeps `uses-material-design: true`, adds `generate: true` once your app has [translations](#localization), and `config:` → `enable-swift-package-manager: false` with [AdMob](#admob). |
 
-### Platform files Nowa rebuilds
+Nowa edits `pubspec.yaml` in place, so the comments, quoting and layout of everything it doesn't change stay as you wrote them.
 
-Nowa generates these files from its own templates plus your settings, and writes each one whole when a setting that feeds it changes:
+### Platform files {#platform-files-nowa-rebuilds}
 
-| File | Rebuilt when you change |
+For the **App Name**, the **Bundle Identifier** and permissions, Nowa changes only its own lines and keeps the rest of each file: `android:label` in the manifest, `CFBundleDisplayName` and `CFBundleName` in `Info.plist`, one `uses-permission` line or `Info.plist` key, and `namespace` and `applicationId` in `android/app/build.gradle.kts`. Background modes a package needs, such as `remote-notification` for push notifications, are added to `UIBackgroundModes` the same way, next to any you have.
+
+For the settings below, Nowa writes the whole file again, from its own template plus your settings:
+
+| File | Written whole when you change |
 |---|---|
-| `android/app/src/main/AndroidManifest.xml` | The **App Name**, an Android permission (including one an integration turns on, such as **Boot Completed** for push notifications), the AdMob **Android App ID**, the Google Maps **Android API Key** or the Deep Links **Host** |
-| `android/app/build.gradle.kts` | The **Bundle Identifier**, the Firebase connection or push notifications |
+| `android/app/src/main/AndroidManifest.xml` | The AdMob **Android App ID**, the Google Maps **Android API Key**, or the Deep Links **URL Scheme** or **Host** |
+| `android/app/build.gradle.kts` | The Firebase connection, or a package that needs core library desugaring, such as push notifications |
 | `android/settings.gradle.kts` | The Firebase connection |
-| `ios/Runner/Info.plist` | The **App Name**, an iOS permission or its message (including one an integration turns on, such as **Camera** for a Stripe deploy), the AdMob **iOS App ID**, the Google Sign-In **iOS Client ID**, the Firebase **Google** or **Phone** sign-in provider, or the Deep Links **URL Scheme** |
+| `ios/Runner/Info.plist` | The AdMob **iOS App ID**, the Google Sign-In **iOS Client ID**, the Firebase **Google** or **Phone** sign-in provider, or the Deep Links **URL Scheme** |
 | `ios/Podfile` | An integration that needs a newer iOS version: `platform :ios, '...'` is set to the highest one |
 | `ios/Runner/AppDelegate.swift` | The Google Maps **iOS API Key** |
 | `web/index.html` | The Google Maps **Web API Key**. The **App Name** changes only its `<title>` line. |
 
-Turning one of those integrations off rebuilds its files too. And when you open a project whose `web/index.html` still uses Flutter's older web loader (it doesn't load `flutter_bootstrap.js`), Nowa replaces that file with its own template.
+Turning one of those integrations off writes its files again too. And when you open a project whose `web/index.html` still uses Flutter's older web loader (it doesn't load `flutter_bootstrap.js`), Nowa replaces that file with its own template.
 
 :::warning
-A rebuilt file keeps only what Nowa's template and your settings put in it. Anything you added by hand, or that an imported project already had, is gone at the next rebuild. The one exception is permissions: the first time Nowa opens a project, it records the Android permissions in the manifest, and the iOS ones on its own list, and keeps writing those. Commit your project with [Git](git.md) before you change permissions, the **App Name**, the **Bundle Identifier** or an integration, so you can compare and put back what you need.
+A file Nowa writes whole keeps only what Nowa's template and your settings put in it. Anything else, added by hand, by Nowa AI or already in an imported project, is gone the next time one of those settings changes. Permissions are the exception: the first time Nowa opens a project, it records the Android permissions in the manifest, and the iOS ones on its own list, and keeps writing those. Commit your project with [Git](git.md) before you change an integration's settings, so you can compare and put back what you need.
 :::
 
 A few more changes happen outside those files:
 
-- **Bundle Identifier** also sets every `PRODUCT_BUNDLE_IDENTIFIER` line in `ios/Runner.xcodeproj/project.pbxproj` to the new ID (test and extension targets included) and updates `macos/Runner/Configs/AppInfo.xcconfig` and `linux/CMakeLists.txt`. On Android it deletes the deepest folder under `android/app/src/main/kotlin/` that the old and new IDs share, with every Kotlin file in it: `com.example.app` to `com.acme.app` deletes all of `kotlin/com/`, and a change in the first part deletes all of `kotlin/`. Then it writes a fresh `MainActivity.kt`, a `FlutterFragmentActivity`. It doesn't touch `Info.plist`.
+- **Bundle Identifier** also changes the app's ID in `ios/Runner.xcodeproj/project.pbxproj`. IDs that extend it follow, so `com.example.app.watchkitapp` becomes `com.acme.app.watchkitapp`, and so does a Watch app's companion app ID, while targets with an ID of their own keep it. It updates `macos/Runner/Configs/AppInfo.xcconfig` and `linux/CMakeLists.txt` too. On Android it deletes the deepest folder under `android/app/src/main/kotlin/` that the old and new IDs share, with every Kotlin file in it: `com.example.app` to `com.acme.app` deletes all of `kotlin/com/`, and a change in the first part deletes all of `kotlin/`. Then it writes a fresh `MainActivity.kt`, a `FlutterFragmentActivity`. It doesn't touch `Info.plist`.
 - **App Name** also updates the app name in the macOS, Linux and Windows runner files.
-- **Permissions** are stored under `permissions` in `.nowa/settings.json`, and Nowa writes them into the manifest and `Info.plist`. See [Set permissions](../account/project-settings.md#set-permissions).
+- **Permissions** are stored under `permissions` in `.nowa/settings.json`, and Nowa writes each one into the manifest or `Info.plist` as you switch it. See [Set permissions](../account/project-settings.md#set-permissions).
 - Integrations edit a few more files, such as `MainActivity.kt` and `ios/Runner/Runner.entitlements`. Their sections below list them.
-- Nowa AI can edit any project file, `pubspec.yaml` and platform files included, and create new ones. Its edits to the files in the table last only until Nowa rebuilds them. A [connected external agent](../ai/external-agent.md) can't edit `Info.plist` or `AndroidManifest.xml` at all: Nowa refuses the edit and points it to its `set_permissions` tool.
+- **Android files for Flutter 3.50.1.** Flutter 3.50.1 won't build with Gradle below 9.3.1, the Android Gradle Plugin below 9.1.1 or Kotlin below 2.4.10. Before an Android cloud build or a run on an Android device, Nowa checks and asks (**Your Android files need updating**). **Update** raises them to Gradle 9.5.0, AGP 9.3.1 and Kotlin 2.4.20 in `android/gradle/wrapper/gradle-wrapper.properties`, `android/settings.gradle.kts` and `android/build.gradle.kts` (or their Groovy `.gradle` files), keeping every other line. With Git, and nothing else staged, that change is committed on its own as "Update Android files for Flutter 3.50.1". Files too old for Flutter's Gradle plugin loader are replaced with Nowa's templates instead, the manifest and app build file included, so hand changes to them are lost. **Cancel** leaves everything as it is and doesn't start the build. iOS builds never ask, and opening a project never changes these files.
+- Nowa AI can edit any project file, `pubspec.yaml`, `Info.plist` and the Android manifest included, and create new ones, so it can add a background mode or a service. So can a [connected external agent](../ai/external-agent.md). Both add or remove permissions with the `set_permissions` tool, and Nowa refuses their edits to `.nowa/` and to generated translation files. An edit to a file in the table lasts until Nowa writes that file whole again.
 
 ### The `.nowa` folder
 
 | Path | What it holds |
 |---|---|
-| `.nowa/settings.json` | The settings Nowa keeps for the project: the app name and bundle ID, permissions, the start-up lines for `main()`, experimental flags, the integration keys that go into platform files (under `packages`), and your Firebase and Stripe setup. |
+| `.nowa/settings.json` | The settings Nowa keeps for the project: its files `version` (which tells Nowa's build server what to build it with), the app name and bundle ID, permissions, the start-up lines for `main()`, the integration keys that go into platform files (under `packages`), your Firebase and Stripe setup, the language your boards show (`preview_locale`), and the packages that run from their source on the board, or don't, where you changed the default (`packagesFromSource`, `packagesOnPlaceholders`). |
 | `.nowa/assistant_instructions.md` | Your Nowa AI [Custom Instructions](../ai/prompting.md#custom-instructions), so they travel with the project. |
 | `.nowa/temp/` | Nowa AI checkpoints. They're an undo button, not a backup: `.nowa/.gitignore` keeps this folder out of Git. |
 | `.nowa/thumbnail.png` | Your project's cover in the projects list: a screenshot of the board, taken when Nowa saves while a board is open, or the image you picked. `.nowa/.gitignore` keeps it out of Git too. |
 | `.nowa/icon.<ext>` | The last image you picked as your app icon, which Nowa makes the platform icons from. |
-
-The **Files** tree in code mode doesn't list folders whose names start with a dot, so open `.nowa` in VS Code or your file manager.
+| `.nowa/run.local` | Your extra `flutter run` arguments for device runs, one per line (`#` skips one), from **Project settings** → **Run** in a local project. Git ignores it too. |
 
 ### Boards, the Library and Run
 
 - Boards are `.board` files in the `boards` folder, subfolders included, named in lowercase with underscores: **Login flow** becomes `login_flow.board`. They're for Nowa only and aren't part of your app's code.
 - A loose widget, one you drop straight onto a board, is saved only in its board file. It isn't part of your app until you place it inside a screen.
-- The Library's **Project** chip shows the folders of `lib/` and what they declare. **Rename** renames the file too when it's named after the widget, **Delete** removes the file when the widget is the only thing in it, and dragging a row onto a folder moves the file. Files in `lib` stay in `lib`, and assets stay in `assets`. See [Manage project files](files.md).
+- The Library shows the folders of `lib/` and what they declare. **Rename** renames the file too when it's named after the widget, **Delete** removes the file when the widget is the only thing in it, and dragging a row onto a folder moves the file. Files in `lib` stay in `lib`, and assets stay in `assets`. See [Manage project files](files.md).
 - **Locate folder**, for a local project Nowa can't find, accepts only a folder that contains a `pubspec.yaml`.
 - The **Run** preview builds your app as a web app, so it needs `lib/main.dart` and a `web/` folder. **Nothing to run** means Nowa found no `lib/main.dart` or no Dart package. **Web support is missing** offers **Add web support**, which generates the missing files (with `flutter create` in a local project). See [Fix a preview that won't start](../test/run.md#fix-a-preview-that-wont-start).
 
@@ -134,10 +138,10 @@ To build and reuse components, see [Build reusable components](../design/compone
 
 To create and edit themes, see [Create and edit themes](../design/themes.md).
 
-- **Where themes live.** Each theme is a top-level `ThemeData` variable in `lib/globals/themes.dart`, and the **Themes** panel writes your edits there. New projects have `lightTheme` and `darkTheme`, built on `ColorScheme.light()` and `ColorScheme.dark()`. A `ThemeData` variable that a function builds is listed too; variables of other types aren't. **Open in New Tab** opens your themes as code.
-- **New themes** you create in the panel are named `newTheme` at first and use `ColorScheme.fromSeed(seedColor: Color(0xFF673AB7))`. If you open a theme that sets no color scheme, Nowa adds the same `ColorScheme.fromSeed(seedColor: Color(0xFF673AB7))`, Material's deep purple.
+- **Where themes live.** New projects have `lightTheme` and `darkTheme`, top-level `ThemeData` variables in `lib/globals/themes.dart` built on `ColorScheme.light()` and `ColorScheme.dark()`, and themes you create in the panel go in the same file. The **Themes** panel lists every public `ThemeData` in your code: top-level variables, getters and functions without parameters, and the same static members of public classes, such as `AppTheme.light()`. A theme written straight into the `MaterialApp` in `lib/main.dart` shows as **App theme** or **App dark theme**. **Open in New Tab** opens your themes file as code.
+- **Edits go where the value is set.** The panel follows each value through variables, getters, functions, `copyWith`, `merge` and lists, and writes your edit there: "Written in <name>" means the change reaches everything that uses it. "Worked out in code" means editing replaces that expression with a value, and "Set in code" that the panel can't change it, so edit it in code. A value the theme doesn't set yet is added when you change it, and a color scheme starts as `ColorScheme.fromSeed(seedColor: Color(0xFF6750A4))` in the theme's brightness.
+- **New themes** you create in the panel are named `newTheme` at first and use `ColorScheme.fromSeed(seedColor: Color(0xFF673AB7))`, Material's deep purple.
 - **The applied theme.** In new projects `MaterialApp` reads `AppState.of(context).theme`, so **Apply** sets the starting value of `_theme` in `AppState` (`lib/globals/app_state.dart`), and `AppState.changeTheme(theme)` switches themes while the app runs. In a project without that setup, **Apply** sets `theme:` on the `MaterialApp` in `lib/main.dart`.
-- **Default Font** and the **Default Theme** tab appear for themes written as `ThemeData(...)`. A theme that a function or `copyWith` builds shows only its extension tabs.
 - **Theme extensions** are classes that extend `ThemeExtension`. A widget reads an extension color as `AppColors.of(context).brand`, or as `Theme.of(context).extension<AppColors>()!.brand` when the class has no `of`. A color that points to another color, such as `AppColors.primary`, shows as the color it reads.
 - **Figma.** With the Figma connector on, Nowa AI writes theme files under `lib/globals/`, such as `app_colors.dart` and `app_text.dart`, and reloads your themes.
 - **Create Theme Setup**, for a project that has no `lib/globals/themes.dart`, creates that file (with `lightTheme` and `darkTheme`) and `lib/globals/app_state.dart`, and skips a file that already exists. Its dialog lists `lib/global/theme.dart` and `lib/global/app_state.dart`, but the files it creates are the two above.

@@ -29,7 +29,7 @@ Nowa uses the **Bundle Identifier** as your app's package name on Android, the u
 
 Debug builds are for quick tests on your own phone. They're unsigned, so you can build one before you have a key.
 
-1. Click **Settings** → **Deployment** and open the **Android** tab.
+1. Open the account menu (your avatar at the bottom of the left side bar), click **Project settings** → **Deployment** and open the **Android** tab.
 2. Turn on **Debug mode**. Its note reads "Unsigned builds for quick testing on devices. Turn off for store-ready release builds."
 3. Pick a **Branch** and click **Build**. Leave the default unless you work with several branches. [Start a build](./builds.md#start-a-build) explains what a branch is and the build card.
 4. When the build finishes, open **Latest Build**, click the `.apk` file under **Artifacts** to download it, then install it on an Android device.
@@ -47,7 +47,7 @@ Turn **Debug mode** off to see the **Signing Key** card. A warning icon on it me
 ### Let Nowa generate a key
 
 1. Click **Generate** in the **Signing Key** card.
-2. In the **Important!** dialog, click **Download** and save `android_signing_key.zip` somewhere safe. It holds `keystore.jks` (your keystore) and `key_info.txt`, which lists the key alias and both passwords.
+2. In the **Important!** dialog, click **Download** and save `android_signing_key.zip` somewhere safe. It holds `keystore.jks` (your keystore) and `key_info.txt`, which lists the key alias and both passwords. Not now? Click **Later** and download it any time with the download icon on the card.
 
 ### Use a key you already have
 
@@ -158,12 +158,12 @@ Read the [Google Play Developer Policy Center](https://play.google.com/about/dev
 
 - **Payments.** [Google Play's billing system](https://developer.android.com/google/play/billing) is "a service that enables you to sell digital products and content in your Android app", with one-time purchases or subscriptions. Read [Understanding Google Play's Payments policy](https://support.google.com/googleplay/android-developer/answer/10281818) too. See [Stripe or RevenueCat?](../integrations/index.md#stripe-or-revenuecat) for what each does in Nowa.
 - **Data safety.** "The Play Console includes a Data safety form on the App content page. In this form, you explain to users which types of user data your app collects and shares." If a third-party SDK or library in your app collects or shares user data, "you must reflect this collection and sharing in the Data safety form". See [Declare your app's data use](https://developer.android.com/privacy-and-security/declare-data-use) and the [User Data policy](https://play.google.com/about/privacy-security-deception/user-data/).
-- **Accounts.** Read [Understanding Google Play's app account deletion requirements](https://support.google.com/googleplay/android-developer/answer/13327111). The sign-up functions Nowa adds don't delete accounts.
+- **Accounts.** Read [Understanding Google Play's app account deletion requirements](https://support.google.com/googleplay/android-developer/answer/13327111). With Firebase, connect a "Delete account" button to the `deleteAccount` function Nowa adds (see [Functions Nowa adds](../integrations/firebase/auth.md#functions-nowa-adds)). The Supabase sign-up functions don't include one.
 - **Pre-review checks.** Play Console has "pre-review checks" that help you "identify issues early, like incomplete policy declarations or crashes, and avoid rejections". In December 2025, Google said it had expanded them "for privacy policy links, login credential requirements, data deletion request links, inaccuracies in your Data safety form, and more". See [Building a safer Android and Google Play, together](https://developer.android.com/blog/posts/building-a-safer-android-and-google-play-together).
 
 ## Release an update
 
-1. Raise **Build number** in **Settings** → **Project Details**. Google Play needs a higher number for every upload. Change **Build version** too when people should see a new version number.
+1. Raise **Build number** in **Project settings** → **Project Details**. Google Play needs a higher number for every upload. Change **Build version** too when people should see a new version number.
 2. Build a release again with the same signing key.
 3. In Play Console, create a new release on the same track and upload the new `.aab`.
 

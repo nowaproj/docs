@@ -10,7 +10,7 @@ Code mode shows the code behind your app in a full code editor. Flutter apps are
 ## Open code mode
 
 1. Optional: select a widget on the board.
-2. Click the `<>` button in the top bar, next to **Settings** (the gear). The button has no label, and it stays highlighted while code mode is on. Nowa saves your project first.
+2. Click the `<>` button at the right of the top bar, next to **Run**. The button has no label, and it stays highlighted while code mode is on. Nowa saves your project first.
 3. The editor opens the file that defines your selection and scrolls to the widget's code. With nothing selected, it opens your home screen's file, or `lib/main.dart` if there is none.
 
 The **Files** icon takes the Library's place, second in the left sidebar (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>), and the panel opens on it. It shows the whole project as a tree: `lib/` (your app's code), `boards/`, `assets/`, `pubspec.yaml` (the project's settings file) and the platform folders. [What's in your project](index.md#whats-in-your-project) explains each one. When you leave code mode, the panel you were using comes back.
@@ -74,7 +74,7 @@ Click **Show preview** (the eye icon at the right end of the tab bar) to open yo
 
 | Mode | What it shows |
 |---|---|
-| **Play · App** | Your whole app, played the way [Instant Play](../test/instant-play.md) plays it. This is the default. |
+| **Play · App** | Your whole app, played the way [Instant play](../test/instant-play.md#instant-play) plays it. This is the default. |
 | **Play · File** | The screen or widget declared in the open file. A file with no widget says "This file has no widget to preview. Switch to App to run the whole app." |
 | **Run** | The real, compiled app, as in [Run your app](../test/run.md). |
 

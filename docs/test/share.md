@@ -2,7 +2,7 @@
 title: Share your app
 description: Send a link or QR code so people can try your app in their browser, with nothing to build or install, or open your whole project to others.
 sidebar_label: Share
-keywords: [share, share preview, instant preview share, preview link, qr code, public project, public link, private, share app, link options, send app to client, feedback, demo, device size, play settings]
+keywords: [share, share preview, instant preview share, instant play share, preview link, qr code, public project, public link, private, share app, link options, send app to client, feedback, demo, device size, play settings]
 ---
 
 Send a link, and people can try your app in their browser. There's nothing to build, publish or install, so you can share a new version after every change and get feedback the same day. You can share a preview of the app, or open the whole project so others can look inside and keep their own copy.
@@ -18,14 +18,14 @@ A preview is the quickest way to put your app in front of other people. They ope
 - Let people review your screens and flows without installing anything.
 - See how your layout holds up on other devices. Viewers can switch between phone, tablet and desktop sizes (see [What people see in a preview](#what-people-see-in-a-preview)).
 
-A preview isn't the finished app, though. It runs the same way as [Instant Play](instant-play.md), so maps and paywalls show a placeholder and Firebase sign-in is simulated. To try everything on a real phone, [run your app on a device](devices.md). To hand people the real app, [publish it](../publish/index.md) to the web, Google Play or the App Store.
+A preview isn't the finished app, though. It runs the same way as [Play](instant-play.md), so maps and paywalls show a placeholder and Firebase sign-in is simulated. To try everything on a real phone, [run your app on a device](devices.md). To hand people the real app, [publish it](../publish/index.md) to the web, Google Play or the App Store.
 
 ## Choose how to share
 
 | | Share preview | Public project link |
 |---|---|---|
 | What people get | A preview they can tap through but not edit. | Your project opened in Nowa. They edit their own copy. |
-| Where you set it up | **Share preview** in the controls shown while an item plays. | **Settings** → **Project Details** → **Sharing**. |
+| Where you set it up | **Share preview** in the controls shown while an item plays, or **Share** in Instant play. | **Project settings** → **Project Details** → **Sharing**. |
 | Who can open it | **Private**: [project members](../account/workspaces.md#invite-people). **Public**: anyone with the link. | Anyone with the link, once **Public project** is on. |
 
 Both options use the same switch. **Public** in **Share preview** and **Public project** in **Sharing** control one setting of your project.
@@ -46,7 +46,7 @@ Pick what your client needs to see.
 
 ## Share a preview
 
-The preview is [Instant Play](instant-play.md) in a browser tab: it opens at once, and it's close to the real app, not exact.
+The preview is [Play](instant-play.md) in a browser tab: it opens at once, and it's close to the real app, not exact.
 
 1. Play a screen on the board. Hover the title bar above the screen and click the play button.
 2. In the controls at the bottom of the board, click **Share preview**. The **Share Preview** popup opens.
@@ -58,11 +58,17 @@ The preview is [Instant Play](instant-play.md) in a browser tab: it opens at onc
 
 The link looks like `https://app.nowa.dev/preview/<project>`. If you shared from a played screen, it ends with `?screen=` and that screen's file, so the preview opens on that screen.
 
-Want people to start from the beginning of your app instead? Delete the `?screen=…` part of the link. Owners and editors who open a link with `?screen=…` see the warning "Single Screen Preview", even when the screen has a route: "Route-based navigation is disabled in Play Mode for single screen previews. To test navigation, you need to preview the full app."
+Want people to start from the beginning of your app instead? Delete the `?screen=…` part of the link. Owners and editors who open a link with `?screen=…` for a screen without a route see the warning "Single Screen Preview": "Route-based navigation is disabled in Play Mode for single screen previews. To test navigation, you need to preview the full app."
 
 You never need a new link after you change your app. The link stays the same, and people always see the project as you last saved it.
 
 In a local project, **Share preview** says "Share preview is not available on local projects". Click **Sync to cloud** to open **Project Sync** and make a cloud copy first. See [Work with local projects](../code/local-projects.md).
+
+### Share from Instant play {#share-from-instant-play}
+
+While your app plays in [Instant play](instant-play.md#instant-play), click **Share** in the top bar to copy a link to it. Its tooltip says who the link opens for: "Opens for project members", or "Opens for anyone" once the project is public. The same **Public project** switch decides, so read the warning above before you make the project public.
+
+People who open the link get your app on its own, starting where you shared it from, with a size menu, a menu to switch what plays and **Start over** above it. In a local project, **Share** says "Sync the project to the cloud to share it", and in the playground "Save your app to share it".
 
 ## What people see in a preview
 
@@ -81,7 +87,7 @@ Owners and editors also see cards that list what the preview can't show, such as
 
 Viewers can also turn **Free Size** and **Show mockup frame** on or off, and rotate the device with **Orientation** (for devices that rotate). Nowa remembers these choices per project in the viewer's browser.
 
-On a phone or in a narrow window, the app fills the screen. A floating button opens **Stop**, **Restart** and **Share preview**.
+On a phone or in a narrow window, the app fills the screen and lays out around the notch and the home indicator, as the installed app would. A floating button opens **Stop**, **Restart** and **Share preview**.
 
 People without access to a private preview may see **Preview Not Available**, with a **Sign In** button.
 
@@ -91,7 +97,7 @@ Sometimes you want to share more than the app: a template for others to build on
 
 This works for cloud projects. In a local project, **Sharing** has only the **Cover**. Members with **View Only** access don't see **Sharing**.
 
-1. Click the gear in the top bar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>, then click **Project Details**.
+1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Then click **Project Details**.
 2. Scroll to **Sharing** and turn on **Public project**. Nowa asks "Make this project public?": "Your project becomes open source, anyone with the link can read every file and save their own copy of it." A warning adds that this "would expose any API keys, tokens and any other secrets".
 3. Tick "I checked, there are no secrets in this project" and click **Make public**. **Make public** stays dimmed until the box is ticked. **Cancel** leaves the project private.
 4. The link and three icon buttons appear next to the switch: **Copy link**, **Open in a new tab** and **Link options**. Click **Copy link**, or **Open in a new tab** to try it yourself.
@@ -111,7 +117,7 @@ Click **Link options** to choose what visitors see first. A popup opens over the
 | Option | What it does |
 |---|---|
 | **Code mode** | Opens the project in code mode, where the project's files are shown as code. |
-| **Preview** | Shows the Instant Play preview next to the code. Needs **Code mode**. |
+| **Preview** | Plays the app next to the code. Needs **Code mode**. |
 | **Assistant** | Opens the **AI Assistant** panel. |
 | **Opened file** | Picks the file that opens first. Click it and search for a file, or choose **Default**. |
 
@@ -121,6 +127,6 @@ The **Cover** is the image shown wherever your project is listed. Nowa takes it 
 
 ## Next steps
 
-- [Play your app on the board](instant-play.md): the preview you share.
+- [Play your app instantly](instant-play.md): the preview you share.
 - [Run your app](run.md): check the real app before you send a link.
 - [Get ready to publish](../publish/index.md): put your app online or in the stores.

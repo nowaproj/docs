@@ -1,26 +1,24 @@
 ---
 title: Set up routes in the Router panel
-description: Add and arrange your app's routes, choose the screen that opens first, send signed-out people to a login screen with redirect logic, and switch an older project to GoRouter.
+description: Add and arrange your app's routes, choose the screen that opens first, and send signed-out people to a login screen with redirect logic.
 sidebar_label: Routes and the Router panel
 keywords: [Router panel, Router Settings, routes, route, Add Route, Add Sub-Route, Router Configuration, Initial Location, Redirect Logic, "Remove # in URLs", Enable GoRouter, New Router System, migrate to GoRouter, first screen, start screen, home screen, login screen, signed in, stay signed in, protect a screen, login redirect, splash screen, launch screen, redirect, route guard, isUserSignedIn, currentSession]
 ---
 
 The Router panel is the map of your app: it lists every route, the path that opens each screen. Here you add and arrange routes, choose which screen opens first, and send people somewhere else when a screen shouldn't open for them yet, such as the home screen before they've signed in.
 
-It works in GoRouter projects, which all new projects are. For an older project, see [Switch an older project to GoRouter](#switch-an-older-project-to-gorouter). To open one screen from another, see [Navigate between screens](./navigation.md).
+It works in GoRouter projects, which all new projects are. Older projects use the Navigator instead: see [Older projects that use the Navigator](#switch-an-older-project-to-gorouter). To open one screen from another, see [Navigate between screens](./navigation.md).
 
 ## Open the Router panel
 
-Click **Router** in the sidebar, below the divider under the other panel icons. **Router Settings** opens in the workspace with your routes on the left and the selected route's settings on the right. The route icon (**Open Router Editor**) in a screen's **Route Settings** opens it too.
-
-![Router Settings after clicking Router in the sidebar (the Router icon below the divider is highlighted). The Routes list on the left, with its gear and plus buttons, shows the selected /home-page route for HomePage. On the right are the route's Type, Redirect Logic, Full Path, Path, Screen and Route Parameters.](/img/docs/logic/logic-navigation-2.png)
+Select any screen by clicking its title on the board. In **Details**, click the route icon (**Open Router Editor**) next to **Route Settings**. **Router Settings** opens in the workspace with your routes on the left and the selected route's settings on the right.
 
 ## Add, nest and delete routes
 
 In the **Routes** list:
 
 - Click **+** (**Add Route**) and choose **Route** to add a route. Select the new `/` route, then set its **Path** and pick its screen from the name next to **Screen**.
-- Hover a route and click **+** (**Add Sub-Route**) to nest a route inside it, such as a recipe's detail route inside the recipe list's route. To move a route, drag it onto another route to nest it, or onto a route's top edge to place it at that route's level. A moved route goes to the end of its new list.
+- Hover a route and click **+** (**Add sub-route**) to nest a route inside it, such as a recipe's detail route inside the recipe list's route. To move a route, drag it onto another route to nest it, or onto a route's top edge to place it at that route's level. A moved route goes to the end of its new list.
 - Right-click a route and choose **Delete route**. A **Remove Route** dialog warns that the route's child routes go too.
 
 ## Edit a route
@@ -33,7 +31,7 @@ Select a route to edit it:
 | **Screen** | The screen the route shows. Click it to pick another one. The bolt button (**Edit Function**) opens, in Circuit, the logic that builds the screen. |
 | **Route Parameters** | Path and query parameters as chips. Path chips carry a red `*`. Right-click a chip to **Rename** or **Delete** it. |
 | **Screen Parameters** | The screen's own params, shown when it has any. Drag a chip onto one to feed it. |
-| **Redirect Logic** | A function that can send people elsewhere, for example to a login screen. Click **+** (**Add Redirect Logic**), then the bolt button to open it in Circuit. If the row still shows **+** after the click, see step 3 of [Start on the login screen or the home screen](#start-on-login-or-home). |
+| **Redirect Logic** | A function that can send people elsewhere, for example to a login screen. Click **+** (**Add Redirect Logic**), then the bolt button that takes its place to open it in Circuit. |
 
 ## Set options for the whole app
 
@@ -53,13 +51,13 @@ People who signed in once shouldn't have to log in every time they open your app
 
 Before you start:
 
-- Your project uses GoRouter. If it doesn't, see [Switch an older project to GoRouter](#switch-an-older-project-to-gorouter).
+- Your project uses GoRouter, as every new project does. Its screens show **Route Settings** in **Details**.
 - Sign-in works. See [Sign users in with Supabase](../integrations/supabase/auth.md) or [Sign users in with Firebase](../integrations/firebase/auth.md).
 - Your home screen and your login screen each have a path, such as `/home-page` and `/login-page`. See [Name the route](../design/screens.md#name-the-route). Screens from the **Authentication Template** start without one: see [Start from a template](../design/templates.md).
 
 1. Select your home screen and check that **Details** says **This is the home screen**. If it doesn't, click **Make home screen**.
-2. Click **Router** in the sidebar and select the route that shows your home screen.
-3. Next to **Redirect Logic**, click **+** (**Add Redirect Logic**). In Nowa 3.13 the row can keep showing **+** although the function was added. Don't click it again: click `<>` in the top bar to open code mode, click `<>` again to come back, and the bolt button shows. See [Known issues](../troubleshooting/known-issues.md#redirect-logic-plus).
+2. In the same **Details**, click the route icon (**Open Router Editor**) next to **Route Settings**, then select the route that shows your home screen.
+3. Next to **Redirect Logic**, click **+** (**Add Redirect Logic**). A bolt button takes its place.
 4. Click the bolt button (**Edit Function**). Circuit opens in a floating panel, on a `redirect` node that already has a **Return** under it.
 5. Hover the dot under the top node, click **+** and choose **Add If statement**.
 6. In **Details**, click the **Condition** label and link a check that tells you whether someone is signed in:
@@ -90,17 +88,9 @@ In **Agent** mode, try: "When the app opens, show the home screen if someone is 
 
 Nowa lists route problems, such as two routes with the same path, a route without a screen to show, or an initial location with no route, in the **Problems** console. See [Find and fix problems](../test/problems.md).
 
-## Switch an older project to GoRouter
+## Older projects that use the Navigator {#switch-an-older-project-to-gorouter}
 
-Switching brings an older project what new projects have: deep links, real web addresses with a working back button, values in the address, redirects such as a login check, and the Router panel.
-
-1. Click **Router** in the sidebar to open **New Router System**, which compares Navigator (**Legacy**) with GoRouter (**Recommended**).
-2. Click **Enable GoRouter**.
-3. Read the **Confirm Action** dialog and click **Confirm**. **Migrating to New Router** shows the progress, then the Router panel opens.
-
-:::warning
-Switching can't be undone. If your project uses named routes, update your navigation afterwards.
-:::
+Older projects use Flutter's Navigator instead of GoRouter. Their screens have no **Route Settings** and they have no Router panel: you open a screen by picking it in a **Navigator** node, as in [Use the Navigator](./navigation.md#use-the-navigator). Nowa doesn't switch an existing project to GoRouter, so deep links, real web addresses with a working back button and redirects such as a login check need a GoRouter project, like every new one.
 
 ## Next steps
 

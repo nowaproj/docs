@@ -2,7 +2,7 @@
 title: Connect a REST API
 description: Connect any web service to your app. Learn the API basics in plain words, then create a collection, add and test requests, send API keys safely and use the answers in your screens.
 sidebar_label: REST API
-keywords: [REST API, API, HTTP, request, collection, API collection, endpoint, base URL, headers, bearer token, auth key, API key, GET, POST, JSON, response, status code, model, data source, Api panel, OpenRouter, POST request]
+keywords: [REST API, API, HTTP, request, collection, API collection, endpoint, base URL, headers, bearer token, auth key, API key, GET, POST, JSON, response, status code, model, data source, Api panel, Data panel, Run request, OpenRouter, POST request]
 ---
 
 Lots of services share their data through an API: a weather service, a shop's product list, your own server or a backend tool like Xano. Connecting one lets your app show that live data and send things back, like a new order or a message. In Nowa you group the requests for each API into a collection, try each one on the spot, and turn its answer into a model your widgets can use.
@@ -29,18 +29,18 @@ You'll meet a few words on this page and in your API's own documentation. Here's
 
 A collection holds all the requests for one API, so they can share its address and settings.
 
-1. Click **Api** in the left sidebar. The **Collections** panel opens.
-2. Click **+** (**Add Collection**), then **New Collection**.
-3. In the **Create New Collection** dialog, delete the suggested name (`ApiCollection`) and type your own, such as `Weather`. Below the name, Nowa shows the **Class name**, which is the name you'll pick in Circuit, and the **Path**, where the collection is saved in your project.
-4. Click **Submit**. The collection appears in the panel, ready for its first request.
+1. Click **Data** in the left sidebar, then the **Api** tab.
+2. Click **+** (**Add collection**), then **New collection**.
+3. In the **Create New Collection** dialog, type a name, such as `Weather`. It replaces the suggested one. Below the name, Nowa shows the **Class name**, which is the name you'll pick in Circuit, and the **Path**, where the collection is saved in your project.
+4. Click **Submit**. The collection appears in the tab, ready for its first request.
 
-![The Collections panel in the Api sidebar: the Cats collection (base URL https://catfact.ninja) with a GET request getFact at /fact and a POST request createNote at /notes, and the Add Collection menu open (highlighted) with New Collection, Import from Swagger, Import from Postman and Import from Xano.](/img/docs/integrations/integrations-rest-api-1.png)
+![The Data panel in the left sidebar, open on its Api tab next to the Firestore and Supabase tabs: the search field with the plus button, and the BrewApi collection with its GET and POST requests. Pointing at getMenu shows its Run request button.](/img/whats_new/3.16.1-data-panel.png)
 
 You can also use **API Collection...** in the **Add** (+) menu of the [Library](../../design/library.md). Working in the code? See [What Nowa adds to your code](../../code/generated-code.md#rest-api).
 
 ## Set the base URL, headers and sign-in
 
-Hover the collection and click the gear icon. Whatever you set here applies to every request in the collection, so you only type it once.
+Hover the collection and click the gear icon (**Collection settings**). Whatever you set here applies to every request in the collection, so you only type it once.
 
 | Setting | What it does |
 |---|---|
@@ -70,8 +70,8 @@ To keep a secret key on a server with Supabase, ask Nowa AI in **Agent** mode wi
 
 ## Add a request
 
-1. Hover the collection, click **+**, then **New Request**.
-2. Delete the suggested name (`newRequest`), type yours and click **Create**. Nowa shows the function name it makes from it, such as `getCats`. The request appears under the collection.
+1. Hover the collection, click **+** (**Add request**), then **New request**.
+2. Type a name and click **Create**. Nowa shows the function name it makes from it, such as `getCats`. The request appears under the collection.
 3. Click the request. It opens in a panel at the bottom of the editor.
 4. Pick the method, such as **GET**, **POST**, **PUT**, **DELETE**, **PATCH** or **HEAD**, and type the endpoint. With a base URL set, you only type the rest of the address, for example `/v1/items`.
 5. To send headers with this request only, open the **Headers** tab and click **Add header**. Headers from the collection are listed there too, read-only.
@@ -83,7 +83,7 @@ To keep a secret key on a server with Supabase, ask Nowa AI in **Agent** mode wi
 | **JSON** | Data as JSON, which is what most APIs expect. Hover the status icon in the corner to see **Valid JSON** or **Invalid JSON**. Nowa saves the body only while it's valid. Click ⋮ for a row of buttons (point at one for its name): **Wrap** (line wrapping on or off), **Compress** (one line), **Prettify** (indented) and **Copy**. |
 | **raw** | Plain text or another text format the API asks for. Pick **Text**, **XML** or **HTTP** next to it. |
 | **form-data** | Form fields and files. Click **Add +** for each field, give it a key and pick a type: **String** (text), **int** (whole number), **double** (decimal number), **bool** (yes or no) or **MultipartFile** for a file. **Connect** links a value to a parameter. A file field has **Filename** and **Bytes** instead of a single value. |
-| **x-www-form-urlencoded** | Data the way classic web forms send it. You write the body in the same editor as **JSON**, with the same validity check. |
+| **x-www-form-urlencoded** | Data the way classic web forms send it. Type it as plain text, like `key1=value1&key2=value2`. |
 
 Choosing a body type also sets the content type for you (the header that tells the API which format you're sending), and replaces the current body with a fresh one. You won't see that header under **Headers**.
 
@@ -106,10 +106,10 @@ A quick way to write the body: copy the example from your API's documentation, p
 
 ### Rename, remove and search
 
-- **Rename a request:** right-click it in the **Collections** panel and choose **Rename**. The name turns into a text box. Type the new name and press <kbd>Enter</kbd>.
+- **Rename a request:** right-click it in the **Api** tab and choose **Rename**. The name turns into a text box. Type the new name and press <kbd>Enter</kbd>.
 - **Remove a request:** right-click it and choose **Remove**. It goes right away, without a question.
 - **Remove a collection:** right-click it and choose **Remove**. If something in your app uses the collection, Nowa lists those places first (**Cancel** or **Remove**). Then it asks **Are you sure you want to delete "cats.api.dart"?**, naming the collection's file, with **Cancel** and **Yes**.
-- **Search:** type in the **Search...** box at the top of the panel. It filters the requests of every collection by name or endpoint.
+- **Search:** type in the **Search...** box at the top of the tab. It finds collections by name, and requests by name or endpoint.
 
 ## Test a request
 
@@ -124,7 +124,7 @@ The status tells you how it went: `200` means it worked, `401` means the API doe
 
 If the body has a file field (**MultipartFile**), the right panel also shows **Upload File**. Pick the file to test with. Nowa uses it for this test only.
 
-Click **Back to Request** to return to the editor. To test faster, hover a request in the **Collections** panel and click the play icon (**Run Query**). It opens the test view and sends the request at once.
+Click **Back to Request** to return to the editor. To test faster, hover a request in the **Api** tab and click the play icon (**Run request**). It opens the test view and sends the request at once.
 
 ![The test view of the getFact request after a successful run: the header shows the API URL https://catfact.ninja/fact and Status 200 OK (highlighted), and the Body tab shows the Json view (Object beside it) with the answer. The right panel holds Testing values, Generate Model and Run Test.](/img/docs/integrations/integrations-rest-api-2.png)
 
@@ -168,7 +168,7 @@ Say your app has an "Ask a question" screen that sends what someone types to an 
 8. Click **Play** on the screen, type a question and tap the button. The reply opens in a dialog.
 
 :::tip[Or ask Nowa AI]
-In **Agent** mode, Nowa AI can create a collection and request from a cURL command (the one-line example request many API docs show), test it and build the response model. Try: "Add an API request for this cURL command and show the results in a list: curl https://api.example.com/items".
+In **Agent** mode, Nowa AI tries the real request first and reads the answer, so the code and model it writes fit the data you'll get. Try: "Show the items from https://api.example.com/items in a list on the home screen." Pasting a cURL command (the one-line example request many API docs show) helps too. Nowa AI can only call APIs on the public internet, and it writes the request into your code, not into the **Api** tab. To have a request there, [import its cURL command](./import.md#add-one-request-from-a-curl-command).
 :::
 
 ## Next steps

@@ -20,8 +20,6 @@ Everything you build in Nowa, with Nowa AI or visually, is real Flutter code, an
 
 In the web app, your browser downloads the file. In the desktop app, a **Save project** dialog asks where to keep it. Nowa then opens that folder and shows "Project downloaded successfully to" followed by the file's path.
 
-In the web app, the zip's row keeps spinning after your download starts, and you can't click it again. The download itself works. To download once more, close the popup and open it again.
-
 The list always holds the last zip you compressed, so compress again after you change your project. Until you compress once, the popup says "Compress your project to download it".
 
 ## Your plan and code downloads

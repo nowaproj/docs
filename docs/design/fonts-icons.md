@@ -10,12 +10,12 @@ Fonts give your app its voice, and icons help people find their way at a glance.
 ## Pick a font
 
 1. Open a font field.
-   - For the whole app, open **Themes** and click **Default Font**. Or open a text style and use **Font Family**.
+   - For the whole app, open **Themes** and click **Default Font**. Or click a text style under **Typography** and use **Font**.
    - For one text, select it, click the **Style** label, choose **CopyWith** (**Modify Style** if it uses the default style), then use **Font Family**. See [Use theme colors and text styles](theme-styles.md#use-a-theme-text-style).
-2. Click the font button. It shows the current font, or **Default**.
+2. Click the font button. It shows the font the text is drawn with, including one it takes from your theme, or **Default** when there's none.
 3. Search by name or scroll the list. Each font is shown in its own typeface, so you can compare them as you go. Click a font to use it.
 
-When you pick a Google Font, Nowa downloads it into your project and sets it up for your app, so your app shows it on every device, whatever fonts a phone has installed. You'll find the file in your assets, in the `fonts` folder, named after the font. The popup also suggests browsing [Google Fonts](https://fonts.google.com) to see a font in full before you choose.
+When you pick a Google Font, Nowa downloads it into your project and sets it up for your app, so your app shows it on every device, whatever fonts a phone has installed. You'll find the file in your assets, in the `fonts` folder, named after the font. To see a font in full before you choose, click **Browse Google Fonts** in the popup.
 
 ![The Themes panel with the Fonts popup opened from Default Font (the popup is highlighted): the Fonts title with the Import button, the Search box with the filter button next to it, the note We recommend checking the fonts on Google Fonts, and the list of fonts (ABeeZee, ADLaM Display, AR One Sans and more) each shown in its own typeface.](/img/docs/design/design-fonts-icons-1.png)
 
@@ -30,15 +30,13 @@ Nowa adds the file to your assets, in the `fonts` folder, and selects it. The fo
 
 ## Filter the font list
 
-Click the filter button next to the search box.
+Click the filter button next to the search box (**Show**).
 
 | Filter | Shows |
 |---|---|
-| **All Fonts** | Fonts in your project plus all Google Fonts. This is the default. |
-| **Default Fonts** | Google Fonts only. |
+| **All fonts** | Fonts in your project plus all Google Fonts. This is the default. |
+| **Google Fonts** | Google Fonts only. |
 | **Imported by you** | Fonts in your project's assets, including Google Fonts you've already picked. |
-
-Can't find a font in the web app? Search for it by name: the list starts with 100 Google Fonts, and a search shows up to 20 matches. The [desktop app](../get-started/desktop-app.md) lists them all.
 
 Working in the code, for example with font families made of several files? See [What Nowa adds to your code](../code/generated-code.md#fonts-and-icons).
 

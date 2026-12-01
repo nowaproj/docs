@@ -30,17 +30,14 @@ Design mode is where a new app takes shape. It designs your screens, the way peo
 
 An empty Design chat explains the idea: describe the app, and Nowa designs it screen by screen, then makes it work one feature at a time.
 
-When Nowa AI has designed all the screens you talked about, a card titled **Your app design is complete** appears, with a short summary. You have three choices:
+Once your screens are designed, you have two ways to go:
 
 - **Keep refining.** Tell Nowa AI what to change in the chat, such as "Make the home screen feel lighter".
-- **Pick a feature.** Click one of the chips under **Pick what to make work first:**. Nowa switches to Agent mode and starts with that feature.
-- **Let Nowa AI choose.** Click **Make it real**. Nowa switches to Agent mode and starts with the feature Nowa AI recommends. The card then reads **Switched to Agent mode**.
-
-Only the latest card is active, and only while Nowa AI isn't working.
+- **Make it work.** Switch to **Agent** and ask for one feature at a time, such as "Make the booking form save bookings". Nowa AI often suggests one under **Suggested next steps**, and a suggestion with the **Agent** badge switches the mode for you. See [Pick a suggested next step](chat.md#pick-a-suggested-next-step).
 
 ## Plan mode
 
-Plan mode is the safe way to think through a big or unclear change. Nowa AI reads your project, asks you questions and writes a plan you can review, and nothing in your project changes until you say so. It can't edit your files or add and remove packages (ready-made add-ons for your app), and it doesn't use connectors either.
+Plan mode is the safe way to think through a big or unclear change. Nowa AI reads your project, asks you questions and writes a plan you can review, and nothing in your project changes until you say so. It can't edit your files or add and remove packages (ready-made add-ons for your app). With the Supabase connector on, it can look at your database to plan around your real tables, but it never changes them.
 
 1. Switch to **Plan** and describe what you want, such as "Plan a Favorites feature for my recipe app".
 2. If a **Questions** card appears, pick an answer for each question. Nowa moves on to the next question by itself. Choose **Other...** to type your own answer.
@@ -53,9 +50,9 @@ Only the latest plan keeps its buttons, and they stay hidden while Nowa AI is wo
 
 ## Agent mode
 
-Agent mode builds for real: screens, logic, data, packages, fonts, images and other files. Use it whenever something has to work, not only look right. It's also the only mode that can use the Figma and Supabase connectors. See [Connect Figma and Supabase to Nowa AI](connectors.md).
+Agent mode builds for real: screens, logic, data, packages, fonts, images and other files. Use it whenever something has to work, not only look right. It's also the only mode that can use the Figma connector and change your Supabase backend. See [Connect Figma and Supabase to Nowa AI](connectors.md).
 
-On long requests it keeps a **Tasks** card with a progress bar and ticks items off as it goes, so you can see how far along it is. Each step it takes shows in the conversation. See [Chat with Nowa AI](chat.md).
+On long requests it keeps a **Tasks** card with a progress bar, and each later update shows as one line with the task it finished, so you can see how far along it is. Each step it takes shows in the conversation. See [Chat with Nowa AI](chat.md).
 
 ## Set the thinking level
 
@@ -65,21 +62,21 @@ The slider under the modes, in the same menu, sets how much Nowa AI reasons befo
 |---|---|---|
 | **Instant** | Fastest. Great for quick edits. | Small, clear changes. |
 | **Thinking** | Balanced. Great for most tasks. | Most requests. This is the default. |
-| **Deep Thinking** | Extra reasoning. Great for complex tasks. | Big features and tricky logic. |
+| **Deep Thinking** | Extra reasoning. Great for complex tasks. | Big features and tricky logic. It takes longer and uses more credits. |
 
 The level applies to every mode, and switching modes keeps it. Nowa remembers your choice for the project, and uses it as the starting level for projects where you haven't chosen one. The dashboard's **What do you want to build?** box has the same menu.
 
 **Thinking** and **Deep Thinking** are part of every paid plan. On the free plan, Nowa AI runs at **Instant**, and the other two levels show a lock with the tooltip **Needs a paid plan**. Picking one opens **Time to level up**, where **Upgrade** shows the plans. See [Plans, billing and AI usage](../account/plans-and-usage.md).
 
 :::note
-Older versions had a "Think Mode" toggle. It's gone. Nowa AI's reasoning appears in a collapsed **Thinking process** block in the conversation, and the thinking level sets how much it reasons.
+Older versions had a "Think Mode" toggle. It's gone: the thinking level sets how much Nowa AI reasons, and you can read its thinking among the steps in the conversation.
 :::
 
 ## When to use which
 
 | You want to | Use |
 |---|---|
-| See the screens of a new app quickly, before logic exists | **Design**, then **Make it real** |
+| See the screens of a new app quickly, before logic exists | **Design**, then **Agent** |
 | Change colors, spacing, text or layout | **Design** |
 | Review a big or unclear task before anything changes | **Plan**, then **Implement this plan** |
 | Add a feature, wire data, fix errors, add packages | **Agent** |

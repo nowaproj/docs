@@ -11,8 +11,8 @@ Imports build on the [REST API](./index.md) tools, so you can test and change ev
 
 ## Import a whole collection
 
-1. Click **Api** in the left sidebar.
-2. Click **+** (**Add Collection**), then **Import from Swagger**, **Import from Postman** or **Import from Xano**. The **Import From** dialog opens with that source selected. You can switch sources with the **Swagger**, **Postman** and **Xano** options at the top.
+1. Click **Data** in the left sidebar, then the **Api** tab.
+2. Click **+** (**Add collection**), then **Import from Swagger**, **Import from Postman** or **Import from Xano**. The **Import From** dialog opens with that source selected. You can switch sources with the **Swagger**, **Postman** and **Xano** options at the top.
 3. Follow the steps for your source below.
 
 ![The Import From dialog with Swagger selected and a Swagger JSON URL typed in the text field (highlighted), the OR line, the Select / Drop your JSON file area, and the Cancel and Import buttons.](/img/docs/integrations/integrations-import-1.png)
@@ -85,7 +85,7 @@ Nowa imports each group through its Swagger documentation, so that documentation
 
 A cURL command is a one-line example request that many API docs show, starting with `curl`. Nowa can turn it into a ready-to-test request.
 
-1. In the **Collections** panel, hover the collection and click **+**, then **Import from curl**.
+1. In the **Api** tab, hover the collection and click **+** (**Add request**), then **Import from curl**.
 2. Type a **Function Name**. Nowa turns it into a function name and shows it under the field.
 3. Paste the command into **cURL Command** and click **Create**.
 
@@ -94,7 +94,7 @@ The request is added to that collection with the method, address, headers and bo
 If the collection has a **Base URL**, the address in the command must start with it. Nowa then keeps only the rest of the path. A command that can't be read shows **Invalid curl**.
 
 :::tip[Or ask Nowa AI]
-In **Agent** mode, paste a cURL command into the chat and ask Nowa AI to add it as an API request. It can create the request, test it and build the model. Check the result in the **Collections** panel. See [Connect a REST API](./index.md#use-a-request-in-your-app).
+In **Agent** mode, paste a cURL command into the chat and tell Nowa AI what your app should do with it. It tries the request, then writes the code and the model for it. That code doesn't show in the **Api** tab, so to test and edit the request there, import it with the steps above. See [Connect a REST API](./index.md#use-a-request-in-your-app).
 :::
 
 ## If an import fails

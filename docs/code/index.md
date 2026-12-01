@@ -34,11 +34,11 @@ The board, Nowa AI and your own edits all change the same files, so Nowa keeps t
 
 | When you | What happens |
 |---|---|
-| Change something on the board or in **Details**, or Nowa AI builds it | Nowa rewrites the code it owns. Code that belongs to Nowa is marked `@NowaGenerated`, a tag on the declaration. |
+| Change something on the board or in **Details** | Nowa rewrites only the code that changed, such as the one value you edited, and keeps the rest of the file as it was. Code that belongs to Nowa is marked `@NowaGenerated`, a tag on the declaration. |
 | Edit code in [code mode](code-mode.md) | Nowa reads your edits back when you save with <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>S</kbd>, or when auto save runs. The board updates. |
-| Write code of your own | Nowa reads it so it can draw it, and writes it back exactly as you wrote it, until you change that part visually. |
+| Write code of your own, or let Nowa AI write it | Nowa reads it so it can draw it, and keeps it exactly as written, until you change that part visually. |
 
-When you change one of your own declarations visually, Nowa takes it over. It adds `@NowaGenerated` and an import of `package:nowa_runtime/nowa_runtime.dart`, turns relative imports into `package:` imports, and can reorder constructor parameters or write `16` as `16.0`. Anything you haven't touched stays as you wrote it.
+The first time you change one of your own declarations visually, Nowa takes it over: it adds `@NowaGenerated` and, if the file needs it, an import of `package:nowa_runtime/nowa_runtime.dart`. Even then it rewrites only what you changed. Your comments, blank lines, imports and the order of your code stay as you wrote them. If the result wouldn't read back the same, Nowa writes the whole file the way it generates code instead.
 
 Files that Nowa saves follow the formatter page width in your project's `analysis_options.yaml` (80 when the project sets none), so your diffs show only what changed. If an edit by Nowa AI would leave a Dart file with syntax errors, Nowa refuses it and writes nothing.
 
@@ -57,7 +57,7 @@ Nowa reads your code to draw it on the board. It doesn't run it there the way a 
 |---|---|
 | [Edit code in Nowa](code-mode.md) | Open code mode, work in tabs, edit Dart with find, autocomplete and go to definition, and preview your app next to the code. |
 | [Manage project files](files.md) | Add, move and delete files with the Library, browse the whole project in code mode's **Files** tree, and search it. |
-| [Add packages](packages.md) | Add, update and remove pub.dev packages. |
+| [Add packages](packages.md) | Add, update and remove pub.dev packages in the Library, and choose how the board shows them. |
 | [Write your own code](custom-code.md) | Use your own widgets, functions and classes on the board, and import Dart code. |
 | [What Nowa adds to your code](generated-code.md) | See the files, classes, packages and platform settings Nowa adds for each feature, such as an integration. |
 | [What Nowa can show on the board](limitations.md) | See what the board can't draw yet, and check the real result with **Run**. |

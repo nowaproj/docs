@@ -17,12 +17,10 @@ Restoring a checkpoint also undoes every later request in the same session. It p
 
 1. Find the AI reply that made the changes you want to undo. Above it is a bookmark icon and a dotted line.
 2. Hover the dotted line. The **Restore Checkpoint** button appears.
-3. Click **Restore Checkpoint**. The **Undo Last Request?** dialog lists the files that request changed, so you can see what will go back.
+3. Click **Restore Checkpoint**. The **Undo This Request?** dialog lists every file that goes back, so you can see what will change. When later requests in the chat go too, its title counts them, such as **Undo 3 Requests?**.
 4. Click **Continue**. Click **Cancel** to leave everything as it is.
 
 ![The top of an Agent conversation in the AI Assistant panel: the user message with its HomePage and _HomePageState chips, then the checkpoint line (highlighted) with the bookmark icon, the dotted line and the Restore Checkpoint button that appears when you point at the line, above the collapsed Thinking process and the first step rows.](/img/docs/ai/ai-undo-1.png)
-
-![The Undo Last Request? dialog opened with Restore Checkpoint: the line "This will remove your last request and undo edits to the following files:", the list of the seven files that request changed (highlighted), and the Cancel and Continue buttons (highlighted).](/img/docs/ai/ai-undo-2.png)
 
 Your project goes back to how it was before that request, and files the request created are deleted. The messages stay in the conversation, so you can reread what you asked and try a clearer prompt.
 
@@ -37,7 +35,7 @@ Requests after the one you reapply stay undone until you reapply them too. To br
 
 A few rules apply to checkpoints:
 
-- A checkpoint exists only for replies that edited code or files, generated API code or saved an image. Package changes, downloaded fonts, Figma imports and changes made in your Supabase project aren't recorded, so a restore leaves them in place.
+- A checkpoint exists only for replies that edited, moved or renamed code or files, or saved an image. Package changes, downloaded fonts, Git commands, Figma imports and changes made in your Supabase project aren't recorded, so a restore leaves them in place.
 - The buttons are disabled while Nowa AI is working.
 - Checkpoints are saved with your project, but they're an undo button, not a backup: they aren't included when you save your project's history with Git or GitHub. Working in the code? See [What Nowa adds to your code](../code/generated-code.md#project-files).
 - They aren't available in the [playground](../get-started/playground.md) or in a public project you open as a guest.
@@ -56,6 +54,8 @@ Nowa also nudges you when it's time. When a session gets long, a note appears ab
 If the conversation fills up completely, the chat shows **Session Limit Reached**. Nowa AI can't take more messages in that session, so click the **Start new session** icon to continue building. Your project and its checkpoints stay as they are.
 
 ## Reopen a past chat
+
+When you open a project, Nowa reopens its latest chat, so you can carry on where you left off. To go further back:
 
 1. Click the **Chat history** icon (the clock) in the panel header. The project's chats slide in over the conversation.
 2. Click a session. Nowa loads it, and the chat shows "Please wait a minute while we load this conversation..." meanwhile.

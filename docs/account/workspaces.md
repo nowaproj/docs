@@ -1,8 +1,8 @@
 ---
 title: Workspaces and team members
-description: Group cloud projects in a workspace, invite teammates as Owner, Editor or View Only, and manage who belongs to it.
+description: Group cloud projects in a workspace, invite teammates as Owner, Editor or View Only, manage who belongs to it, and switch to your team's organization.
 sidebar_label: Workspaces
-keywords: [workspace, team, members, invite, invitation, roles, owner, editor, view only, collaboration, share project, client access, leave workspace, delete workspace, move to workspace, Personal]
+keywords: [workspace, organization, seats, admin, team, members, invite, invitation, roles, owner, editor, view only, collaboration, share project, client access, leave workspace, delete workspace, move to workspace, Personal]
 ---
 
 A workspace is a shared home for cloud projects. Put your team's projects in one, invite people by email, and decide who can change things and who can only look, for example a client who wants to follow your progress.
@@ -70,7 +70,7 @@ If the link names a different email than the account you're signed in with, Nowa
 
 ## Change roles or remove people
 
-Click a member's role badge to open a menu:
+If you're an owner, click a member's role badge to open a menu:
 
 - **Make Owner**, **Make Editor** or **Make View Only** changes their role (you see the roles they don't have yet).
 - **Remove member** takes them out of the workspace after you confirm.
@@ -91,12 +91,21 @@ Deleting a workspace cuts off every member's access. Nowa asks you to confirm, a
 
 A **View Only** member can open and explore a project, but nothing they do changes it:
 
-- The board toolbar shows **View only** instead of the tools. You can select widgets, copy them and use **Export as image...**.
+- The board toolbar shows **View only** instead of the tools. You can select widgets and right-click one to **Copy** it or **Export as image...**.
+- The **Library** is read-only: you can browse it and open what's in it, but not add, insert, rename, move, delete or upload anything.
 - The save icon in the status bar is hidden, and the code editor is read-only.
 - In code mode, right-clicking a file in the **Files** panel only offers **Copy as path**.
 - **Project Details** hides the **Sharing** section.
 
 Ask an owner to change your role if you need to edit.
+
+## Organizations {#organizations}
+
+An organization puts a whole team on one plan, with shared workspaces, billing and AI credits. You only see it if you belong to one.
+
+- **Pick it:** in the dashboard sidebar, the organization picker sits above your name. Choose your organization, or **Personal** for your own account. While it's picked, the workspace switcher lists the organization's workspaces, open to everyone in it, and **Billing**, **Usage** and Nowa AI's credits are the organization's, even in your personal projects.
+- **See who's in it:** **Settings** → **Organization** shows the **Seats** used (such as "4 of 5 used"), the **Members** with their roles (**Owner**, **Admin** or **Member**) and the **Workspaces**.
+- **Invite and manage people** (owners and admins): type an **Email address**, pick **Admin** or **Member**, and click **Invite**. The person shows as **Invited** until they accept with the link in their email, as with a [workspace invitation](#accept-an-invitation). Next to each member, change their role, resend or cancel an invite, or remove them (**Remove from the organization**). Once every seat is taken, Nowa says "All N seats are taken." The owner's role, and your own, can't be changed here.
 
 ## Next steps
 

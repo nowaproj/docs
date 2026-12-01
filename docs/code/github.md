@@ -1,7 +1,7 @@
 ---
 title: Connect GitHub
 description: Connect your GitHub account once, then create, clone and sync repositories from Nowa, set the name on your commits, or use a personal access token instead.
-keywords: [GitHub, Connect GitHub, GitHub Integration, OAuth, repository, remote, origin, Manage Remotes, Create GitHub Repository, Add Existing Repository, Disconnect, Set Identity, access token, personal access token, fine-grained token, classic token, Developer settings, Generate new token, Contents permission, Read and write, token expired, legacy credentials, SSH, ssh-agent, credentials, authenticate GitHub, new repository, collaborator]
+keywords: [GitHub, Connect GitHub, GitHub Integration, Add account, several GitHub accounts, GitHub organization, OAuth, repository, remote, origin, Manage Remotes, Create GitHub Repository, Add Existing Repository, Disconnect, Set Identity, access token, personal access token, fine-grained token, classic token, Developer settings, Generate new token, Contents permission, Read and write, token expired, legacy credentials, SSH, SSH key, passphrase, ssh-agent, credentials, authenticate GitHub, new repository, collaborator]
 ---
 
 Connect GitHub once and Nowa can list your repositories, clone them as projects, create new ones, and push and pull for you, with no tokens to copy and paste.
@@ -15,16 +15,18 @@ GitHub is a website that keeps Git repositories online. A repository is your pro
 
 ## Connect your GitHub account {#connect-github}
 
-1. Open the Git settings. Click **Settings** in the dashboard sidebar, or click your avatar in a project's top bar and choose **General Settings**. Then, under **Editor Settings**, click **Git**.
+1. Open the Git settings. Click **Settings** in the dashboard sidebar, or in a project open the account menu (your avatar at the bottom of the left side bar) and click **Account settings**. Then, under **Editor settings**, click **Git**.
 2. Under **GitHub Integration**, click **Connect GitHub**. GitHub opens in your browser, and Nowa shows "Waiting for Authorization..." while you approve. It waits up to two minutes; click **Cancel** to stop waiting.
 3. Approve Nowa on GitHub. If GitHub asks which repositories Nowa can use, choose **All repositories**, or **Only select repositories** and pick the ones that hold your apps. You can change this later.
-4. Back in Nowa, once the approval comes through, you see your GitHub avatar and username with "n repositories connected".
+4. Back in Nowa, once the approval comes through, the account shows with its avatar, its username and how many repositories Nowa can use, such as "Personal · 3 repositories".
 
 ![The Git Settings page of the settings window, opened from Git under Editor Settings: GitHub Integration is connected (highlighted), with the GitHub avatar and username (blurred), 1 repositories connected and a Manage button. Below it, Legacy Remote Credentials with a Documentation link reads When GitHub Integration is enabled, legacy remote credentials are not used.](/img/docs/code/code-github-1.png)
 
-Nowa only sees the repositories you allowed, so a repository you left out won't show up in its lists. To change the choice, click **Manage**. It opens GitHub, where you pick the repositories under **Repository access** and click **Save**.
+Your apps live in more than one account, such as your own and your organization's? Click **Add account** and approve Nowa for the other one on GitHub. Each account gets its own row, such as "Organization · 12 repositories", and you can use the repositories of each. New repositories you create from Nowa go to your personal account.
 
-Inside a project you can also connect from **Settings** (the gear in the top bar) → **Git**, or from **Manage Remotes**. While GitHub is connected, Nowa uses it instead of any access tokens you added.
+Nowa only sees the repositories you allowed, so a repository you left out won't show up in its lists. To change the choice, click **Manage** next to the account. It opens GitHub, where you pick the repositories under **Repository access** and click **Save**.
+
+Inside a project you can also connect from **Project settings** → **Git** (in the account menu, or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>), or from **Manage Remotes**. While GitHub is connected, Nowa uses it instead of any access tokens you added.
 
 ## Create or connect a repository {#connect-a-repository}
 
@@ -53,7 +55,7 @@ Creating the repository on GitHub yourself, for example because you use an acces
 Then connect it in Nowa:
 
 1. Under **OR**, expand **Add Existing Repository**.
-2. Pick a repository from the list (it appears once GitHub is connected; type in **Search repositories** to filter), or paste its **Repository URL**. Nowa accepts `http://` and `https://` addresses here. If yours isn't listed, click **Manage your connected repositories** to give Nowa access to it on GitHub.
+2. Pick a repository from the list (it appears once GitHub is connected; type in **Search repositories** to filter), or paste its **Repository URL**. Nowa accepts `http://` and `https://` addresses here, and in a local project SSH addresses too, such as `git@github.com:you/app.git`. If yours isn't listed, click **Manage your connected repositories** to give Nowa access to it on GitHub.
 3. Click **Connect Repository**.
 4. In the **Git** panel, click the button under the commit box: **Publish Branch** if the repository doesn't have your branch yet, otherwise **Sync**.
 
@@ -73,11 +75,11 @@ Every commit carries a name and an email, so you and your teammates can see who 
 
 To change it:
 
-1. Click **Settings** (the gear) in the project's top bar, then **Git**. You can also hover the branch row in the **Git** panel and click **Git settings**.
+1. Open the account menu (your avatar at the bottom of the left side bar), click **Project settings** (or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>), then **Git**. You can also hover the branch row in the **Git** panel and click **Git settings**.
 2. Under **Identity**, type your **Name** and **Email**.
 3. Click **Set Identity**. Your next commits carry the new name; earlier commits keep the one they were made with.
 
-The identity belongs to this project. If the page says "No repository found", click **Create Git Repository...** in the **Git** panel first. In a cloud project without an identity, Nowa asks when you commit ("You need to set your identity first"). A local project with no identity in its repository or in Git on your computer can't commit until you set one.
+The identity belongs to this project. If the page says "No repository found", click **Create Git Repository...** in the **Git** panel first. A local project uses the identity in its repository, or else the one in Git on your computer. When there's none, Nowa asks for it as you commit ("You need to set your identity first").
 
 ## Use an access token instead (legacy) {#legacy-remote-credentials}
 
@@ -120,20 +122,19 @@ The token route isn't tied to GitHub: **Repository URL** takes any `http://` or 
 
 Git for a local project runs on your computer, so Nowa signs in from your computer too.
 
-- **HTTPS remotes.** Nowa uses GitHub Integration if it's connected. Otherwise it uses **External Local Credentials** in the Git settings: click **+** beside the heading and add a **Username** and **Access Token**, such as the token you [created above](#create-a-token-on-github). Nowa says "No credentials found" until you do.
-- **SSH remotes.** For a remote such as `git@github.com:you/app.git` or `ssh://...`, Nowa never sends a token. It tries the keys in your ssh-agent first, then `id_ed25519` and `id_rsa` in the `.ssh` folder of your home folder (found through the `HOME` environment variable), each with its matching `.pub` file. A key protected by a passphrase works only through the agent.
-- **Adding an SSH remote.** **Add Existing Repository** takes only `http://` and `https://` URLs, so set an SSH remote up outside Nowa, for example by cloning with `git clone` in a terminal and then [importing the folder](import.md#import-a-project-from-a-folder).
+- **HTTPS remotes.** Nowa uses GitHub Integration if it's connected. Otherwise it uses **External Local Credentials** in the Git settings: click **+** beside the heading and, on the **Access Token** tab, add a **Username** and **Access Token**, such as the token you [created above](#create-a-token-on-github). Nowa says "No credentials found" until you do.
+- **SSH remotes.** For a remote such as `git@github.com:you/app.git` or `ssh://...`, Nowa never sends a token. It tries the keys in your ssh-agent first, then the keys you added, then `id_ed25519` and `id_rsa` in the `.ssh` folder of your home folder (found through `HOME`, or `USERPROFILE` on Windows), each with its matching `.pub` file. To add another key, or one protected by a passphrase, click **+**, open the **SSH Key** tab, fill in **Username** (usually `git`), **Public Key Path**, **Private Key Path** and any **Passphrase**, and click **Add Credentials**.
 
 ## Fix connection problems
 
 | You see | Do this |
 |---|---|
-| No repository list in **Clone from GitHub** | Connect GitHub first, as above. The list doesn't appear until you do. |
+| **Clone from GitHub** says "Connect GitHub to pick a repository" | GitHub isn't connected yet. Click **Connect GitHub** right there, or connect as above. |
 | A repository is missing from the list | Click **Manage your connected repositories** (or **Manage** in the Git settings) and give Nowa access to it on GitHub. For a repository in someone else's account, see [Work with a team](git.md#work-with-a-team). |
 | "You need to provide authentication for this action" or "You need to add your credentials to access the remote repository" | Connect GitHub, or add an access token: under **Legacy Remote Credentials** for a cloud project, under **External Local Credentials** for a local project. |
 | "You don't have access to this repository, please check your credentials" | Click **Manage** under **GitHub Integration** and make sure Nowa can use that repository, or check your token. |
 | Push and pull stopped working with a token that used to work | The token may have expired. Create a new one on GitHub, delete the saved token in the Git settings and add the new one. |
-| The waiting window closes after two minutes and **Connect GitHub** is still there | The approval didn't arrive in time. Click **Connect GitHub** again and approve Nowa in the browser within two minutes. |
+| "Authorization timed out. Please try again." | The approval didn't arrive within two minutes. Click **Connect GitHub** again and approve Nowa in the browser in time. |
 
 ## Next steps
 

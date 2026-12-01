@@ -1,7 +1,7 @@
 ---
 title: Keyboard shortcuts
 description: The keyboard shortcuts and mouse gestures of the Nowa editor, with the keys for Windows, Linux and macOS.
-keywords: [keyboard shortcuts, hotkeys, instant play, key bindings, cheat sheet, shortcuts sheet, undo, redo, copy, paste, duplicate, delete, zoom, pan, group, layer order, bring to front, bring forward, send backward, send to back, widget picker, library, add a widget, go to a widget, back, forward, boards, run, save, embedded preview, hot reload, hot restart, open widget picker, ungroup, Ctrl, Cmd, Option, Alt, Mac, Windows, Linux]
+keywords: [keyboard shortcuts, hotkeys, instant play, key bindings, cheat sheet, shortcuts sheet, undo, redo, copy, paste, duplicate, delete, zoom, zoom to fit, pan, layers, align, distribute, flip, auto layout, group, layer order, bring to front, bring forward, send backward, send to back, widget picker, library, add a widget, go to a widget, back, forward, boards, run, save, embedded preview, hot reload, hot restart, open widget picker, ungroup, Ctrl, Cmd, Option, Alt, Mac, Windows, Linux]
 ---
 
 Keep your hands on the keyboard while you build: add a widget, group a few, run your app or undo a mistake without reaching for the mouse. This page lists the editor's shortcuts, grouped by where you use them. You don't need to learn them all at once. Start with these five:
@@ -25,14 +25,7 @@ The editor has a built-in cheat sheet with common shortcuts, handy while you're 
 1. Click **?** (**Help**) at the bottom of the left sidebar and choose **Shortcuts**, or press <kbd>Ctrl</kbd> + <kbd>.</kbd> (<kbd>Cmd</kbd> + <kbd>.</kbd> on macOS). The sheet opens over the editor.
 2. Close it with the same keys, the close button, <kbd>Esc</kbd> or a click outside the sheet.
 
-The sheet shows its shortcuts in four groups, **General**, **Tab Actions**, **Widgets** and **Designer**, and leaves out many that are on this page. **Tab Actions** holds **Back**, **Forward** and **Boards**. **Designer** holds **Add a widget** and **Go to a widget**. **Widgets** holds **Bring forward**, **Send backward**, **Bring to front** and **Send to back**.
-
-Two entries don't match what the keys really do:
-
-| Sheet entry | The sheet shows | What happens |
-|---|---|---|
-| **Show/Hide panels** | <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>&#92;</kbd> | Not bound to anything. To open or close a sidebar panel, use <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> and a number, as in [Sidebar panels](#sidebar-panels). |
-| **Group/Ungroup** | <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>G</kbd> | It only groups. To ungroup, right-click the group and choose **Ungroup**. |
+The sheet shows its shortcuts in six groups, **General**, **Zoom**, **Tab Actions**, **Widgets**, **Designer** and **Layers**, and leaves out many that are on this page.
 
 ## General
 
@@ -47,11 +40,11 @@ These work across the project editor. Some act on the area you're in.
 | Copy the selected widgets | <kbd>Ctrl</kbd> + <kbd>C</kbd> | <kbd>Cmd</kbd> + <kbd>C</kbd> |
 | Cut the selected widgets | <kbd>Ctrl</kbd> + <kbd>X</kbd> | <kbd>Cmd</kbd> + <kbd>X</kbd> |
 | Paste widgets you copied, or an image or text from another app | <kbd>Ctrl</kbd> + <kbd>V</kbd> | <kbd>Cmd</kbd> + <kbd>V</kbd> |
-| Remove the selection, such as widgets and board items on the board, files in **Files** (code mode), or routes in **Router** | <kbd>Delete</kbd> | <kbd>Backspace</kbd> (⌫) |
+| Remove the selection, such as widgets and board items on the board, files in **Files** (code mode), or routes in the **Router** editor | <kbd>Delete</kbd> | <kbd>Backspace</kbd> (⌫) |
 | **Go to a widget**: in the designer, open the [Library](../design/library.md) with its search ready (the field reads **Go to...**). In code mode, open **Search for a file** | <kbd>Ctrl</kbd> + <kbd>O</kbd> | <kbd>Cmd</kbd> + <kbd>O</kbd> |
-| Open **Settings** | <kbd>Ctrl</kbd> + <kbd>,</kbd> | <kbd>Cmd</kbd> + <kbd>,</kbd> |
+| Open **Project settings** | <kbd>Ctrl</kbd> + <kbd>,</kbd> | <kbd>Cmd</kbd> + <kbd>,</kbd> |
 | Show or hide the Shortcuts sheet | <kbd>Ctrl</kbd> + <kbd>.</kbd> | <kbd>Cmd</kbd> + <kbd>.</kbd> |
-| Open the **Boards** list with its search ready (not in code mode or the Run view) | <kbd>Ctrl</kbd> + <kbd>B</kbd> | <kbd>Cmd</kbd> + <kbd>B</kbd> |
+| Open the **Boards** list with its search ready (not in code mode or while your app plays) | <kbd>Ctrl</kbd> + <kbd>B</kbd> | <kbd>Cmd</kbd> + <kbd>B</kbd> |
 | **Back**: go back to the editor you were in before, like a browser's back button | <kbd>Ctrl</kbd> + <kbd>-</kbd> | <kbd>Control</kbd> + <kbd>-</kbd> |
 | **Forward**: go forward again | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>-</kbd> | <kbd>Control</kbd> + <kbd>Shift</kbd> + <kbd>-</kbd> |
 
@@ -80,25 +73,34 @@ These work on a board, on a screen or component opened on its own, and in the **
 
 | Action | Windows / Linux | macOS |
 |---|---|---|
-| **Add a widget**: open the [Library](../design/library.md) with its search ready (the field reads **Add...**). The shortcut does nothing while the Library has the focus: click the board first. <kbd>Enter</kbd> inserts the highlighted result | <kbd>Ctrl</kbd> + <kbd>K</kbd> | <kbd>Cmd</kbd> + <kbd>K</kbd> |
+| **Add a widget**: open the [Library](../design/library.md) with its search ready (the field reads **Add...**). <kbd>Enter</kbd> inserts the highlighted result | <kbd>Ctrl</kbd> + <kbd>K</kbd> | <kbd>Cmd</kbd> + <kbd>K</kbd> |
 | Switch to the **Select tool** | <kbd>V</kbd> | <kbd>V</kbd> |
 | Switch to the **Shape** tool (draws a Container) | <kbd>R</kbd> | <kbd>R</kbd> |
 | Switch to the **Text** tool | <kbd>T</kbd> | <kbd>T</kbd> |
 | Select all: the selected widget and its siblings, or every board item when nothing or a board item is selected | <kbd>Ctrl</kbd> + <kbd>A</kbd> | <kbd>Cmd</kbd> + <kbd>A</kbd> |
-| Zoom the board to the selection | <kbd>F</kbd> | <kbd>F</kbd> |
+| Select the widgets inside the selection, or edit a selected Text | <kbd>Enter</kbd> | <kbd>Return</kbd> |
+| Select the widget that holds the selection | <kbd>Shift</kbd> + <kbd>Enter</kbd> | <kbd>Shift</kbd> + <kbd>Return</kbd> |
+| Finish editing text. Otherwise go up one layer, and at the top clear the selection | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
+| Zoom in or out | <kbd>+</kbd> (or <kbd>=</kbd>), <kbd>-</kbd> | <kbd>+</kbd> (or <kbd>=</kbd>), <kbd>-</kbd> |
+| Zoom to fit everything, to the selection, or to 100% | <kbd>Shift</kbd> + <kbd>1</kbd>, <kbd>F</kbd> or <kbd>Shift</kbd> + <kbd>2</kbd>, <kbd>Shift</kbd> + <kbd>0</kbd> | <kbd>Shift</kbd> + <kbd>1</kbd>, <kbd>F</kbd> or <kbd>Shift</kbd> + <kbd>2</kbd>, <kbd>Shift</kbd> + <kbd>0</kbd> |
 | Group the selected widgets | <kbd>Ctrl</kbd> + <kbd>G</kbd> | <kbd>Cmd</kbd> + <kbd>G</kbd> |
+| **Add auto layout**: put the selected widgets in a Row or Column, keeping their spacing | <kbd>Shift</kbd> + <kbd>A</kbd> | <kbd>Shift</kbd> + <kbd>A</kbd> |
+| **Remove auto layout**: turn a Row or Column back into freely placed widgets | <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>A</kbd> | <kbd>Shift</kbd> + <kbd>Option</kbd> + <kbd>A</kbd> |
 | **Bring forward**: move the selected widget one step later in its parent | <kbd>Ctrl</kbd> + <kbd>]</kbd> | <kbd>Cmd</kbd> + <kbd>]</kbd> |
 | **Send backward**: move it one step earlier | <kbd>Ctrl</kbd> + <kbd>[</kbd> | <kbd>Cmd</kbd> + <kbd>[</kbd> |
 | **Bring to front**: move it to the last place | <kbd>Alt</kbd> + <kbd>Ctrl</kbd> + <kbd>]</kbd> | <kbd>Option</kbd> + <kbd>Cmd</kbd> + <kbd>]</kbd> |
 | **Send to back**: move it to the first place | <kbd>Alt</kbd> + <kbd>Ctrl</kbd> + <kbd>[</kbd> | <kbd>Option</kbd> + <kbd>Cmd</kbd> + <kbd>[</kbd> |
+| Align left, horizontal centers or right | <kbd>Alt</kbd> + <kbd>A</kbd>, <kbd>H</kbd> or <kbd>D</kbd> | <kbd>Option</kbd> + <kbd>A</kbd>, <kbd>H</kbd> or <kbd>D</kbd> |
+| Align top, vertical centers or bottom | <kbd>Alt</kbd> + <kbd>W</kbd>, <kbd>V</kbd> or <kbd>S</kbd> | <kbd>Option</kbd> + <kbd>W</kbd>, <kbd>V</kbd> or <kbd>S</kbd> |
+| Space three or more widgets evenly across or down | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>H</kbd> or <kbd>V</kbd> | <kbd>Option</kbd> + <kbd>Shift</kbd> + <kbd>H</kbd> or <kbd>V</kbd> |
+| Flip the selection horizontally or vertically | <kbd>Shift</kbd> + <kbd>H</kbd> or <kbd>V</kbd> | <kbd>Shift</kbd> + <kbd>H</kbd> or <kbd>V</kbd> |
 | Nudge a widget you place freely (in a Stack, where widgets sit on top of each other, or loose on the board) by 1 px | <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> | <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> |
 | Nudge by 10 px | <kbd>Shift</kbd> + an arrow key | <kbd>Shift</kbd> + an arrow key |
 | Move a widget one place inside a Row (<kbd>←</kbd> <kbd>→</kbd>) or a Column (<kbd>↑</kbd> <kbd>↓</kbd>) | an arrow key | an arrow key |
 | Open the screen or component that holds the selection on its own | <kbd>Ctrl</kbd> + <kbd>I</kbd> | <kbd>Cmd</kbd> + <kbd>I</kbd> |
 | Create a board (opens **New Board**) | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> | <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> |
-| Finish editing text on the board | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
 
-In a Stack, later widgets are drawn in front, so <kbd>]</kbd> brings a widget forward and <kbd>[</kbd> sends it back. To ungroup, right-click the group and choose **Ungroup**.
+In a Stack, later widgets are drawn in front, so <kbd>]</kbd> brings a widget forward and <kbd>[</kbd> sends it back. Align and spacing work on widgets you place freely; a single one lines up inside what holds it. To ungroup, right-click the group and choose **Ungroup**.
 
 ## Mouse and trackpad
 
@@ -120,6 +122,9 @@ In a Stack, later widgets are drawn in front, so <kbd>]</kbd> brings a widget fo
 | Drag a copy of the selection | Hold <kbd>Alt</kbd> while dragging | Hold <kbd>Option</kbd> while dragging |
 | Keep the proportions while resizing, or while drawing with **Shape** or **Text** | Hold <kbd>Shift</kbd> | Hold <kbd>Shift</kbd> |
 | Resize or draw from the center | Hold <kbd>Alt</kbd> | Hold <kbd>Option</kbd> |
+| Round only the corner you drag (the dot inside a corner) | Hold <kbd>Alt</kbd> | Hold <kbd>Option</kbd> |
+| Turn a widget in 15° steps (drag just outside a corner) | Hold <kbd>Shift</kbd> | Hold <kbd>Shift</kbd> |
+| Drag a padding on two opposite sides, or on all four | Hold <kbd>Alt</kbd>, or <kbd>Alt</kbd> + <kbd>Shift</kbd> | Hold <kbd>Option</kbd>, or <kbd>Option</kbd> + <kbd>Shift</kbd> |
 | Close a tab in code mode | Middle-click the tab | Middle-click the tab |
 
 Snapping is off while you hold <kbd>Shift</kbd> or <kbd>Alt</kbd>/<kbd>Option</kbd> to resize. For more on panning and zooming, see [Work with boards](../design/boards.md).
@@ -130,11 +135,12 @@ Snapping is off while you hold <kbd>Shift</kbd> or <kbd>Alt</kbd>/<kbd>Option</k
 |---|---|---|
 | Run your app in the **Embedded preview** (from a board or an open screen or component) | <kbd>Ctrl</kbd> + <kbd>P</kbd> | <kbd>Cmd</kbd> + <kbd>P</kbd> |
 | Restart the app while the **Embedded preview** is open | <kbd>Shift</kbd> + <kbd>R</kbd> | <kbd>Shift</kbd> + <kbd>R</kbd> |
-| Show the app fullscreen while the **Embedded preview** is open | <kbd>Ctrl</kbd> + <kbd>F</kbd> | <kbd>Cmd</kbd> + <kbd>F</kbd> |
+| Show the app in the **Full screen** frame while the **Embedded preview** is open | <kbd>Ctrl</kbd> + <kbd>F</kbd> | <kbd>Cmd</kbd> + <kbd>F</kbd> |
+| Go back to the board from the **Embedded preview**. The app keeps running | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
 | Turn **Select** on or off while your app plays in **Instant play** | <kbd>V</kbd> | <kbd>V</kbd> |
 | Go back to using your app in **Instant play** | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
 
-The restart key does what the restart button in the top bar does: it puts your latest saved changes into the running app. In a local project that's **Hot Reload**, which updates the app in place. In a cloud project it's **Hot Restart**, which starts the app again. Playing a single screen on the board has no shortcut: hover the screen's title and click **Play**. See [Run your app](../test/run.md) and [Play your app on the board](../test/instant-play.md).
+The restart key does what the restart button in the top bar does: it puts your latest saved changes into the running app. In a local project that's **Hot reload**, which updates the app in place. In a cloud project it's **Hot restart**, which starts the app again. Playing a single screen on the board has no shortcut: hover the screen's title and click **Play**. See [Run your app](../test/run.md) and [Play your app on the board](../test/instant-play.md).
 
 ## Chat with Nowa AI
 
@@ -171,7 +177,7 @@ The search at the top of the [Library](../design/library.md) works like a picker
 | Act on the highlighted result: open it when the field reads **Go to...**, insert it when it reads **Add...** | <kbd>Enter</kbd> | <kbd>Return</kbd> |
 | Do the other one: insert it when the field reads **Go to...**, open it when it reads **Add...** | <kbd>Ctrl</kbd> + <kbd>Enter</kbd> | <kbd>Cmd</kbd> + <kbd>Return</kbd> |
 | Clear the search. On an empty search, give the keys back to the board so shortcuts work again | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
-| Jump from a row into the search. The letter you type stays selected, so the next one replaces it | Type a letter, digit or symbol | Type a letter, digit or symbol |
+| Jump from a row into the search and keep typing there | Type a letter, digit or symbol | Type a letter, digit or symbol |
 | Rename the row you're on | <kbd>F2</kbd> | <kbd>F2</kbd> |
 | Put the details card away | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
 
@@ -227,11 +233,9 @@ Select all, cut, copy, paste and undo use the usual keys (<kbd>Ctrl</kbd>/<kbd>C
 - **Focus.** Designer shortcuts work when the board or **Outline** has focus. Click the board or an item on it first.
 - **Typing.** While you type in a field, the tool keys (<kbd>V</kbd>, <kbd>R</kbd>, <kbd>T</kbd>), <kbd>F</kbd>, the arrow keys, <kbd>[</kbd> and <kbd>]</kbd>, select all, copy, cut, paste, remove, undo and redo are ignored, so they don't change your design by accident.
 - **Playing.** Designer shortcuts are off while an item plays on the board. Click **Stop**, then try again.
-- **View only.** If you have the **View Only** role, only copy, the two tab-switching keys and <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>W</kbd> work. Panning and zooming still work.
+- **View only.** If you have the **View Only** role, only copy, the two tab-switching keys and <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>W</kbd> work. Panning and zooming with the mouse or trackpad still work.
 - **Pop-ups.** <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>O</kbd> and <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd> don't open while the Shortcuts sheet or a picker is already open.
 - **Browser.** A browser keeps some combinations for itself, such as <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>W</kbd>, so a few shortcuts may not reach the web app. Use the buttons instead.
-
-Two exceptions in Nowa 3.13 go the other way: a `/` you type in a **Details** field doesn't appear, and while you name something in the **Variables** list, the letters t, r, v and f can trigger board shortcuts instead of typing. Known issues has a workaround for each: [the `/` in Details](../troubleshooting/known-issues.md#slash-in-details) and [the letters in the Variables list](../troubleshooting/known-issues.md#variables-list-rename).
 
 ## If you used an older version
 

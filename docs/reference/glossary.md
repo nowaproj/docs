@@ -2,7 +2,7 @@
 title: Glossary
 description: Plain-language meanings of the words you'll meet in Nowa and in these docs, from Nowa's own terms to app-building, data and publishing words.
 sidebar_label: Glossary
-keywords: [glossary, terms, definitions, dictionary, what does it mean, jargon, board, screen, component, instance, widget, library, widgets panel, widget picker, Nowa AI, Circuit, Instant Play, Think mode, renamed, Flutter, Dart, group, row, column, stack, constraints, API, API key, backend, database, JSON, query, "null", String, bool, Future, Stream, bundle ID, package name, signing key, keystore, SHA-1, emulator, simulator, APK, AAB, hot reload, Git, commit]
+keywords: [glossary, terms, definitions, dictionary, what does it mean, jargon, board, screen, component, instance, widget, library, widgets panel, widget picker, Nowa AI, Circuit, Instant Play, Play, data panel, Think mode, renamed, Flutter, Dart, group, row, column, stack, constraints, API, API key, backend, database, JSON, query, "null", String, bool, Future, Stream, bundle ID, package name, signing key, keystore, SHA-1, emulator, simulator, APK, AAB, hot reload, Git, commit]
 ---
 
 New to building apps? This page explains the words you'll meet in Nowa and in these docs, in plain language. You don't need to learn them by heart: Nowa AI and the visual editor take care of the technical side. Come back here whenever a word stops you.
@@ -15,7 +15,6 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 |---|---|
 | Agent mode | The Nowa AI mode that builds everything, from design to working features. Chip: **Agent**. See [Design, Plan and Agent modes](../ai/modes.md#agent-mode). |
 | AI Assistant | The panel where you chat with Nowa AI. Open it with the **Assistant** icon in the sidebar. See [Chat with Nowa AI](../ai/chat.md). |
-| Api panel | The sidebar panel where you connect REST APIs: you group requests into collections and test them on the spot. See [Connect a REST API](../integrations/rest-api/index.md). |
 | AppState | The global state every new project starts with. See [Share data across your app](../logic/global-state.md). |
 | Board | The design surface where your screens, components and widgets sit side by side, like pages pinned to a wall. Switch boards from the **Boards** chip in the top bar. See [Work with boards](../design/boards.md). |
 | Board item | Anything placed directly on a board: a screen, a component or a loose widget such as a shape. Screens and components have a title bar with **Play** and **Open in new tab**. See [Work with boards](../design/boards.md#know-your-board-items). |
@@ -28,6 +27,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Console | The floating panel with the **Problems** and **Logs** tabs. Open it from the status bar. See [Find and fix problems](../test/problems.md). |
 | Constants | Project-wide values and integration keys, in project settings. See [Keys and constants](../integrations/constants.md). |
 | Dashboard | The page you land on after you sign in. Describe an app in **What do you want to build?** or open one of your **Projects**. See [Create and manage projects](../account/projects.md). |
+| Data panel | The sidebar panel for your data sources. Its **Api** tab connects REST APIs, grouped into collections you test on the spot, and its **Firestore** and **Supabase** tabs hold your database queries. See [Connect data and services](../integrations/index.md). |
 | Data Builder | A widget, and a wrapper, that loads data, for example from an API or a database, and hands it to the widgets inside, with something to show while it loads. See [Show data in your UI](../integrations/show-data.md). |
 | Deploy | The top-bar button that puts your app on the web or builds it for Android and iOS. Cloud projects only. See [Get ready to publish](../publish/index.md). |
 | Design mode | The Nowa AI mode for the look and flow of your app, with demo data. Chip: **Design**. See [Design, Plan and Agent modes](../ai/modes.md#design-mode). |
@@ -35,29 +35,30 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Details panel | The panel on the right of the board that shows the selected item's properties. See [Change widget properties](../design/properties.md). |
 | Embedded preview | Where **Run** shows your real, compiled app, right inside Nowa. See [Run your app](../test/run.md). |
 | Event | A property like **On Pressed** or **On Tap** that starts your logic when something happens. See [Respond to taps and other events](../logic/events.md). |
-| External agent | Claude Code, Claude Desktop or Cursor connected to build in Nowa, from **Connect External Agent** in the **AI Assistant** menu. Desktop app, Enterprise. See [Connect your own AI agent](../ai/external-agent.md). |
+| External agent | Claude Code, Claude Desktop or Cursor connected to build in Nowa, from **Connect External Agent** in the **⋮** menu of the **AI Assistant** panel. Desktop app, open to a few accounts for now. See [Connect your own AI agent](../ai/external-agent.md). |
 | Files panel | The sidebar panel labeled **Files**, shown in code mode. It lists the whole project tree. In the designer, the Library takes its place. See [Manage project files](../code/files.md). |
 | Global state | App-wide data and functions that every screen can use, such as a shopping cart. See [Share data across your app](../logic/global-state.md). |
 | Instance | One use of a component. Every instance follows the component's design, and params give each one its own content, such as a different recipe on each card. See [Build reusable components](../design/components.md). |
-| Instant Play | Running a board item right on the board, instantly. The button says **Play**. See [Play your app on the board](../test/instant-play.md). |
+| Instant play | The **Run on** target that plays your whole app in place of the board, with no build. There you can **Select** a widget to edit it or ask Nowa AI about it, and **Share** a link. See [Play your app on the board](../test/instant-play.md). |
 | Integrations | The group of project settings for Firebase, Stripe, RevenueCat, AdMob, Google Maps, Google Sign-In and Deep Links. See [Connect data and services](../integrations/index.md). |
-| Library | The sidebar panel with your project's screens, components, models and more, Nowa's built-in widgets, your packages and your assets. Open it with the second icon or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. Search it, add from it and drag from it. See [Find and add things with the Library](../design/library.md). |
+| Library | The sidebar panel with your project's screens, components, models and more, Nowa's built-in widgets, your packages and your assets. Open it with the second icon or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. Search it, add from it and drag from it. **Show packages** lists Nowa's widgets and your packages, which you add and remove there. See [Find and add things with the Library](../design/library.md). |
 | Local project | A project stored in a folder on your computer. Desktop app only. On the dashboard it sits under **On this device**. See [Work with local projects](../code/local-projects.md). |
 | Model | A description of one kind of data in your app, such as a product with a name and a price. Nowa can build one from JSON. Create one with **New Model...** in the **Add** menu of the **Library**. See [Data models](../logic/models.md). |
 | Node | One step in a Circuit function, such as **Show snackbar**. See [Build logic in Circuit](../logic/circuit.md). |
 | Nowa AI | The AI agent built into Nowa. It designs, builds and fixes your app with you. See [How Nowa AI works](../ai/index.md). |
-| Outline | The panel that shows the widget tree of the board or open screen. See [Use the Outline](../design/outline.md). |
+| Outline | The panel at the top left of the board that shows its widget tree. It starts closed: click it to open it. See [Use the Outline](../design/outline.md). |
 | Parameter | A value a screen or component receives, such as the product to show. Also called a param: the **Variables** panel lists them under **Params**. See [Pass data with parameters](../logic/parameters.md). |
 | Plan mode | The Nowa AI mode that writes a plan you review before anything changes. Chip: **Plan**. See [Design, Plan and Agent modes](../ai/modes.md#plan-mode). |
+| Play | Playing one screen or component right on the board, instantly: hover its title and click **Play**. See [Play your app on the board](../test/instant-play.md). |
 | Playground | The editor you can use without an account, at `app.nowa.dev/playground`. See [Try Nowa without an account](../get-started/playground.md). |
-| Project settings | The settings of one project: name, identifiers, permissions, constants and more. Open them with the gear (**Settings**) in the top bar. See [Project settings](../account/project-settings.md). |
+| Project settings | The settings of one project: name, identifiers, permissions, constants and more. Open them from the account menu (your avatar at the bottom of the left side bar) → **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. See [Project settings](../account/project-settings.md). |
 | Public project | A cloud project that anyone with its link can open in Nowa and keep their own copy of. Turn it on in **Project Details** → **Sharing**. See [Share your app](../test/share.md). |
-| Router | The sidebar panel that lists your app's routes, the paths that open your screens, and decides which screen opens first. See [Set up routes in the Router panel](../logic/router.md). |
-| Run | Compiling and running your real app, in the **Embedded preview** inside Nowa or on a device. See [Run your app](../test/run.md). |
+| Router | The editor that lists your app's routes, the paths that open your screens, and decides which screen opens first. Open it with the route icon (**Open Router Editor**) under **Route Settings** in a screen's **Details**. See [Set up routes in the Router panel](../logic/router.md). |
+| Run | The top-bar button that runs your app on the target you pick in **Run on**: **Instant play**, the **Embedded preview** (your real, compiled app inside Nowa) or a device. See [Run your app](../test/run.md). |
 | Screen | A page of your app, such as a home page, a product page or a checkout. The **Library** lists your screens. See [Create and set up screens](../design/screens.md). |
 | Session | One conversation with Nowa AI. Start one with **New chat**; reopen old ones in **Chat history**. See [Undo AI changes and reopen chats](../ai/undo-and-history.md#start-a-new-session). |
 | Share Preview | A link and QR code that let people try your app in a browser. Click **Share preview** while an item plays on the board. Cloud projects only. See [Share your app](../test/share.md). |
-| Support panel | The panel that the round **?** button at the bottom right opens, with **Your tickets**, **Report an issue**, **Chat with support** and more. See [Get help](../account/help.md). |
+| Support panel | The panel with **Your tickets**, **Report an issue**, **Chat with support** and more. In a project, open it from **?** (**Help**) at the bottom of the left side bar → **Support**. On the dashboard, click the round **?** button at the bottom right. See [Get help](../account/help.md). |
 | Template | A ready-made screen or component, such as a login flow or a dashboard, that you add and make your own. See [Start from a template](../design/templates.md). |
 | Theme | Your app's colors, text styles and widget styles, edited in the **Themes** panel. See [Create and edit themes](../design/themes.md). |
 | Thinking level | How much Nowa AI reasons before it acts: **Instant** (fastest), **Thinking** (balanced, the default) or **Deep Thinking** (extra reasoning). See [Design, Plan and Agent modes](../ai/modes.md#set-the-thinking-level). |
@@ -72,7 +73,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 
 | Term | What it means |
 |---|---|
-| Asset | A file that ships inside your app, such as an image, a font or an animation. The **Assets** chip in the Library lists them. See [Images, videos and other files](../design/assets.md). |
+| Asset | A file that ships inside your app, such as an image, a font or an animation. The **Assets** group in the Library lists them. See [Images, videos and other files](../design/assets.md). |
 | Constraints | Which edges a widget in a Stack keeps its distance to when the screen size changes: **Left**, **Right**, **Left and right** or **Center** across, and **Top**, **Bottom**, **Top and bottom** or **Center** down. You set them under **Layout** in **Details**. The **Constrained Box** wrapper uses the word differently, for the smallest and largest size a widget may take. See [Lay out widgets](../design/layout.md#place-widgets-in-a-stack). |
 | Container | A box you can fill with a color, gradient or image, and give a border, rounded corners, a shadow and space inside and around it. See [Widget catalog](./widgets/index.md#container). |
 | Dart | The programming language Flutter apps are written in. You don't need to read it: Nowa AI and the visual editor write it for you. |
@@ -82,11 +83,11 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Group | Widgets held together so they move and resize as one. A group is a **Stack**, a **Row** or a **Column**. See [Lay out widgets](../design/layout.md#groups). |
 | Localization and right-to-left (RTL) | Localization means making your app work in several languages. Right-to-left languages, such as Arabic and Hebrew, also start their layout on the right: set **Text Direction** to `rtl`. See [Languages and right-to-left text](../design/localization.md). |
 | Markdown and HTML | Two ways to write formatted text. Markdown uses simple symbols, such as `**bold**`, and HTML is the language of web pages. The **Markdown** and **Html** widgets show them. See [Widget catalog](./widgets/index.md#markdown). |
-| Material and Cupertino | Material is Google's design system and the standard look of Flutter widgets. Cupertino widgets look like iPhone apps. The Library lists both under **Built-in**. |
+| Material and Cupertino | Material is Google's design system and the standard look of Flutter widgets. Cupertino widgets look like iPhone apps. In the Library, click **Show packages** to find them. |
 | Overflow | Content that doesn't fit the space it's given. Text that's too long follows its **Overflow** setting, for example `ellipsis` to end it with "…". Content that's too tall for the screen needs a [Scroll View](./wrappers.md#scrollview). |
 | Padding and margin | Padding is empty space inside a widget's edge, around its content. Margin is space outside the edge, between the widget and its neighbors. See [Wrappers](./wrappers.md#padding). |
 | Responsive | A layout that adapts to the screen it's on, from a small phone to a wide desktop window. See [Design for every screen size](../design/responsive.md). |
-| Route | The path that opens a screen, such as `/home`. The **Router** panel lists your routes. See [Navigate between screens](../logic/navigation.md). |
+| Route | The path that opens a screen, such as `/home`. The **Router** editor lists your routes. See [Navigate between screens](../logic/navigation.md). |
 | Row, Column and Stack | The three ways a group arranges widgets: side by side (Row), one below the other (Column), or layered on top of each other (Stack), where you place each one freely. See [Lay out widgets](../design/layout.md#pick-the-right-arrangement). |
 | Safe area | The part of the screen that notches, rounded corners and system bars don't cover. See [Wrappers](./wrappers.md#safe-area). |
 | SVG, Lottie and Rive | SVG is an image format that stays sharp at any size, good for icons and logos. Lottie and Rive are animation formats. Nowa has a widget for each. See [Images, video, animations and web content](./widgets/media.md). |
@@ -124,7 +125,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Edge Function | A small program that runs on Supabase's servers instead of in your app, for work that needs a secret key, such as taking payments. |
 | Endpoint, method and base URL | An endpoint is one address of an API, such as `/products`. The method says what a request does: **GET** reads, **POST** sends something new, **PUT** and **PATCH** change something and **DELETE** removes it. The base URL is the start all the addresses share, such as `https://api.example.com`. See [Connect a REST API](../integrations/rest-api/index.md). |
 | Entitlement and offering | RevenueCat words. An entitlement is what a purchase unlocks, such as `premium` access. An offering is the set of products your paywall shows. See [In-app purchases with RevenueCat](../integrations/revenuecat.md). |
-| Firebase | Google's backend service, which Nowa uses for sign-in, the Cloud Firestore database and push notifications. Connect it from **Settings** → **Integrations** → **Firebase**. See [Connect Firebase](../integrations/firebase/connect.md). |
+| Firebase | Google's backend service, which Nowa uses for sign-in, the Cloud Firestore database and push notifications. Connect it from **Project settings** → **Integrations** → **Firebase**. See [Connect Firebase](../integrations/firebase/connect.md). |
 | In-app purchase and subscription | An in-app purchase is something people buy inside your app. A subscription charges again on a schedule, such as every month, until it's cancelled. See [Connect data and services](../integrations/index.md#stripe-or-revenuecat). |
 | MCP | Model Context Protocol, an open standard for connecting AI tools to other apps and services. Nowa's connectors and **Connect External Agent** use it. See [Connect Figma and Supabase to Nowa AI](../ai/connectors.md). |
 | Migration | A saved change to your database's structure, such as a new table, kept in order so the same changes can be applied again elsewhere. See [Manage your Supabase backend](../integrations/supabase/backend.md). |
@@ -139,7 +140,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | SDK | A software development kit: the tools for building for one platform or service. The Flutter SDK is what the desktop app uses to build your app on your computer. See [Install the desktop app](../get-started/desktop-app.md#setting-up-flutter-sdk). |
 | SQL | The language for asking questions of databases, such as Supabase's. You don't need to write it: with the Supabase connector, Nowa AI works with your database for you. |
 | Storage bucket | A container for files in Supabase Storage, such as profile pictures. Policies decide who may upload and read them. See [Store files in Supabase](../integrations/supabase/storage.md). |
-| Supabase | A backend service with a database made of tables and rows, a bit like spreadsheets, plus sign-in and file storage. Connect it from the **Supabase** panel. See [Connect Supabase](../integrations/supabase/connect.md). |
+| Supabase | A backend service with a database made of tables and rows, a bit like spreadsheets, plus sign-in and file storage. Connect it from the **Supabase** tab of the **Data** panel. See [Connect Supabase](../integrations/supabase/connect.md). |
 | Webhook | An automatic message one service sends another when something happens, such as Stripe telling your backend that a payment went through. See [Accept payments with Stripe](../integrations/stripe.md). |
 
 ## Testing and publishing
@@ -155,8 +156,8 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Domain and DNS records | A domain is a web address you own, such as `myshop.com`. DNS records are settings at your domain provider that point that address at your app. See [Publish to the web](../publish/web.md). |
 | Emulator and simulator | A virtual phone in a window on your computer, for testing without a real phone: an emulator for Android, the iOS Simulator for iPhone (on a Mac). See [Run on a device or emulator](../test/devices.md). |
 | Google Play Console | Google's website for publishing Android apps: you upload your app bundle there and fill in its store listing. See [Publish to Google Play](../publish/android.md). |
-| Hot reload and hot restart | Two ways to put your latest changes into an app that's running. **Hot Reload** updates it in place, so you stay where you are. **Hot Restart** starts it again from the beginning. In Nowa, the button reads **Hot Reload** in local projects and **Hot Restart** in cloud projects. See [Run your app](../test/run.md). |
-| SHA-1 and SHA-256 fingerprints | Short codes that identify your Android signing key. Services such as Google sign-in ask for them. Nowa shows them on the **Signing Key** card, on the **Android** tab of **Settings** → **Deployment**, once a key is saved. See [Publish to Google Play](../publish/android.md). |
+| Hot reload and hot restart | Two ways to put your latest changes into an app that's running. **Hot Reload** updates it in place, so you stay where you are. **Hot Restart** starts it again from the beginning. In the **Embedded preview**, the button is **Hot reload** in local projects and **Hot restart** in cloud projects. A run on a device has both. See [Run your app](../test/run.md). |
+| SHA-1 and SHA-256 fingerprints | Short codes that identify your Android signing key. Services such as Google sign-in ask for them. Nowa shows them on the **Signing Key** card, on the **Android** tab of **Project settings** → **Deployment**, once a key is saved. See [Publish to Google Play](../publish/android.md). |
 | Signing key | The digital key that proves an Android app comes from you, kept in a keystore file. Google Play needs your releases signed with it, so keep a copy somewhere safe. Nowa can generate one for you. See [Publish to Google Play](../publish/android.md). |
 | TestFlight | Apple's way to let testers install your iPhone app before it's on the App Store. See [Publish to the App Store](../publish/ios.md). |
 
@@ -182,13 +183,16 @@ If you followed older tutorials, these names changed:
 | New Session | **New chat** (the **+** at the top of the AI panel). The mobile app still says **New Session**. |
 | Chat History in the ⋮ menu | The **Chat history** icon (the clock) at the top of the AI panel |
 | Replay checkpoint | **Reapply Checkpoint** |
-| Instant preview, Play mode | Instant Play (**Play**) |
+| Instant preview, Play mode, Instant Play on the board | **Play**. **Instant play** is the **Run on** target that plays your whole app |
 | Instant Preview Share | **Share preview**, a link and QR code |
 | New Cloud Project | **New project** on the dashboard, or **What do you want to build?** |
-| Assets panel | The **Assets** chip in the **Library** |
+| Assets panel | The **Assets** group in the **Library** |
 | Widgets panel | The **Library**, with **Page** and **Component** tiles now shown as rows |
 | Open widget picker (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>P</kbd>) | **Add a widget**: <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>, which opens the Library. <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>P</kbd> runs your app. |
 | Board chip | The **Boards** chip, with a **Search boards** field |
+| Settings gear in the top bar | The account menu (your avatar at the bottom of the left side bar) → **Project settings** |
+| Api, Firestore and Supabase panels | The **Api**, **Firestore** and **Supabase** tabs of the **Data** panel |
+| **Built-in** in the Library, Settings → **Packages** | **Show packages** in the **Library** |
 | Move Up, Move Down, Move To Top, Move To Bottom | **Move Up** is now **Send backward**, **Move Down** is **Bring forward**, **Move To Top** is **Send to back** and **Move To Bottom** is **Bring to front** |
 | Fractional Sized Box, Clip Radius, Default text style (wrappers) | **Fractionally Sized Box**, **Clip radius**, **Default Text Style** |
 

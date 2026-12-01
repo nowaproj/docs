@@ -26,7 +26,7 @@ Google's [Manage OAuth Clients](https://support.google.com/cloud/answer/6158849)
 
 ## Add your client IDs in Nowa {#add-your-client-ids}
 
-1. Click the gear in the top bar (**Settings**) or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Google Sign-In**.
+1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Google Sign-In**.
 2. Turn on **Enabled**. Nowa adds what your app needs for Google sign-in.
 3. Under **Configuration**, paste your **iOS Client ID** and **Web Client ID**. Both look like `xxxxx.apps.googleusercontent.com`. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark confirms the save.
 
@@ -34,8 +34,6 @@ Google's [Manage OAuth Clients](https://support.google.com/cloud/answer/6158849)
 |---|---|
 | **iOS Client ID** | Lets Google's sign-in screen open from your iPhone and iPad app and come back to it. Needed for Google sign-in without Firebase. |
 | **Web Client ID** | Lets your backend, such as Supabase, check who signed in. Its help text says it's also used as the server client ID on Android. It shows on the **Constants** page too. Nowa only stores it: the sign-in flow you build with Nowa AI uses it. |
-
-Also using a **URL Scheme** for [deep links](./deep-links.md)? Both settings add a link entry to your iPhone app, so read [Use deep links with Google Sign-In](./deep-links.md#with-google-sign-in) before you test on iOS.
 
 ## Build the sign-in flow
 
@@ -49,7 +47,7 @@ In **Agent** mode, try: "Add a Continue with Google button to the Login screen t
 
 If your project is connected to Firebase and Nowa has saved a Google client ID from it, this page shows **Managed by Firebase** ("Google Sign-In is configured through Firebase Authentication. To modify settings, go to Firebase settings.") and an **Open Firebase Settings** button. The **Enabled** switch and the fields are hidden. Change the setup in the Firebase settings instead.
 
-Nowa saves that client ID when it sets Firebase up for your project and your Firebase project has Google sign-in turned on, for example when you connect Firebase or add the **Google** provider in Firebase Authentication. Firebase's Google sign-in adds the same link entry to your iPhone app, so if you also use a **URL Scheme**, read [Use deep links with Google Sign-In](./deep-links.md#with-google-sign-in) too.
+Nowa saves that client ID when it sets Firebase up for your project and your Firebase project has Google sign-in turned on, for example when you connect Firebase or add the **Google** provider in Firebase Authentication.
 
 ## Turn Google Sign-In off
 

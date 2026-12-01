@@ -29,25 +29,23 @@ To copy the IDs later: the **App ID** is in **Apps** → **View all apps**, and 
 
 ## Turn on AdMob
 
-1. Click the gear in the top bar (**Settings**) or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **AdMob**.
+1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **AdMob**.
 2. Turn on **Enabled**. Nowa sets AdMob up in your app and starts it each time your app opens.
-3. Under **Configuration**, paste your **Android App ID** and **iOS App ID**. Both look like `ca-app-pub-xxxxxxxxxxxxxxxx~xxxxxxxxxx`. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. An ID that doesn't start with `ca-app-pub-` is refused.
+3. Under **Configuration**, paste the App ID of each platform you publish to: **Android App ID**, **iOS App ID** or both. They look like `ca-app-pub-xxxxxxxxxxxxxxxx~xxxxxxxxxx`. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. An ID that doesn't start with `ca-app-pub-` is refused.
 
-Add an App ID for both platforms. With only one, your app doesn't work on the other platform (Nowa warns about this on the page). Nowa puts each ID where its platform needs it.
-
-![The AdMob page in Settings with its description and the note about adding keys for both platforms. The Enabled switch (on) and, under Configuration, the Android App ID and iOS App ID fields showing the ca-app-pub placeholder are highlighted.](/img/docs/integrations/integrations-admob-1.png)
+Your app doesn't run on a platform whose App ID is empty, so an Android-only app can leave **iOS App ID** empty, and the other way round. With neither ID set, **Problems** lists `"Android App ID" or "iOS App ID" is required by AdMob but not set.` Click **Fix** to open the **AdMob** page. Nowa puts each ID where its platform needs it.
 
 ## Add a banner
 
 A banner is a small ad strip that stays on the screen, usually at the top or bottom.
 
 1. Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd> or click the **Widget** tool to open the [Library](../design/library.md), search for **Admob Banner**, check the highlighted result and press <kbd>Enter</kbd>. If AdMob isn't turned on yet, Nowa shows **Add Missing Dependencies**. Click **Add**.
-2. Place the banner on a screen, usually at the top or bottom. It lands at 300 × 50. In an Android or iOS app it loads Google's standard banner, which is 320 × 50, so you may want to set **W** to 320 in **Layout**.
+2. Place the banner on a screen, usually at the top or bottom. It lands at 320 × 50, the size of Google's standard banner.
 3. In **Details**, fill in **Android Unit ID** and **Ios Unit ID** with your banner ad unit IDs. In **Details** and the [Outline](../design/outline.md), the banner shows up under the name `NowaAdBannerWidget`.
 
 **Show Test Ads** is on by default. While it's on, the banner shows Google's test ads instead of your own ad units. That matters: Google warns that clicking too many real ads while you test can get your account flagged for invalid activity. Turn it off before you publish.
 
-If **Details** shows "No API Keys" with an **AdMob setup** button, click the button to open the **AdMob** page and add the missing App ID. The same goes for a button named **AdMob Android setup** or **AdMob IOS setup** that replaces a unit ID field.
+If **Details** shows "No API Keys" with an **AdMob setup** button, click the button to open the **AdMob** page and add your App ID. A button named **AdMob Android setup** or **AdMob IOS setup** in place of a unit ID field means that platform has no App ID yet: add one if you publish there, or leave it if you don't.
 
 ![An Admob Banner selected near the top of the home screen, drawn on the board as a red box reading This is an editor preview for Admob. Details, headed NowaAdBannerWidget, shows its Layout and, highlighted, the Android Unit ID and Ios Unit ID fields (both null) and the Show Test Ads switch, on.](/img/docs/integrations/integrations-admob-2.png)
 
@@ -80,7 +78,7 @@ In **Agent** mode, try: "Show an AdMob full-screen ad every time the user finish
 ## Before and after you publish {#before-you-publish}
 
 - Turn **Show Test Ads** off on every banner and in every `loadAndShowInterstitialAd` step, and enter your real unit IDs.
-- Check that both App IDs are set.
+- Check that every platform you publish to has its App ID.
 - Once your app is in a store, link it to its store listing in AdMob. Until AdMob reviews and approves the app, it gets only limited ads.
 - Add an `app-ads.txt` file to the developer website shown in your store listing, so AdMob can confirm the app is yours. Google explains how in [Set up an app-ads.txt file](https://support.google.com/admob/answer/9363762).
 

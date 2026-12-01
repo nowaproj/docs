@@ -1,8 +1,8 @@
 ---
 title: Use Cloud Firestore
-description: Create your Firestore database, add collections and queries (with Nowa AI in Nowa 3.13), test queries against your data and show the results in your app.
+description: Create your Firestore database, add collections and queries in the Data panel, test queries against your data and show the results in your app.
 sidebar_label: Cloud Firestore
-keywords: [Firestore, Cloud Firestore, Firebase database, create database, test mode, production mode, security rules, collections, sub collections, documents, queries, query builder, where, orderBy, snapshots, stream, count, Data Builder, NoSQL, Add Main Collection, Add New Query, FirestoreService, collections.dart, queries.dart]
+keywords: [Firestore, Cloud Firestore, Firebase database, create database, test mode, production mode, security rules, collections, sub collections, documents, queries, query builder, where, orderBy, snapshots, stream, count, Data Builder, NoSQL, Data panel, Firestore tab, New collection, New query, sub-collection, FirestoreService, collections.dart, queries.dart]
 ---
 
 Cloud Firestore is Firebase's database. It's where your app keeps things like orders, messages or user profiles, so everyone who uses your app sees the same, up-to-date data. In Nowa you describe what your data looks like, build queries that fetch it, test them against your real database and show the results on your screens.
@@ -14,7 +14,6 @@ Firestore keeps data as **documents** grouped into **collections**. A shop app m
 - A project connected to Firebase. See [Connect Firebase](connect.md).
 - A Cloud Firestore database in your Firebase project. Nowa doesn't create it, but it's quick: see [Create your Firestore database](#create-your-firestore-database).
 - If you use the Windows desktop app, you can't test queries inside Nowa. See [Firebase on Windows](../../troubleshooting/known-issues.md#firebase-on-windows).
-- In Nowa 3.13, the designer has no button for adding a collection or a query. Read [Add collections and queries in Nowa 3.13](#add-collections-and-queries) first.
 
 ## Create your Firestore database
 
@@ -31,33 +30,22 @@ You create the database once, in the Firebase console.
 
 Rules (Firestore Security Rules) decide who can read and change your data. You edit them in the console under **Databases & Storage** → **Firestore** → **Rules**. Before you share your app, change them so that people can only reach the data they should, for example so each signed-in user can only see their own orders. Firebase's [Get started with Security Rules](https://firebase.google.com/docs/firestore/security/get-started) has ready-made examples, and its [quickstart](https://firebase.google.com/docs/firestore/quickstart#create) has these setup steps.
 
-## Add collections and queries in Nowa 3.13 {#add-collections-and-queries}
+## Add collections and queries {#add-collections-and-queries}
 
-Nowa 3.13 has no button in the designer for adding a collection or a query. **Add Main Collection** and **Add New Query** used to open from the **Files** panel, but **Files** now shows only in [code mode](../../code/code-mode.md), where a click opens a file as plain code.
+Your collections and queries live in the **Firestore** tab of the **Data** panel, the database icon in the left side bar.
 
-The easiest way today is to ask Nowa AI:
+1. Open the **Data** panel and click the **Firestore** tab. It lists your **Collections** and **Queries**, with a search field on top.
+2. Click **+** (**Add**) and choose **New collection** or **New query**. In a project that has none yet, you can also click **Add collection**.
+3. Type a name, such as `orders` or `pendingOrders`, and click **Add** (for a collection) or **Create** (for a query).
+4. Click a collection or a query in the list to open it in its editor, described below.
 
-1. In the **AI Assistant** panel (the **Assistant** icon at the top of the left sidebar), choose **Agent** mode.
-2. Describe the collection and the query you need, in your own words. For example: "Add a Firestore collection called orders with the fields customerName (text), total (decimal number) and status (text), and a query in FirestoreService that lists the orders whose status is pending and keeps updating."
-3. When the AI is done, open **Settings** → **Integrations** → **Firebase** and click **Refresh/Update apps and config files**, so Nowa's lists pick up what it added.
-4. Check the result. **Problems** should show no errors, and your query should appear in **Select Firestore Query** when you [show it in your app](#use-a-query-in-your-app). Click **Play** or run your app to see your real documents.
-
-If **Problems** shows "The function 'add' isn't defined." (or 'doc'), ask the AI to fix it, for example: "Rewrite the Firestore function that has this error without withConverter, so the error goes away." You don't need to know what `withConverter` is: leaving it out is the known 3.13 workaround for queries that add, change or delete documents.
-
-Here's what else works today:
-
-- Collections and queries that are already in your project keep working in your running app.
-- They also work in a [Data Builder](#use-a-query-in-your-app) and in Circuit, but each time you open the project, click **Refresh/Update apps and config files** in **Settings** → **Integrations** → **Firebase** first. Until you do, **Select Firestore Query** is empty. If the page shows **Continue with Google** instead, sign in, then click it again.
-- The editors still open, but you can't pick an item in them. Open `FirestoreService` (your queries) or one of your collections from the [Library](../../design/library.md), with **Filter** set to **Everything**, and the **Queries** or **Collections** editor opens. It says "select a query from the outline panel to open it" or "select a collection from the outline panel to open it", but there's no outline panel for it.
-- If you work in code yourself, you can edit your collections and queries in code mode, then click **Refresh/Update apps and config files** so Nowa's lists match your code. See [What Nowa adds to your code](../../code/generated-code.md#firebase).
-
-The sections below describe the collection and query editors and the query test. In Nowa 3.13 you can't open an item in them from the designer, but they show what your collections and queries are made of.
+To put a collection inside another one, such as each order's `items`, hover the parent and click its **+** (**Add sub-collection**). To delete a collection or query, right-click it and choose **Remove**. If the tab says "Firebase isn't connected", click **Open Firebase settings** and [connect Firebase](connect.md) first. If it says "Couldn't load Firestore", click the same button, then **Refresh/Update apps and config files**.
 
 ## Define your collections
 
 A collection is a list of documents, such as `orders`. In Nowa, each collection is a [data model](../../logic/models.md): a description of the fields one document has, such as an order's customer name and total. Your queries use it to turn documents into data your screens can show. It describes the structure only. A collection appears in Firestore when you add its first document.
 
-When a collection is selected, the **Collections** editor shows its field list, with a details panel on the right:
+Click a collection in the **Firestore** tab to open the **Collections** editor. It shows the collection's field list, with a details panel on the right:
 
 1. Click **+ Field**. A new field named `var1` appears as text (**String**), with its name selected. Type the field's name.
 2. Click the field's type to pick another one, such as whole number (**int**), decimal number (**double**) or yes/no (**bool**).
@@ -67,10 +55,10 @@ Double-click a field name to rename it later. The name you give a collection is 
 
 ## Build a query
 
-Each query is a function of `FirestoreService`, the list of your queries that Nowa keeps for you. When a query is selected, the **Queries** editor lets you build it one step at a time, a bit like a sentence: "from orders, where status is pending, sorted by date, keep listening".
+Each query is a function of `FirestoreService`, the list of your queries that Nowa keeps for you. Click a query in the **Firestore** tab to open the **Queries** editor, where you build it one step at a time, a bit like a sentence: "from orders, where status is pending, sorted by date, keep listening".
 
 1. Under **Query**, the builder starts with `FirebaseFirestore.instance`, which stands for your database.
-2. Open **Select Collection** and pick a collection. It reads "No Collections" until you define one, or until you click **Refresh/Update apps and config files** after opening the project.
+2. Open **Select Collection** and pick a collection. It reads "No Collections" until you define one.
 3. Open the dropdown that appears and pick the next step. Fill in its arguments: **Select Field**, **Select Operator** and **Select Value**.
 4. Keep adding steps until the query ends in a step that reads or writes data. Click the backspace icon at the top right of the builder to remove the last step.
 5. Check the icon at the lower right of the builder. A check mark (tooltip: "Query is Future or Stream, you can run it") means you can test the query. A warning icon (tooltip: "Query not Future or Stream, so you can't run it") means it isn't ready yet.
@@ -87,9 +75,9 @@ Each query is a function of `FirestoreService`, the list of your queries that No
 | `set` | Creates or replaces the document at that ID. | Nothing |
 | `delete` | Deletes the document. | Nothing |
 
-After the collection you can pick `add`, `doc`, `get`, `where`, `orderBy`, `count` or `snapshots`. In Nowa 3.13, `add` and `doc` can't be built yet: the step shows as **func** and **Problems** reports an error such as "The function 'add' isn't defined." So `set` and `delete` can't be built either. Ask Nowa AI for these instead, as [Add collections and queries in Nowa 3.13](#add-collections-and-queries) shows.
+After the collection you can pick `add`, `doc`, `get`, `where`, `orderBy`, `count` or `snapshots`.
 
-To make a query reusable, open a value dropdown and choose **Create New Param**. A parameter is an input you fill in each time you use the query, such as the lowest price to show. It appears in the **Params** list on the right. Nowa names it `addedParam` and gives it the field's type. Double-click it in **Params** to rename it. If the builder then looks empty, select the query again: your steps are still there. **Enter Value** types a fixed value instead.
+To make a query reusable, open a value dropdown and choose **Create New Param**. A parameter is an input you fill in each time you use the query, such as the lowest price to show. It appears in the **Params** list on the right. Nowa names it `addedParam` and gives it the field's type. Double-click it in **Params** to rename it. **Enter Value** types a fixed value instead.
 
 The builder has no `update` or `limit` step.
 
@@ -97,7 +85,7 @@ The builder has no `update` or `limit` step.
 
 The **Test** section sits below the builder in the **Queries** editor. It runs your query against your real database, so you can check the results before you build a screen around them.
 
-1. In **Test**, set a value for each parameter under **Parameters**. Each one is labeled from its name, such as **Min Price** for `minPrice`. Parameters you leave alone use their defaults. For a `double` parameter, type a value with a fraction, such as `50.5`: in Nowa 3.13 a whole number such as `50` is dropped and the test runs with the default.
+1. In **Test**, set a value for each parameter under **Parameters**. Each one is labeled from its name, such as **Min Price** for `minPrice`. Parameters you leave alone use their defaults. For a `double` parameter, type a value with a fraction, such as `50.5`: a whole number such as `50` is dropped and the test runs with the default.
 2. Click **Run Test**. The documents it finds show up under **Preview**.
 3. For a stream, the button becomes **Restart** and the preview updates as the data changes.
 
@@ -119,12 +107,12 @@ On the Windows desktop app, a message covers the **Test** section: "Testing Fire
 
 1. Select the widget, click **Add Wrapper** and choose **Data Builder**.
 2. In **Details**, set **Source** to **Firestore**.
-3. Next to **Query**, click the button and pick your query in **Select Firestore Query**. Fill in its parameters below, if it has any. If the list is empty after you reopen the project, click **Refresh/Update apps and config files** in **Settings** → **Integrations** → **Firebase**.
+3. Next to **Query**, click the button and pick your query in **Select Firestore Query**. Fill in its parameters below, if it has any.
 4. Inside the Data Builder, `data` holds the result. For a list, `data.docs` has one entry per document, and each entry's `data()` holds your fields, such as `name` and `price`. To fill a **List View**, follow [Show a list](../show-data.md#show-a-list) and connect **List** to `data.docs`.
 
 On the board, Nowa doesn't call Firestore. A list shows three placeholder documents built from your collection's fields, and text reads like `[title]`, so you can design the layout before real data arrives. Click **Play** on the screen, or run the app, to see your real documents. In the Windows desktop app, click **Run** instead: the **Embedded preview** runs the web version of your app. Or run it on an Android emulator or a phone.
 
-**Run it from an event.** To save an order when someone taps **Place order**, for example, use Circuit. [Add a node](../../logic/circuit.md#add-a-node) from the **FIREBASE** category and pick your query. If your queries are missing there, refresh the same way. Set its parameters. A query that ends in `get`, `add`, `set` or `delete` returns a Future, so use **Future Options** for what happens next. For `add` and `set`, pass a model object: the document's fields, filled in.
+**Run it from an event.** To save an order when someone taps **Place order**, for example, use Circuit. [Add a node](../../logic/circuit.md#add-a-node) from the **FIREBASE** category and pick your query. Set its parameters. A query that ends in `get`, `add`, `set` or `delete` returns a Future, so use **Future Options** for what happens next. For `add` and `set`, pass a model object: the document's fields, filled in.
 
 :::tip
 Prefer to describe it? Ask Nowa AI in **Agent** mode, for example: "Show the documents from my orders query in a list on the Orders screen." Check it with **Play**.

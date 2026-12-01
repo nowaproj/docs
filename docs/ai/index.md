@@ -15,7 +15,7 @@ The **AI Assistant** panel is already open on the left when you open a project. 
 
 The panel has three parts:
 
-- **Header**: the **Chat history** icon (the clock) on the left opens your past sessions and shows a dot while other chats run. Next to it is **AI Assistant**, or the name Nowa AI gives your session once it gets going (a session is one conversation). **+** (**New chat**) starts a new session, even while Nowa AI is busy. **⋮** (**Options**) opens **Custom Instructions**, plus **Connect External Agent** in the desktop app if your account has access.
+- **Header**: the **Chat history** icon (the clock) on the left opens your past sessions and shows a dot while other chats run. Next to it is **AI Assistant**, or the name Nowa AI gives your session once it gets going (a session is one conversation). **+** (**New chat**) starts a new session, even while Nowa AI is busy. **⋮** (**Options**) opens **Custom Instructions**, plus **Connect External Agent** if your plan includes it.
 - **Conversation**: your messages, Nowa AI's replies, and a line for each step it takes.
 - **Chat field**: where you type. Under it are the mode chip (it shows the mode and the thinking level, like **Agent · Thinking**), **+** (**Add context**), the Supabase and Figma connector icons, and **Send**.
 
@@ -41,13 +41,14 @@ Ask in plain language, the way you'd explain it to a teammate. Nowa AI decides w
 
 | Area | What it does |
 |---|---|
-| Understand your project | Reads your screens, components and logic to find what to change. For broad questions, it looks at several parts of the project at once. |
+| Understand your project | Reads your screens, components and logic to find what to change. For broad questions, it looks at several parts of the project at once. When it needs something newer than what it knows, such as a package's latest docs, it searches the web. |
 | Build the app | Creates and changes screens, components, data models (the shape of your data, such as a recipe with a title and a photo) and functions (the steps behind a button or a screen). New screens are placed on your board when a board is open. |
 | Change what you selected | Edits exactly the widget you selected on the board. |
-| Edit project files | Changes other files in your project when a feature needs it, such as your app's iOS and Android setup, and creates new ones. |
-| Check its work | Reads the problems Nowa finds, runs a full code check, and reads the logs of your running app. Run the app first, so there are logs to read. |
-| Packages | Adds or removes packages: ready-made add-ons from pub.dev, such as charts or maps. Adding one needs the **load packages** experimental setting, which is on in new projects. See [Add packages](../code/packages.md). |
-| APIs | Connects your app to an online service. Paste the example request from the service's docs (a cURL command), and it sets up the request, tests it and creates data models for the answer, so your screens can show it. |
+| Edit project files | Changes other files in your project when a feature needs it, such as your app's iOS and Android setup, and creates new ones. It also moves and renames files and folders, and keeps everything that uses them working. |
+| Check its work | Reads the problems Nowa finds, runs a full code check, checks how the screens it built look at phone and tablet sizes, and reads the logs of your running app and of a failed cloud build or web publish. Run the app first, so there are logs to read. |
+| Packages | Adds or removes packages: ready-made add-ons from pub.dev, such as charts or maps. See [Add packages](../code/packages.md). |
+| APIs | Connects your app to an online service. It can look up the service's docs, sends the real request to see what comes back, then writes the code and creates data models for the answer, so your screens can show it. Pasting the example request from the docs (a cURL command) still helps. |
+| Git | In **Agent** mode, commits your changes, shows your history and what changed, switches and merges branches, and reverts a commit, when you ask. Discarding changes, deleting branches, pushing and pulling stay with you, in the **Git** panel. See [Use Git](../code/git.md). |
 | Fonts and images | Downloads a Google Fonts family into your project. Saves an image you attached to your project's images, so your app can use it. |
 | Backend and design files | With a connector turned on, builds your Supabase backend or brings in images, icons, colors and text styles from Figma. See [Connect Figma and Supabase to Nowa AI](connectors.md). |
 | Stay organized | Asks you questions, keeps a **Tasks** list on long requests, writes a plan in Plan mode and suggests next steps. |
@@ -84,14 +85,14 @@ Nowa AI and your own hands work on the same app, so mix them freely.
 You'll also meet Nowa AI outside the panel, usually right where you need a hand.
 
 - **Dashboard**: describe an app in **What do you want to build?** and click **Build it**. Nowa creates the project and starts the AI for you. See [Build your first app](../get-started/first-app.md).
-- **Errors**: **Fix with AI** appears when the embedded preview can't start or a web deployment fails, and **Explain with AI** appears on a failed build step. Each sends the error log to the chat, so you don't have to copy it yourself. See [Run your app](../test/run.md) and [Build history and logs](../publish/builds.md).
+- **Errors**: **Fix with AI** appears when the embedded preview can't start or a web deployment fails, and **Explain with AI** appears on a failed build step. Each hands the problem to the chat, so you don't have to copy anything yourself: the error log, or for a failed build, the build itself, whose whole log Nowa AI then reads. See [Run your app](../test/run.md) and [Build history and logs](../publish/builds.md).
 - **Supabase backend setup**: when a template's backend is ready, **Connect app with AI** opens the **AI Assistant** panel, turns on the Supabase connector and sends a ready-made prompt. If setup stopped, the button is **Fix with AI**. See [Manage your Supabase backend](../integrations/supabase/backend.md).
 - **Your phone**: the mobile layout has its own AI chat. See [Use Nowa on your phone](../get-started/mobile.md).
 - **Your own agent**: Claude Code, Claude Desktop and Cursor can build in Nowa too. See [Connect your own AI agent](external-agent.md).
 
 ## Usage and credits
 
-Nowa AI runs on your plan's AI credits. When you start to run low, a **% used** indicator appears under the panel header, so it doesn't catch you by surprise. After a request finishes, the session's token counts appear there too (tokens are the small pieces of text Nowa AI reads and writes), next to a **Session Details** info icon. Its popup shows what the session used, and **Global Usage** opens your account's usage page. If you run out, the chat tells you and offers ways to continue.
+Nowa AI runs on your plan's AI credits. When you start to run low, a **% used** indicator appears just above the chat field, so it doesn't catch you by surprise. After a request finishes, an info icon in the panel header shows the session's token counts when you point at it (tokens are the small pieces of text Nowa AI reads and writes). Click it for **Details**: what the session used, and **Global Usage**, which opens your account's usage page. If you run out, the chat tells you and offers ways to continue.
 
 For plans, extra credits and billing, see [Plans, billing and AI usage](../account/plans-and-usage.md). To see which features depend on your plan, see [What your plan includes](../account/plans-and-usage.md#what-your-plan-includes). For what each plan includes and costs, see [nowa.dev/pricing](https://nowa.dev/pricing).
 

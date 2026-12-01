@@ -11,9 +11,9 @@ keywords: [Data Builder, data builder wrapper, show data, display data, list fro
 
 You need something to load. Create one of these first:
 
-- a request from the **Api** panel ([Connect a REST API](./rest-api/index.md)),
-- a function from the **Supabase** panel ([Read and write Supabase data](./supabase/database.md)),
-- a query from [Cloud Firestore](./firebase/firestore.md).
+- a request from the **Api** tab of the **Data** panel ([Connect a REST API](./rest-api/index.md)),
+- a function from the **Supabase** tab ([Read and write Supabase data](./supabase/database.md)),
+- a query from the **Firestore** tab ([Cloud Firestore](./firebase/firestore.md)).
 
 A source has to give back a value that arrives a moment later (a Future) or a feed that keeps updating (a Stream). Requests do. A Firestore query does once it ends with a step that reads the data, such as `get` or `snapshots`.
 
@@ -28,7 +28,7 @@ A source has to give back a value that arrives a moment later (a Future) or a fe
 | Source | Row label | What the list shows |
 |---|---|---|
 | **API Request** | **API** | The requests in all your collections. |
-| **Supabase** | **Query** | The functions in your Supabase panel. |
+| **Supabase** | **Query** | The functions in your **Supabase** tab. |
 | **Firestore** | **Query** | Your Firestore queries. |
 
 ![The Details panel for the List View, scrolled to its Data Builder section, next to the board: the Source row (API Request) and the API row (getTodos) are highlighted, with Loading Widget and Error Builder below. The HomePage screen on the board shows the connected list with three items that show the placeholder text title in brackets.](/img/docs/integrations/integrations-show-data-1.png)
@@ -69,7 +69,7 @@ A Stream source, such as a Firestore `snapshots` query or a Supabase stream, kee
 
 ## See it on the board and in Play
 
-On the board, a request that has a **Model** isn't called. Nowa shows placeholder values built from the model instead: text appears as `[title]`, a list shows three items, and images show a picture placeholder. That way you can design the layout before any real data arrives.
+On the board, Nowa never sends your API requests, so designing can't change your live data. A request with a **Model** shows placeholder values built from the model instead: text appears as `[title]`, a list shows three items, and images show a picture placeholder. That way you can design the layout before any real data arrives.
 
 Press **Play** on the screen to load real data, or **Run** the app. To load the data again, for example to see a new random picture, click **Stop**, then **Play** again. See [Play your app on the board](../test/instant-play.md) and [Run your app](../test/run.md).
 

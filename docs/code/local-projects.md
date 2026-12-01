@@ -2,7 +2,7 @@
 title: Work with local projects
 description: Keep your app in a normal Flutter folder on your computer, then create it, open it, link it to the cloud, find it again when it goes missing, or remove it safely.
 sidebar_label: Local projects
-keywords: [local project, local-only project, On this device, desktop app, Project Sync, Upload to cloud, Sync from Cloud, Sync from Local, Unlink Project, Project not found, Remove from list, delete project, import project, Flutter folder]
+keywords: [local project, local-only project, On this device, desktop app, Project Sync, Upload to cloud, Download to local, Sync from Cloud, Sync from Local, Unlink Project, Project not found, Remove from list, delete project, import project, Flutter folder]
 ---
 
 A local project is a normal Flutter project that lives in a folder on your computer. You build it in Nowa, and the same folder opens in VS Code, Git tools and anything else that works with Flutter. Your files stay in a folder you choose, not in your Nowa account, so they're always on your own disk.
@@ -12,7 +12,7 @@ A local project is a normal Flutter project that lives in a folder on your compu
 ## Before you start
 
 - Install the [Nowa desktop app](../get-started/desktop-app.md), for macOS, Windows or Linux. It's free on every plan.
-- Set up Flutter. Nowa needs the Flutter SDK (the toolkit that builds and runs Flutter apps) on your computer to create and run projects. If you see **Flutter SDK not found**, follow [Set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk).
+- Set up Flutter. Nowa needs the Flutter SDK (the toolkit that builds and runs Flutter apps), version 3.50.1 or newer, on your computer to create and run projects. If you see **Flutter SDK not found**, follow [Set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk). In an open project, the Nowa version in the status bar turns amber when your Flutter is missing or older: click it, then **Local setup**.
 - An internet connection. Your files stay on your computer, but local projects still need a connection: Nowa checks your account with its servers when you open the dashboard or a project.
 
 A local project differs from a cloud project in three ways:
@@ -28,7 +28,7 @@ For a side-by-side comparison, see [Cloud and local projects](../get-started/clo
 1. On the dashboard, click **New project**.
 2. Type a **Project name**. You can use letters, numbers, spaces, hyphens and underscores.
 3. Expand **Advanced** and click **Local-only project**. The card says "Stored only on this device. No Cloud Build or backups."
-4. Check the **Path**. It starts as your **Default Projects Path** from **Local Setup**, and it's empty if you haven't set one. Click **Browse** to pick a folder, or type its path.
+4. Check the **Path**. It starts as your **Default Projects Path** from **Local setup**, and it's empty if you haven't set one. Click **Browse** to pick a folder, or type its path.
 5. Click **Create project**. Nowa creates a Flutter project in a new folder inside that path, adds its starter app (routing, theme, a home page and a board), and opens it, ready for your first screen.
 
 The folder is named after your project's package name: your project name in lowercase, with underscores for spaces. A leading digit is spelled out, so `2048 Game` becomes `two_048_game`. The dashboard shows the name you typed. If Nowa says a folder with that name already exists, pick another name or path.
@@ -40,7 +40,7 @@ The folder is named after your project's package name: your project name in lowe
 1. In the workspace switcher on the dashboard, choose **Personal**. Local projects aren't shown inside a workspace.
 2. Scroll to **On this device**, tagged **LOCAL-ONLY**, and click a project.
 
-The ⋮ menu on a project offers **Open in safe mode**, **Upload to cloud...** (or **Sync...** once it's linked to a cloud copy), **Remove from list** and **Delete**. Choose carefully: [**Delete** erases the folder](#remove-from-list-or-delete).
+The ⋮ menu on a project offers **Open in safe mode**, **Upload to cloud...** (or **Sync...** once it's linked to a cloud copy), **Remove from list** and **Delete**. Choose carefully: for a project you created in Nowa, [**Delete** erases the folder](#remove-from-list-or-delete).
 
 Nowa remembers your local projects on this computer only. On another computer, add the folder again with **Import project**.
 
@@ -62,7 +62,7 @@ If you change both copies, [Git](git.md#move-work-between-a-cloud-and-a-local-pr
 
 To create the copy:
 
-1. Open the project, click **Settings** (the gear in the top bar) and choose **Project Sync**. From the dashboard, you can instead open the project's ⋮ menu and click **Upload to cloud...** for a local project or **Download to local...** for a cloud project, and **Sync...** once they're linked.
+1. Open the project, open the account menu (your avatar at the bottom of the left side bar), click **Project settings** (or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>) and choose **Project Sync**. From the dashboard, you can instead open the project's ⋮ menu and click **Upload to cloud...** for a local project or **Download to local...** for a cloud project, and **Sync...** once they're linked.
 2. For a local project, pick a place under **Select Workspace** and click **Clone to Cloud**. The first entry, **Cloud Projects**, means no workspace. For a cloud project, choose a folder in **Path** and click **Clone to Local**.
 3. Wait for the copy to finish. It opens when it's ready, and your original project stays as it was.
 
@@ -89,18 +89,16 @@ If you move, rename or delete a local project's folder, opening the project show
 
 ## Remove from list or Delete
 
-Both take a project off your list, but only one of them touches your files.
+Both take a project off your list. Only **Delete** can touch your files, and only for a project you created in Nowa.
 
 | | **Remove from list** | **Delete** |
 |---|---|---|
-| What happens | The project leaves your list. The folder and its files stay on disk. | The project leaves your list and its folder is erased from disk. |
-| Confirmation | None. It happens right away. | A confirmation dialog ("Are you sure you want to delete…?") that says "This action cannot be reversed." Click **Delete Project** to confirm. |
-| Getting it back | Add the folder again with **Import project**. | Not possible from Nowa. The folder isn't moved to the Trash or Recycle Bin. |
+| What happens | The project leaves your list. The folder and its files stay on disk. | A project you created in Nowa leaves your list and its folder is erased from disk. One you imported, opened or cloned only leaves your list. |
+| Confirmation | None. It happens right away. | When it erases the folder, the dialog names it ("This also deletes … from your disk. This action cannot be reversed."): click **Delete Project and Files**. Otherwise it asks **Remove "name" from Nowa?**, says "The files stay on disk." and you click **Remove**. |
+| Getting it back | Add the folder again with **Import project**. | An erased folder can't come back from Nowa: it isn't moved to the Trash or Recycle Bin. A removed project comes back with **Import project**. |
 
 :::warning
-**Delete** on a local project erases its folder and everything in it. Use **Remove from list** if you only want it off your list.
-
-The one exception is a project you imported from inside a larger Git repository, where the repository's root folder is above the project's folder. For that project, **Delete** asks **Remove "name" from Nowa?**, says "The files stay on disk." and, when you click **Remove**, only takes it off the list. A project whose own folder is the repository root is erased like any other. That includes a repository you cloned with **Clone from GitHub** and **Local-only**, and a monorepo whose workspace root is the repository root.
+Read the **Delete** confirmation before you click. If it says "This also deletes" followed by a folder, that folder and everything in it are erased for good. Use **Remove from list** if you only want the project off your list.
 :::
 
 Either action also drops the project's Project Sync link. A cloud copy isn't touched. For cloud projects, see [Create and manage projects](../account/projects.md).

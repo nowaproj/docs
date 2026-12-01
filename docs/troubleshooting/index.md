@@ -2,7 +2,7 @@
 title: Troubleshooting
 description: Fix an error in your app, or find the message or symptom you see in Nowa, learn why it appears, and follow the steps that fix it.
 sidebar_label: Overview
-keywords: [troubleshooting, error, my app shows an error, app error, error when I run, logs, Problems, Fix with AI, not working, stuck, help, fix, No Internet Connection, We'll Be Right Back, Maintenance in Progress, Version out of date, update, Preview Not Available, Project not found, Unable to load project, safe mode, This screen failed to render, Reload screen, could not be loaded, Web support is missing, Add web support, Nothing to run, Flutter SDK path is not set, No devices connected, Clone from GitHub, Time to level up]
+keywords: [troubleshooting, error, my app shows an error, app error, error when I run, logs, Problems, Fix with AI, not working, stuck, help, fix, No Internet Connection, We'll Be Right Back, Maintenance in Progress, Version out of date, update, Preview Not Available, Project not found, Project not loaded, Unable to load project, safe mode, This screen failed to render, Reload screen, could not be loaded, placeholder, Load from source, Web support is missing, Add web support, Nothing to run, Your app needs more memory, out of memory, Flutter SDK path is not set, Flutter update, No devices connected, Clone from GitHub, Time to level up]
 ---
 
 Something not working? Find the message or symptom you see below, and you'll find why it happens and how to fix it. Messages are quoted exactly as Nowa shows them, so you can search this page for the words on your screen (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>F</kbd>).
@@ -16,7 +16,7 @@ Start here when your app shows an error or doesn't do what you expect. Work thro
 1. Open **Problems**. Click the red error count in the status bar at the bottom of the editor, and the **Console** opens on **Problems**. A row with a **Fix** button has a one-click fix. See [Find and fix problems](../test/problems.md).
 2. Run the app and read the logs. Click **Run**, repeat what caused the error, then click the last log line in the status bar. The **Console** opens on **Logs**, where your running app prints its errors. See [Read the logs](../test/run.md#read-the-logs).
 3. Ask Nowa AI to fix it. If an error screen offers **Fix with AI**, click it to send Nowa AI the error log in the chat. Or switch to **Agent** mode and describe what happens, for example: "Why does the app show an error when I tap Sign in? Check the logs and fix it." The agent can read your app's logs once you have run the app.
-4. Check for a placeholder. If a widget on the board shows as a placeholder, Nowa couldn't read that part of your app. See [A widget shows as a placeholder](#a-widget-shows-as-a-placeholder-or-problems-says-could-not-be-loaded) and [What Nowa can show on the board](../code/limitations.md).
+4. Check for a placeholder. If a widget on the board shows as a placeholder, Nowa couldn't draw that part of your app. See [A widget shows as a placeholder](#a-widget-shows-as-a-placeholder-or-problems-says-could-not-be-loaded) and [What Nowa can show on the board](../code/limitations.md).
 
 If the preview itself won't open, see [The preview won't start](#the-preview-wont-start).
 
@@ -26,6 +26,7 @@ If the preview itself won't open, see [The preview won't start](#the-preview-won
 - **Nothing to run** with "Cannot find lib/main.dart, so there is no app to launch.": your app's main file is missing. Click **Fix** on "Main file is not found" in **Problems** to get a new one, then click **Run** again.
 - "Your app couldn't start because of a code error" or "The app preview failed to start": click **Fix with AI**, or fix the error yourself, then click **Retry**.
 - "The preview hit a problem on our side — your app is fine": click **Retry**, and if it keeps happening, **Report issue**.
+- "Your app needs more memory": the preview ran out of memory, but your app is fine. On a free plan, click **Upgrade** for a bigger preview, or **Retry**. Otherwise click **Retry**, and **Report issue** if it keeps happening.
 - "Your preview session timed out": click **Restart**.
 - "Your app is running" with an **Open in Browser** button, in the Linux desktop app: nothing is wrong. The in-app preview isn't available on Linux yet, so click **Open in Browser** to see your app. See [Choose where to run](../test/run.md#choose-where-to-run).
 
@@ -43,13 +44,12 @@ See [Big boards and errors](../design/boards.md#big-boards-and-errors).
 
 ## A widget shows as a placeholder, or Problems says "could not be loaded"
 
-Nowa draws your screens by reading your app's code. When it can't read a part, it keeps that part as it is or skips it, and tells you why.
+Nowa draws your screens by reading your app's code. When it can't read or run a part, it keeps that part as it is or skips it, and tells you why.
 
-1. Open **Problems** and look for `'<name>' could not be loaded: <reason>`. Or select the placeholder: **Details** shows **Kept as code** and the reason.
-2. Click **Run** to see the real app, which builds all of your code.
-3. To make the part editable on the board again, select it and ask Nowa AI in **Agent** mode: "Why does this widget show as a placeholder? Can you make it editable?"
+- **A widget of yours:** open **Problems** and look for `'<name>' could not be loaded: <reason>`. Or select the placeholder: **Details** shows **Kept as code** and the reason. To make it editable on the board again, select it and ask Nowa AI in **Agent** mode: "Why does this widget show as a placeholder? Can you make it editable?" See [See code Nowa couldn't read](../test/problems.md#see-code-nowa-couldnt-read).
+- **A widget from a package:** in the **Library**, click **Show packages**, right-click the package and choose **Load from source**, so the board draws its real widgets. See [Choose how the board shows a package](../code/packages.md#choose-how-the-board-shows-a-package).
 
-See [See code Nowa couldn't read](../test/problems.md#see-code-nowa-couldnt-read).
+Either way, click **Run** to see the real app, which builds all of your code.
 
 ## A package is missing or failed to load
 
@@ -57,7 +57,8 @@ Packages are ready-made add-ons your app uses, such as maps or sign-in. **Proble
 
 - `'<package>' is imported but is not in the pubspec.`: click **Fix**, and Nowa adds the package.
 - `'<package>' is a dev dependency, so Nowa does not load it. ...`: ask Nowa AI in **Agent** mode to move the package from dev dependencies to dependencies. If you edit code yourself, move it to `dependencies` in `pubspec.yaml`.
-- `'<package>' is installed but failed to load ...: <reason>`: read the reason and try another version under **Settings** → **Packages**.
+- `'<package>' is installed but failed to load, so nothing it defines is available: <reason>`: click **Fix** to load it again. If it still fails, read the reason and try another version: in the **Library**, click **Show packages**, right-click the package and choose **Change version**.
+- `<name> moved out of nowa_runtime. Update the project for Flutter 3.50.1 to use it.`: your project was made with an older Nowa. Click **Fix** to open the **Update for Flutter 3.50.1** card, then **Update**. See [Update for Flutter 3.50.1](../code/packages.md#flutter-update).
 
 See [Fix problems that have no button](../test/problems.md#fix-problems-that-have-no-button) and [Add packages](../code/packages.md).
 
@@ -83,9 +84,9 @@ Check the address, then click **Sign In** and use an account that has access to 
 
 If it's your project, see [Share your app](../test/share.md). **Public** makes the whole project public, so read the warning there first.
 
-## Unable to load project
+## Project not loaded {#unable-to-load-project}
 
-Nowa couldn't open the project. Click **Back to dashboard** and open it again. If it keeps failing, check that you're signed in with an account that can open it. Then send the message, which holds the project ID and the error Nowa got, to support with **?** → **Chat with support**, or email [team@nowa.dev](mailto:team@nowa.dev). That information helps the team find the cause quickly. See [Get help](../account/help.md).
+Nowa couldn't open the project, and the message starts with "Unable to load project:". Click **Back to dashboard** and open it again. If it keeps failing, check that you're signed in with an account that can open it. Then send the message, which holds the project ID and the error Nowa got, to support: on the dashboard, click the round **?** button, then **Chat with support**. Or email [team@nowa.dev](mailto:team@nowa.dev). That information helps the team find the cause quickly. See [Get help](../account/help.md).
 
 ## Project not found
 
@@ -108,12 +109,14 @@ See [Use the project menu](../account/projects.md#project-menu).
 
 ## Flutter SDK path is not set
 
-The preview and the code check of a local project need Flutter, Google's free toolkit that builds your app, and Nowa doesn't know where it is on your computer. The message reads "Exception: Flutter SDK path is not set. Please configure it in the settings." Set it up in **Local Setup**, where Nowa can also download Flutter for you. See [Set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk).
+The preview and the code check of a local project need Flutter, Google's free toolkit that builds your app. When Nowa finds none, in **Local setup** or on your computer, the preview says "Flutter SDK path is not set. Please configure it in the settings.", and the code check in **Problems** says the same after "Exception:". Open the account menu (your avatar at the bottom of the left sidebar) → **Account settings** → **Local setup**, where Nowa can also download Flutter for you. See [Set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk).
+
+If your Flutter is older than Nowa's, the version in the status bar turns amber, and clicking it shows "Older than Nowa's 3.50.1; local runs may fail". Click **Local setup** there to update Flutter.
 
 ## No devices in the Run on menu
 
-- **Web app:** the menu shows "iOS & Android devices" with "Download the desktop app", because the web app can't reach your devices. Click the row to get the desktop app, or use **Open on Mobile** for a cloud project on your phone.
-- **Desktop app:** "No devices connected. Plug in a device or start an emulator below." means Flutter found none. Connect a phone, or click an emulator under **Start an emulator**. If the message ends with "set up an emulator" instead, Nowa found no emulator it can start. An Android phone also needs **USB debugging** turned on before it shows up.
+- **Web app:** **Devices** shows **iOS & Android devices** with "Download the desktop app", because the web app can't reach your devices. Click the row to get the desktop app, or use **Open on mobile** for a cloud project on your phone.
+- **Desktop app:** "No devices connected. Plug in a device or start an emulator." means Flutter found none. Connect a phone, or click an emulator under **Start an emulator**. If the message ends with "set up an emulator" instead, Nowa found no emulator it can start. An Android phone also needs **USB debugging** turned on before it shows up. If the row says "Flutter isn't set up", click it to open **Local setup**.
 
 See [Run on a device or emulator](../test/devices.md), with [Run on your Android phone](../test/devices.md#run-on-your-android-phone) and [No emulators listed?](../test/devices.md#no-emulators-listed).
 
@@ -123,9 +126,9 @@ Sharing a preview and cloud builds need a cloud project. Click **Sync to cloud**
 
 ## The repository list in Clone from GitHub is empty
 
-Nowa lists only the repositories your connected GitHub account lets it use, and shows none until GitHub is connected.
+Nowa lists only the repositories your connected GitHub account lets it use. Until GitHub is connected, the dialog says "Connect GitHub to pick a repository".
 
-1. [Connect GitHub](../code/github.md#connect-github), then open **Clone from GitHub** again.
+1. Click **Connect GitHub** right there and approve Nowa in your browser. See [Connect GitHub](../code/github.md#connect-github).
 2. If a repository is missing, click **Manage your connected repositories** under the list and allow it.
 
 If **Time to level up** appears instead, your plan doesn't include GitHub. See [Import an existing Flutter project](../code/import.md#clone-from-github).
@@ -161,7 +164,7 @@ Wait a few minutes, then reload the page or restart the desktop app. If it lasts
 
 ## Still stuck?
 
-You're not on your own. Click **?** and choose **Report an issue** (with a project open) or **Chat with support**, or email [team@nowa.dev](mailto:team@nowa.dev). See [Get help](../account/help.md#report-an-issue).
+You're not on your own. Click **?** at the bottom of the left sidebar, then **Support**, and choose **Report an issue** or **Chat with support**. Or email [team@nowa.dev](mailto:team@nowa.dev). See [Get help](../account/help.md#report-an-issue).
 
 ## Next steps
 

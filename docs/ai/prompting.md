@@ -21,7 +21,7 @@ Nowa's own example prompts follow the same shape. Click **Habit Streak Tracker**
 
 > A habit tracking app where users build daily routines and watch their streaks grow. Each habit should have a custom color, icon, target frequency, and reminder time, with a heatmap calendar showing consistency over months. Include a weekly summary screen with completion rates, longest streaks, and gentle nudges when a streak is about to break.
 
-It says what the app is for, what it keeps track of and which screens it needs. Other chips, such as **Split the Bill**, fill in other ideas, and the refresh button shows more. From there, Design mode designs your screens with demo data, and **Make it real** turns them into working features one at a time. [Build your first app](../get-started/first-app.md) walks you through it.
+It says what the app is for, what it keeps track of and which screens it needs. Other chips, such as **Split the Bill**, fill in other ideas, and the refresh button shows more. From there, Design mode designs your screens with demo data, and **Agent** mode turns them into working features, one at a time. [Build your first app](../get-started/first-app.md) walks you through it.
 
 ## Start with what Nowa suggests
 
@@ -114,7 +114,7 @@ Use **Agent** mode for fixes, because Plan mode never changes your project. See 
 | Build a backend | **Agent**, Supabase connector on | Create a tasks table where each person sees only their own tasks, then list them on the home screen. |
 | Use a Figma design | **Agent**, Figma connector on | Bring the icons from my Figma design into the project and use its colors and text styles as the theme. |
 
-The API example uses a cURL command: the sample request most API docs show for each call. Paste it as it is, and Nowa AI builds the request from it.
+The API example uses a cURL command: the sample request most API docs show for each call. Paste it as it is: Nowa AI tries the call first, then builds the request from what comes back.
 
 ## Describe a screen in detail
 
@@ -147,7 +147,7 @@ These are starting points. Change the names and details to fit your app. Nowa AI
 
 Custom Instructions are rules that go along with every request you send in a project, so you don't have to repeat them. Use them for preferences that don't change, and keep one-off requests in the chat.
 
-1. Click **⋮** (**Options**) in the **AI Assistant** header, then **Custom Instructions**.
+1. Click **⋮** (**Options**) at the top of the **Assistant** panel, then **Custom Instructions**.
 2. Type your rules. The empty box suggests "Always use concise language", "Prefer specific widget types" and "Follow certain coding patterns".
 3. Click **Save**. Nowa confirms with "Custom instructions saved successfully". **Reset** puts back the last saved text.
 

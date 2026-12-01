@@ -23,19 +23,19 @@ The web needs nothing beyond your Nowa plan. The stores have their own accounts:
 
 ## Check your app details {#app-details}
 
-Stores and phones read these from your project, so set them before your first build. Click **Settings** (the gear in the top bar), then **Project Details**.
+Stores and phones read these from your project, so set them before your first build. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. The settings open on **Project Details**.
 
 | Setting | What to enter |
 |---|---|
 | **App Name** | The name people see under your app icon. |
-| **Bundle Identifier** | Your app's unique ID on iOS and Android, such as `com.yourcompany.yourapp`. Use letters and digits separated by dots, starting with a letter, or Nowa shows **Invalid package name**. New projects start with a placeholder that begins with `com.example`, so replace it. Settle on it before your first store upload: Apple locks it once you upload a build, and on Google Play it can never change. |
+| **Bundle Identifier** | Your app's unique ID on iOS and Android, such as `com.yourcompany.yourapp`. Use letters and digits separated by dots, starting with a letter, or Nowa says the identifier is invalid. New projects start with a placeholder that begins with `com.example`, so replace it. Settle on it before your first store upload: Apple locks it once you upload a build, and on Google Play it can never change. |
 | **Build version** | The version people see in the stores: three numbers separated by dots, such as `1.0.0`. |
 | **Build number** | A whole number the stores use to tell your uploads apart. Raise it before each new store upload. |
 | **App Icon** | Click **Change all** to set every platform at once, or pick **Android**, **iOS**, **Web** or **macOS**. Nowa accepts images up to 1024 x 1024 pixels. For the best result, use a square image of exactly 1024 x 1024 pixels, with square corners and a solid background (no transparent areas). That's the size Apple asks for, and iPhones round the corners for you. |
 
 **Package Name** on the same page is a technical name inside your project that your users never see, and it can't be changed. Don't use it as your store identifier.
 
-If your app uses the camera, microphone, location or similar, switch those on under **Settings** → **Permissions**, so phones can ask your users for access. For iOS you can also edit the message people see when the app asks. [Project settings](../account/project-settings.md) lists everything on both pages.
+If your app uses the camera, microphone, location or similar, switch those on under **Project settings** → **Permissions**, so phones can ask your users for access. For iOS you can also edit the message people see when the app asks. [Project settings](../account/project-settings.md) lists everything on both pages.
 
 Before you publish, work through the [publish checklist](../guides/ship-tips.md#publish-checklist). It covers these settings, test keys, secrets and each target.
 
@@ -52,9 +52,9 @@ Each row keeps you posted:
 | Row | Status text | Buttons |
 |---|---|---|
 | **Web** | **Not published yet**, **Publishing…**, **Last publish failed**, or the host name of your live site | **Deploy**, then **Redeploy** once the site is live. **Cancel** while it publishes. |
-| **Android Debug**, **Android Release**, **iOS** | **Not deployed yet**, the build status such as **Building…**, or **Deployed**, **Failed** or **Canceled** with how long ago | **Deploy**, or **Cancel** while it builds |
+| **Android Debug**, **Android Release**, **iOS** | **Not deployed yet**, **Needs a connected repository**, the build status such as **Building…**, or **Deployed**, **Failed** or **Canceled** with how long ago | **Deploy**, or **Cancel** while it builds |
 
-- On a mobile row, **Set up** replaces **Deploy** when something is missing: the Android signing key, the iOS distribution certificate or App Store Connect credentials, or a Git repository. It opens the **Deployment** page, where you pick the tab you need.
+- On a mobile row, **Set up** replaces **Deploy** when something is missing: the Android signing key, the iOS distribution certificate or App Store Connect credentials, or a Git repository. It opens that row's tab on the **Deployment** page.
 - **Premium** replaces the button when your plan doesn't include that target. Click it to see the **Time to level up** dialog.
 - Click a live **Web** row to open your site. Click any other row to open its tab on the **Deployment** page, or the **Time to level up** dialog if the row shows **Premium**.
 - **Advanced build settings** opens the **Deployment** page directly. It has an **Android**, an **iOS** and a **Web** tab, and each mobile tab lists its past builds.
@@ -65,7 +65,7 @@ Before you deploy, ask Nowa AI to scan your project: "Fix problems in my project
 
 ## Publish a local project
 
-Local projects don't have a **Deploy** button, because builds run in Nowa's cloud. Open **Settings** → **Deployment** and you see **Cloud build is not available on local projects** with a **Sync to cloud** button. It opens **Project Sync**, where **Clone to Cloud** makes a cloud copy of your project. Deploy from that copy, and use **Sync from Local** to bring later changes over. [Work with local projects](../code/local-projects.md) has the details.
+Local projects don't have a **Deploy** button, because builds run in Nowa's cloud. Open **Project settings** → **Deployment** and you see **Cloud build is not available on local projects** with a **Sync to cloud** button. It opens **Project Sync**, where **Clone to Cloud** makes a cloud copy of your project. Deploy from that copy, and use **Sync from Local** to bring later changes over. [Work with local projects](../code/local-projects.md) has the details.
 
 In the playground, **Save** your app to your account first. The playground has no **Deploy** button.
 
@@ -78,8 +78,8 @@ Changed something? Publish it again. Your users get the new version, and each ta
 | Target | How to update |
 |---|---|
 | **Web** | Click **Update** on the **Web** tab, or **Redeploy** on the **Web** row of the **Deploy** menu. Your site keeps the same address. See [Update your site](./web.md#update-your-site). |
-| **Android** | Raise **Build number** in **Settings** → **Project Details**, build a release again with the same signing key, and upload the new `.aab` in Google Play Console. See [Release an update](./android.md#release-an-update). |
-| **iOS** | Raise **Build number** in **Settings** → **Project Details** (and **Build version** for a new release), then build again. See [Build and send to App Store Connect](./ios.md#build-and-send-to-app-store-connect). |
+| **Android** | Raise **Build number** in **Project settings** → **Project Details**, build a release again with the same signing key, and upload the new `.aab` in Google Play Console. See [Release an update](./android.md#release-an-update). |
+| **iOS** | Raise **Build number** in **Project settings** → **Project Details** (and **Build version** for a new release), then build again. See [Build and send to App Store Connect](./ios.md#build-and-send-to-app-store-connect). |
 
 ## Next steps
 

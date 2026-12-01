@@ -18,7 +18,7 @@ Most projects follow the same loop. You can jump in at any step and go back when
 3. **Refine visually.** Click anything on a screen and change it in the **Details** panel, drag it into place, or restyle the whole app with a theme. See [Design your app](../design/index.md).
 4. **Add logic.** Decide what happens when someone taps a button, what your app remembers and which screen comes next. Nowa AI can build this for you in **Agent** mode, and you can see and change every step in **Circuit**, a visual editor where each step is a block instead of a line of code. See [Add logic](../logic/index.md).
 5. **Connect data and sign-in.** Keep your app's data in an online database and let people sign in, with Supabase or Firebase. You can also pull in data from a service you already use, through its REST API (the way most online services share data). See [Connect data and services](../integrations/index.md).
-6. **Play.** **Play** (Instant Play) runs a screen right on the board in an instant, so you can tap through it the way your users will. See [Preview and test](../test/index.md).
+6. **Play.** **Play** runs a screen right on the board in an instant, and **Instant play** runs your whole app in place of the board, so you can tap through it the way your users will. See [Preview and test](../test/index.md).
 7. **Run.** **Run** builds and starts your real app: inside the editor, on your phone, or on a device or emulator (a phone simulated on your computer) with the desktop app.
 8. **Publish.** **Deploy** builds your app for the web, Android and iOS. Your app goes live on the web and in the stores only when you publish it, so you can experiment freely until then. See [Get ready to publish](../publish/index.md).
 9. **Update.** Change your app, then publish it again. See [Ship an update](../publish/index.md#ship-an-update).
@@ -53,7 +53,7 @@ You can start on the free plan. **Deploy** is for cloud projects, and publishing
 
 | Term | What it means |
 |---|---|
-| **Nowa AI** | The AI agent that builds, edits and fixes your app when you ask. It lives in the **AI Assistant** panel (the **Assistant** icon in the sidebar). |
+| **Nowa AI** | The AI agent that builds, edits and fixes your app when you ask. It lives in the **Assistant** panel, the first icon in the sidebar. |
 | **Board** | The design surface where your screens, components and widgets sit side by side, like pages pinned to a wall. |
 | **Screen** | A page of your app, such as a home page, a product page or a checkout. The [Library](../design/library.md) lists your screens. |
 | **Component** | A piece you build once and reuse on any screen, such as a product card. Change it once and every copy updates. |

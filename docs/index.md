@@ -72,7 +72,7 @@ import styles from './cards.module.css';
 
   <Link to="/test" className={styles.sectionCard}>
     <h3>Preview and test</h3>
-    <p>Play on the board, run the real app, share it, and fix problems.</p>
+    <p>Play your app with no build, run the real app, share it, and fix problems.</p>
   </Link>
 
   <Link to="/publish" className={styles.sectionCard}>
@@ -111,10 +111,9 @@ Not sure what a word means? See the [glossary](./reference/glossary.md). Looking
 ## Get help
 
 <div className={styles.help}>
-  <p className={styles.helpText}>Stuck? In the editor, click the <strong>?</strong> button at the bottom right to chat with support or report an issue.</p>
+  <p className={styles.helpText}>Stuck? In the editor, click <strong>?</strong> at the bottom of the left sidebar, then <strong>Support</strong>, to chat with support or report an issue.</p>
   <ul className={styles.helpLinks}>
     <li><a href="https://discord.gg/ByKfn3H7gX">Discord</a></li>
-    <li><a href="https://community.nowa.dev/">Community</a></li>
     <li><a href="https://www.youtube.com/@nowadev">YouTube</a></li>
     <li><a href="mailto:team@nowa.dev">team@nowa.dev</a></li>
     <li><Link to="/account/help">All ways to get help</Link></li>

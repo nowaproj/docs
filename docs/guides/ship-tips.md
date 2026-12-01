@@ -1,6 +1,6 @@
 ---
 title: Test and ship with confidence
-description: Use Instant Play, Run and real devices at the right moments, keep Problems clear, back up your work, keep big boards fast and work through a publish checklist.
+description: Use Play, Instant play, Run and real devices at the right moments, keep Problems clear, back up your work, keep big boards fast and work through a publish checklist.
 sidebar_label: Test and ship tips
 keywords: [testing, publish checklist, release checklist, launch, backup, Git, performance, big boards, Problems, instant play, run, device, bundle identifier, signing key, Google Play, web]
 ---
@@ -13,12 +13,13 @@ Each way of testing answers a different question, from "does this screen look ri
 
 | Test with | When | What you get |
 |---|---|---|
-| **Play** ([Instant Play](../test/instant-play.md)) | While you design | An instant tap-through on the board. Close to the real app, not exact. |
+| **Play** ([Play your app instantly](../test/instant-play.md)) | While you design | An instant tap-through of one screen on the board. Close to the real app, not exact. |
+| **Instant play** ([Play the whole app](../test/instant-play.md#instant-play)) | While you build a flow | Your whole app in place of the board, with no build, so you can go from screen to screen. Close to the real app, not exact. |
 | **Run** ([Run your app](../test/run.md)) | Before you share or publish | Your real app in a phone frame, updated on every save. |
-| A phone or emulator ([Run on a device or emulator](../test/devices.md), desktop app) | Before you publish | The real app on the device. In a cloud project, **Open on Mobile** shows a QR code for your phone. |
-| **Share preview** ([Share your app](../test/share.md)) | When you want feedback | A link and QR code to an Instant Play preview. Cloud projects only. |
+| A phone or emulator ([Run on a device or emulator](../test/devices.md), desktop app) | Before you publish | The real app on the device. In a cloud project, **Open on mobile** shows a QR code for your phone. |
+| **Share preview** or **Share** ([Share your app](../test/share.md)) | When you want feedback | A link for others to try your app: **Share preview** while you play a screen, or **Share** in Instant play. Cloud projects only. |
 
-If **Play** and **Run** disagree, **Run** is right. **Play** shows placeholders for maps and paywalls (the screens that ask people to pay) and simulates Firebase sign-in. Try ads and payments on a device or an emulator.
+If **Play** or **Instant play** disagrees with **Run**, **Run** is right. Both show placeholders for maps and paywalls (the screens that ask people to pay) and simulate Firebase sign-in. Try ads and payments on a device or an emulator.
 
 - **Start a flow at its first screen.** When you play a screen that has a route (an address in your app), Play starts your app's navigation at that screen, so moving to the next screens works.
 - **Share the whole app.** A link from a played screen ends with `?screen=` and opens on that screen. Delete that part and the preview starts the app from the beginning.
@@ -40,7 +41,7 @@ See [Find and fix problems](../test/problems.md).
 - **Git** keeps your history. Commit (save a version you can return to) before big changes and before you publish. Git works on every plan. See [Use Git](../code/git.md).
 - **Download your code** as a zip from code mode in a cloud project. See [Download your code](../publish/download-code.md).
 - **A local project** lives only on your computer, and Nowa doesn't back it up. Use Git and GitHub. See [Work with local projects](../code/local-projects.md).
-- **Supabase:** **Pull Backend Files**, in the **Supabase** panel's ⋮ menu, copies your database setup (migrations, the recorded changes to your tables), your server functions (edge functions) and your list of storage buckets into your project, so Git can keep them. It needs recorded migrations, and the data in your tables isn't copied. See [Manage your Supabase backend](../integrations/supabase/backend.md).
+- **Supabase:** **Pull backend files**, in the **More** (⋯) menu of the **Data** panel's **Supabase** tab, copies your database setup (migrations, the recorded changes to your tables), your server functions (edge functions) and your list of storage buckets into your project, so Git can keep them. It needs recorded migrations, and the data in your tables isn't copied. See [Manage your Supabase backend](../integrations/supabase/backend.md).
 - **Signing keys:** download your Android signing key and your iOS certificate key, and keep them safe. Without the Android key you can't release updates.
 
 ## Keep big boards fast
@@ -62,9 +63,9 @@ Publishing needs a cloud project on a paid plan. Work through this list first: f
 
 | Check | Where |
 |---|---|
-| **App Name**, **Bundle Identifier** (your app's unique ID in the stores: replace the `com.example` start), **Build version**, **Build number** and **App Icon** are set. Choose the identifier before your first store upload. | **Settings** → **Project Details** |
-| Permissions are on for what you use, such as camera or location. | **Settings** → **Permissions** |
-| Test settings are off. Stripe uses live keys instead of test keys, and its webhook (how Stripe reports payments to your backend) has its own destination in live mode. Google Pay is switched from Google's test environment to the real one (ask Nowa AI in **Agent** mode, for example "Switch Google Pay in my Stripe payments from test to production"). Do that after your last **Deploy Configuration**, because each deploy puts Google Pay's test setting back. AdMob **Show Test Ads** is off on every banner and ad call, with your real ad unit IDs and both App IDs. Maps has a key for each platform you ship. | [Stripe](../integrations/stripe.md#go-live), [AdMob](../integrations/admob.md#before-you-publish), [Google Maps](../integrations/google-maps.md) |
+| **App Name**, **Bundle Identifier** (your app's unique ID in the stores: replace the `com.example` start), **Build version**, **Build number** and **App Icon** are set. Choose the identifier before your first store upload. | **Project settings** → **Project Details** |
+| Permissions are on for what you use, such as camera or location. | **Project settings** → **Permissions** |
+| Test settings are off. Stripe uses live keys instead of test keys, and its webhook (how Stripe reports payments to your backend) has its own destination in live mode. For Google Pay, Google has approved your app for production: with live keys, Google Pay uses Google's real environment by itself. AdMob **Show Test Ads** is off on every banner and ad call, with your real ad unit IDs and an App ID for each platform you ship. Maps has a key for each platform you ship. | [Stripe](../integrations/stripe.md#go-live), [AdMob](../integrations/admob.md#before-you-publish), [Google Maps](../integrations/google-maps.md) |
 | No secret key sits in **Constants** or in a REST API's request settings, RLS is on for every table, and the project is **Private**. | [Keep secrets out of your app](data-and-state-tips.md#keep-secrets-out-of-your-app) |
 | **Problems** is clear, and you've used the real app on a device. | [Test in the right place](#test-in-the-right-place) |
 | **Read the store rules** for each store you publish to: payments, sign-in, accounts and privacy. | [Follow Apple's rules](../publish/ios.md#store-rules), [Follow Google Play's rules](../publish/android.md#store-rules) |

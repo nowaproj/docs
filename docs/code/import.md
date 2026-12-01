@@ -28,7 +28,7 @@ Both start from the arrow next to **New project** on the dashboard. Not sure whi
 <Badge type="desktop" />
 
 1. Click the arrow next to **New project** and choose **Import project**.
-2. Next to **Project folder**, click **Browse** and pick your Flutter project's folder. You can also paste a path, then click outside the field so Nowa reads the folder.
+2. Next to **Project folder**, click **Browse** and pick your Flutter project's folder. You can also type or paste a path: Nowa reads the folder as soon as you stop typing.
 3. If a **Package to open** menu appears, pick the package to edit. See [Work with a monorepo](#work-with-a-monorepo).
 4. Choose where the project lives:
    - To upload a copy to your Nowa account, keep the default. The footer reads "Imported to the cloud — run, share and build from anywhere." The workspace chip at the top of the dialog picks which workspace gets the copy.
@@ -39,7 +39,7 @@ Both start from the arrow next to **New project** on the dashboard. Not sure whi
 
 What to know before you click **Import project**:
 
-- The folder needs a `pubspec.yaml`, which is how Nowa knows it's a Flutter project. Without one, the dialog warns "No pubspec.yaml here — Nowa can browse and edit the files, but not design them." and **Import project** still stops with "Exception: Chosen folder is not a nowa project or a flutter project."
+- The folder needs a `pubspec.yaml`, which is how Nowa knows it's a Flutter project. Without one, the dialog says "No pubspec.yaml here — Nowa can only import a Flutter project folder."
 - A cloud import uploads a copy and leaves your folder alone. It skips `.git/`, `build/`, `.dart_tool/` and `.idea/`, so the copy starts without Git history. To keep history, import as local-only.
 - A local-only import opens your folder in place. Nowa doesn't copy it, so you can keep editing the same folder in [VS Code](vs-code.md). The project is listed under **On this device**.
 - Monorepos, and projects inside a bigger Git repository, are always local-only. The **Local-only project** card is locked and the footer reads "Imported locally — git and the other packages stay reachable."
@@ -48,7 +48,7 @@ What to know before you click **Import project**:
 
 Before you start:
 
-- Connect your GitHub account in [Connect GitHub](github.md). The repository list doesn't appear until you do.
+- Connect your GitHub account in [Connect GitHub](github.md), or in the dialog itself, which says "Connect GitHub to pick a repository" until you do.
 - Use a plan with GitHub. Otherwise Nowa shows **Time to level up** with an **Upgrade** button.
 
 Then:
@@ -56,7 +56,7 @@ Then:
 1. Click the arrow next to **New project** and choose **Clone from GitHub**.
 2. Pick a repository in the list. Type in **Search repositories** to filter it. If you can't find yours, click **Manage your connected repositories** to choose which repositories Nowa can see on GitHub.
 3. Check the **Project name**. It starts as the repository name, and it's the name Nowa shows. If you then pick another repository, the name stays, so change it yourself.
-4. Choose where the clone goes. The chip at the top picks the workspace for a cloud project. In the desktop app, tick **Local-only** to clone to your computer instead. Nowa puts the clone in a folder named after the repository, inside your **Default Projects Path** from **Local Setup**.
+4. Choose where the clone goes. The chip at the top picks the workspace for a cloud project. In the desktop app, tick **Local-only** to clone to your computer instead. Nowa puts the clone in a folder named after the repository, inside your **Default Projects Path** from **Local setup**.
 5. Click **Clone project**. It turns on once a repository is selected. A timer shows how long the clone has run. The project opens when it finishes.
 
 The new project stays connected to the repository, with its history and branches, so you can commit and click **Sync** in the [Git](git.md) panel right away.
@@ -65,7 +65,7 @@ The new project stays connected to the repository, with its history and branches
 
 If the clone fails, the dialog shows the reason with a **Fix** button:
 
-- "Set a default projects folder in settings to clone locally." **Fix** opens **Local Setup**, where you set **Default Projects Path**.
+- "Set a default projects folder in settings to clone locally." **Fix** opens **Local setup**, where you set **Default Projects Path**.
 - "You need to add your credentials to access the remote repository" or "You don't have access to this repository, please check your credentials". **Fix** opens the **Git** settings. See [Connect GitHub](github.md).
 
 ## Work with a monorepo
@@ -76,16 +76,17 @@ A monorepo is one repository that holds several Flutter packages, for example a 
 - Nowa preselects the package you picked, then one that has boards, then the workspace root. If you pick a package folder inside a workspace, Nowa still opens the whole workspace.
 - To switch later, click the package chip in the top bar (tooltip **Package being edited**). It shows only when the project has two or more packages. Nowa saves and reopens the project on the package you choose.
 - [Git](git.md) covers the whole repository, including files outside the package you're editing.
+- Nowa AI, and any agent you [connect](../ai/external-agent.md), edits the package you picked. Before it changes a file outside it, Nowa asks, for example "Edit a file outside shop_app?": **Allow** lets it change that file until you close the project, and **Cancel** leaves the file as it is.
 
 ## What to expect on the board
 
-- **The first time, Nowa opens a board called `first`.** If your project has no `first.board` file, Nowa creates an empty one, even when the project has other boards. Open your boards from the **Boards** chip in the top bar. Your screens and components are in the [Library](../design/library.md) (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>) under **Project**. Drag one onto the board to see it, or double-click it to open it on its own.
+- **The first time, Nowa opens one of your boards**: `first.board` if you have one, otherwise the first by name. It creates an empty `first` board only when your project has none. Open your boards from the **Boards** chip in the top bar. Your screens and components are in the [Library](../design/library.md) (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>) under **Project**. Drag one onto the board to see it, or double-click it to open it on its own.
 - **Nowa draws your code by interpreting it, not compiling it.** Parts it can't draw show as placeholders, and anything it skips is reported in the **Problems** tab. Click **Run** to compile the whole app and see the real output. See [What Nowa can show on the board](limitations.md) and [Write your own code](custom-code.md).
-- **Packages decide a lot.** Popular packages have built-in support on the board. Others still work when you **Run**, but their widgets show as placeholders on the board. See [Add packages](packages.md#how-nowa-loads-your-packages).
+- **Packages decide a lot.** Packages built into Nowa, and popular ones that run from source, show for real on the board. Others show as placeholders, and many can show for real once you choose **Load from source** in the Library. Every package works when you **Run**. See [Add packages](packages.md#choose-how-the-board-shows-a-package).
 - **Nowa's app-wide data is built on `provider`.** The global states that Circuit lists under **GLOBALS** are `provider` classes (a `ChangeNotifier` provided at the top of your app). State kept with another package, such as Riverpod or Bloc, still runs in your app, but it doesn't show up there. See [Share data across your app](../logic/global-state.md).
-- **Nowa adds a `.nowa` folder** with its settings. Its `temp/` folder and `thumbnail.png` are Git-ignored. Nowa no longer raises the `version` in `.nowa/settings.json` to match each new release, so updating Nowa doesn't make that file show up as modified in [Git](git.md).
+- **Nowa adds a `.nowa` folder** with its settings. Its `temp/` folder and `thumbnail.png` are Git-ignored. Nowa changes the `version` in `.nowa/settings.json` only for a release that has to update your project, so most Nowa updates don't make that file show up as modified in [Git](git.md).
 - **FlutterFlow exports work too.** Nowa draws pages that use `safeSetState`, custom functions and Firestore records with placeholder data, even without a Firebase connection on the board.
-- **Code you change visually is rewritten.** On save, Nowa adds `@NowaGenerated` and an import of `package:nowa_runtime/nowa_runtime.dart`, turns relative imports into `package:` imports, reorders constructor parameters and writes `16` as `16.0`. Code you don't touch stays as you wrote it, including a `main()` function of your own (one without `@NowaGenerated`) and the `library;` and `part` lines of a file.
+- **Only the code you change visually is rewritten.** Change one property on the board and only that bit of code changes on save, while your comments, blank lines, formatting and import order stay. The first visual change to a class you wrote adds `@NowaGenerated` and an import of `package:nowa_runtime/nowa_runtime.dart`, and in a workspace package Nowa adds `nowa_runtime` to that package's `pubspec.yaml` so it still builds. Your own `main()` function (one without `@NowaGenerated`) and a file's `library;` and `part` lines stay as you wrote them.
 
 :::tip
 Commit before you start editing visually. The [Git](git.md) panel then shows exactly what Nowa changed in your files.

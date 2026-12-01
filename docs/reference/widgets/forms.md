@@ -30,7 +30,7 @@ Select the field. These settings in **Details** matter most:
 | **Min Lines**, **Max Lines** | How many lines of text the box shows. Raise **Max Lines** for a multi-line box, such as a review or a message. |
 | **On Changed** | Runs every time the text changes. The new text arrives as `value`. See [Respond to taps and other events](../../logic/events.md). |
 
-To style every text field in your app at once, use the **Fields** settings of your theme. See [Create and edit themes](../../design/themes.md).
+To style every text field in your app at once, use **Text Field** under **Widgets** in the **Themes** panel. See [Style buttons, fields and other widgets](../../design/themes.md#style-text-fields-and-buttons).
 
 ## Check what people type {#validators}
 
@@ -38,8 +38,8 @@ Validators check the text and show a message under the field when it isn't right
 
 1. Select the Text Field. In **Details**, hover the validator row. It's named after the controller, such as **text validator**.
 2. Click **+**, then click the arrow next to **text validator** to open it. A **Required** rule appears with a **Message**, which starts as "Field is required".
-3. Click **+ Add validator** and choose a rule, for example **Min length validator**. **Email**, **Phone** and **Regex** can each be added once.
-4. Change each rule's **Message**, and the **Regex** field of a **Regex** rule.
+3. Click **+ Add validator** and choose a rule, for example **Min length validator**. Each kind of rule can be added once.
+4. Change each rule's **Message**, and its own setting: **Min** or **max** for a length rule, **Regex** for a **Regex** rule, **Must equal** for a **Must match** rule.
 
 | Rule | The message shows when | Starts as |
 |---|---|---|
@@ -49,20 +49,13 @@ Validators check the text and show a message under the field when it isn't right
 | **Email** | The text isn't a valid email address. | "Invalid email" |
 | **Phone** | The text isn't a valid phone number. | "Invalid phone" |
 | **Regex** | The text doesn't match your **Regex** pattern, a regular expression that describes what valid text looks like, such as a postal code. Nowa AI can write the pattern for you. | "Invalid input" |
+| **Must match** | The text differs from **Must equal**, such as a "Repeat password" field whose **Must equal** is the password field's text: click the label, pick that field's controller, then `text`. | "Values do not match" |
 
-Nowa checks the rules from top to bottom and shows the message of the first one that fails. To remove a rule, hover its title and click the remove button. **Required**, **Min length** and **Max length** show no title or remove button: click the remove button on the validator row to remove all the rules.
+Nowa checks the rules from top to bottom and shows the message of the first one that fails. To remove a rule, hover its title and click the remove button. **Required** shows no title or remove button: click the remove button on the validator row to remove all the rules.
 
 Validators run only when your logic asks the form to check, as [Check the whole form](#form) shows.
 
-![The bottom of Details for a selected Text Field, scrolled down. The text validator block is highlighted: the Required rule's Message (Field is required), a Regex rule with its Message (Invalid input) and Regex field, and the + Add validator button. The Add Wrapper button is below.](/img/docs/reference/reference-forms-1.png)
-
-### Length rules in Nowa 3.13
-
-A **Min length** or **Max length** rule has a catch in Nowa 3.13. Right after you add it, it shows as a plain **Message** row, like **Required**, with no **Min** or **max** field. The length check still works, with the starting number from the table above.
-
-Editing that **Message** is safe. Adding or removing another rule afterwards isn't: Nowa rewrites the row as a **Required** check and drops the length check. So add a length rule last.
-
-To change the number, ask Nowa AI in **Agent** mode, for example: "Make the password field require at least 8 characters." Then check it in **Play**: type something shorter and tap your submit button, and the message should show. If you edit code yourself, change the number in code mode (see [Edit code in Nowa](../../code/code-mode.md)).
+![The bottom of Details for a selected Text Field whose controller is name, scrolled down. The name validator block is highlighted: the Required rule's Message (Field is required), a Min length rule with its Message (Too short) and Min (2), and the + Add validator button. The Add Wrapper button is below.](/img/docs/reference/reference-forms-1.png)
 
 ## Check the whole form {#form}
 
@@ -70,7 +63,7 @@ A **Form** groups fields so one step can check all of them, for example when som
 
 1. Select the group that holds your fields: click its row in the [Outline](../../design/outline.md), or click a field there and then its parent in the breadcrumbs at the top of **Details**.
 2. In **Details**, click **Add Wrapper**, search for `Form` and press <kbd>Enter</kbd>. See [Wrappers](../wrappers.md#form).
-3. Nowa adds a variable called `formKey`, which lets your logic reach the form. The **Form** section of **Details** now lists a validator row for every Text Field, Dropdown menu and Pin Code Field inside it, so you can set all the rules in one place.
+3. Nowa adds a variable called `formKey`, which lets your logic reach the form. The **Form** section of **Details** now lists a validator row for every Text Field and Dropdown menu inside it, so you can set all the rules in one place.
 4. Select your submit button.
 5. In **Details**, click the button next to **On Pressed**. [Circuit](../../logic/circuit.md) opens.
 6. Hover the dot under the orange node, click the **+** that appears and choose **Add If statement**.
@@ -79,7 +72,7 @@ A **Form** groups fields so one step can check all of them, for example when som
 
 `validate` checks every field and answers true when they all pass. Fields that fail show their messages. Press **Play**, leave a field empty and tap the button to see them.
 
-![Variables and Details for a group of two Text Fields wrapped in a Form: Variables lists text, text1 and formKey (highlighted). The Form section of Details (highlighted) has a text validator and a text1 validator row, each open with its Message (Field is required) and + Add validator.](/img/docs/reference/reference-forms-2.png)
+![Variables and Details for a group, wrapped in a Form, that holds the name and phone Text Fields of a CheckoutPage: Variables lists name, phone and formKey (highlighted). The Form section of Details (highlighted) has a name validator row, with its Message (Field is required) and a Min length rule (Too short, Min 2), and a phone validator row with its Message (Field is required), each with + Add validator.](/img/docs/reference/reference-forms-2.png)
 
 ## Add a dropdown {#dropdown-menu}
 
@@ -97,9 +90,9 @@ A **Dropdown menu** lets people pick one option from a list, such as a size, a c
 A **Pin Code Field** shows a row of boxes for a short code, such as the one-time password a sign-in sends by text message.
 
 1. Add a **Pin Code Field**. If Nowa shows **Add Missing Dependencies**, click **Add**: the boxes need a package to work.
-2. Nowa adds a variable called `pinCode` and links **Controller** to it. Read the typed code with `pinCode` and then `text`, as for a Text Field.
+2. Nowa adds a variable called `pinCode` and links **Pin Controller** to it. Read the typed code with `pinCode` and then `text`, as for a Text Field.
 3. Set **Pin Code Length**, from 1 to 6.
-4. Click **Pin Theme** to change colors, border widths, box size and shape. Turn on **Enable Active Fill** to color the boxes.
+4. Click **Pin Theme** to change the shape, box size, spacing, borders and text. **Fill Color** colors the boxes, and **Focused Fill Color**, **Filled Fill Color** and **Error Fill Color** color them in those states.
 5. Use **On Completed** to run logic as soon as every box is filled, so people don't need a separate Verify button.
 
 ## Use checkboxes, switches and sliders {#checkbox-switch-slider}

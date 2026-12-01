@@ -2,7 +2,7 @@
 title: Connect data and services
 description: Pick a backend, show its data on your screens, and add payments, ads, maps and sign-in with Nowa's integrations.
 sidebar_label: Overview
-keywords: [integrations, data connections, backend, database, API, REST API, Supabase, Firebase, Stripe, RevenueCat, AdMob, Google Maps, Google Sign-In, deep links, payments, ads, Data Builder, constants, API keys, settings, Add Missing Dependencies]
+keywords: [integrations, data connections, Data panel, backend, database, API, REST API, Supabase, Firebase, Stripe, RevenueCat, AdMob, Google Maps, Google Sign-In, deep links, payments, ads, Data Builder, constants, API keys, settings, Add Missing Dependencies]
 ---
 
 This is where your app comes alive with real data and real services: people signing in, a database that keeps their orders or messages, payments, ads and maps. Nowa sets each one up for you, and you can test requests and queries right in the editor before you build screens around them.
@@ -15,7 +15,7 @@ A backend is where your app's shared data lives, so everyone who uses your app s
 |---|---|---|---|
 | Good for | [Sign-in](./supabase/auth.md), a [database](./supabase/database.md) and [file storage](./supabase/storage.md) in one place. Stripe builds on it. | [Sign-in](./firebase/auth.md) with Email/Password, Google or Phone, the [Cloud Firestore](./firebase/firestore.md) database and [push notifications](./firebase/notifications.md). | Any service with a web API: your own server, a public API or Xano. |
 | What you get | Ready-made sign-in functions, query and storage templates, and a panel to test them. | Your Android, iOS and web apps registered in Firebase and set up in your project, plus sign-in functions you pick in Circuit. | A collection per API, with requests you test and turn into models. [Import](./rest-api/import.md) from Swagger, Postman, Xano or cURL. |
-| Start here | [Connect Supabase](./supabase/connect.md), from the **Supabase** panel in the left sidebar | [Connect Firebase](./firebase/connect.md), from **Settings** → **Integrations** → **Firebase** | [Connect a REST API](./rest-api/index.md), from the **Api** panel in the left sidebar |
+| Start here | [Connect Supabase](./supabase/connect.md), from the **Supabase** tab of the **Data** panel | [Connect Firebase](./firebase/connect.md), from **Project settings** → **Integrations** → **Firebase** | [Connect a REST API](./rest-api/index.md), from the **Api** tab of the **Data** panel |
 
 ## Show the data on your screens
 
@@ -28,7 +28,7 @@ Nowa supports three ways to sign people in. Choose the one that matches your bac
 | | Supabase | Firebase | Google Sign-In |
 |---|---|---|---|
 | Sign-in methods | Email and password | Email/Password, Google and Phone | Google |
-| What Nowa adds | Ready-made `signUp`, `signIn` and `signOut` functions in the **Supabase** panel | Sign-in functions for each provider you turn on | Your Google client IDs and the iPhone setup. It adds no sign-in function or button |
+| What Nowa adds | Ready-made `signUp`, `signIn` and `signOut` functions in the **Supabase** tab | Sign-in functions for each provider you turn on | Your Google client IDs and the iPhone setup. It adds no sign-in function or button |
 | Good to know | For other Supabase sign-in methods, ask Nowa AI | Turn each provider on in the Firebase console too | Meant for use without Firebase, with a backend that accepts Google sign-in, such as Supabase |
 | Guide | [Sign users in with Supabase](./supabase/auth.md) | [Sign users in with Firebase](./firebase/auth.md) | [Google Sign-In](./google-sign-in.md) |
 
@@ -45,7 +45,7 @@ Each of these has its own settings page with an **Enabled** switch, so you turn 
 - [Google Sign-In](./google-sign-in.md): sign-in with Google without Firebase, for example with Supabase.
 - [Deep links](./deep-links.md): open your app from a custom URL scheme, or from links on your own domain on Android.
 
-Maps, ads and paywalls come with widgets: **Google Maps**, **Admob Banner** and **RevenueCat Paywall**. If a widget needs an add-on (a package) your project doesn't have yet, Nowa shows **Add Missing Dependencies** when you add it with <kbd>Enter</kbd> or **Insert**. Click **Add**. Nowa adds what's missing, then places the widget. Dragging the widget onto a screen doesn't ask: **Problems** lists the missing package, and **Details** has a **Hot Fix** button. See [Add a widget that needs a package](../design/add-widgets.md#add-a-widget-that-needs-a-package).
+Maps, ads and paywalls come with widgets: **Google Maps**, **Admob Banner** and **RevenueCat Paywall**. If a widget needs an add-on (a package) your project doesn't have yet, Nowa shows **Add Missing Dependencies** when you add it, whether with <kbd>Enter</kbd>, **Insert** or by dragging it onto a screen. Click **Add**, and Nowa adds what's missing. See [Add a widget that needs a package](../design/add-widgets.md#add-a-widget-that-needs-a-package).
 
 ### Stripe or RevenueCat?
 
@@ -64,7 +64,7 @@ You can still add other services. Ask Nowa AI in **Agent** mode, for example: "A
 
 ## Find your settings and keys
 
-Click the gear (**Settings**) in the top bar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations** you find **Firebase**, **Stripe**, **RevenueCat**, **AdMob**, **Google Maps**, **Google Sign-In** and **Deep Links**. Supabase and REST APIs have their own panels in the left sidebar.
+Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations** you find **Firebase**, **Stripe**, **RevenueCat**, **AdMob**, **Google Maps**, **Google Sign-In** and **Deep Links**. Supabase and REST APIs have their own tabs in the **Data** panel.
 
 ![The Settings list on the left of App Settings. The General group shows Project Details (selected), Packages and Constants. The Integrations group is highlighted: Google Maps, AdMob, RevenueCat, Deep Links, Google Sign-In, Stripe and Firebase.](/img/docs/integrations/integrations-index-1.png)
 

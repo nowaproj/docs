@@ -2,25 +2,24 @@
 title: Use the Outline
 description: See your design as a widget tree, jump to any widget, reorder widgets by dragging, and preview the branches of a condition.
 sidebar_label: Outline
-keywords: [outline, outline panel, widget tree, layers, hierarchy, reorder, drag to reorder, conditions, branches, wrappers, home screen, select widget, right-click menu]
+keywords: [outline, outline panel, outline chip, widget tree, layers, hierarchy, reorder, drag to reorder, conditions, branches, wrappers, home screen, select widget, right-click menu]
 ---
 
 The Outline lists every widget on the board as a tree, like a table of contents for your design. It's the quickest way to find a widget, to select one that's hidden or hard to click, such as a widget behind another one, and to reorder widgets by dragging.
 
 ## Open the Outline
 
-- **On a board:** click **Outline** in the left sidebar. Every screen, component and loose widget on the board is a top-level row.
-- **On a screen or component opened on its own:** a floating **Outline** box sits at the top left of the board and is open by default. Click its title to collapse or expand it. The sidebar icon is hidden there.
+The **Outline** floats at the top left of every board, and of a screen or component opened on its own. It starts closed, as a small **Outline** chip: click it to open the tree, and click the title to close it again. Drag its inner edge to make it wider. On a board, every screen, component and loose widget is a top-level row.
 
 ![The Outline panel with HomePage expanded: the home icon, the appBar slot row, the selected Button row (highlighted, with the layers icon) and the loose Container row.](/img/docs/design/design-outline-1.png)
 
-![The home screen opened on its own: the floating Outline box at the top left (highlighted, open, with the HomePage row), Variables and Details at the top right, and in the top bar the Back and Forward arrows, the Boards chip (showing Boards, not dimmed) and the HomePage chip, highlighted together.](/img/docs/design/design-outline-2.png)
+![The home screen opened on its own: the floating Outline at the top left of the board (highlighted, open, with the HomePage row), the Details card at the top right with the Variables icon in its header, and in the top bar the Back and Forward arrows, the Boards chip (showing Boards) and the HomePage chip, highlighted together.](/img/docs/design/design-outline-2.png)
 
-Every row starts collapsed. When you select a widget on the board, the Outline opens the rows above it and scrolls to it, so you can see right away where it sits in your design.
+Every row starts collapsed. When you select a widget on the board, the Outline opens the rows above it and scrolls to it, so you can see right away where it sits in your design. A component you use stays collapsed when you select it: click its chevron to see what's inside.
 
 ## Read the tree
 
-Rows are nested the way your widgets are: a card inside a column shows as a row inside the column's row.
+Rows are nested the way your widgets are: a card inside a column shows as a row inside the column's row. Where it helps, a row is named after what it shows: the data a text reads, an icon's name or an image's file.
 
 | You see | It means |
 |---|---|
@@ -37,7 +36,7 @@ Rows are nested the way your widgets are: a card inside a column shows as a row 
 
 - Click a row to select the widget. <kbd>Shift</kbd> + click adds to the selection. The Outline and the board stay in sync, and hovering a row highlights the widget on the board.
 - Double-click a row to zoom the board to that widget. If Nowa can't find it on the board, you see **Cannot find widget … on the board.**
-- Right-click a widget row for the same menu as on the board, acting on the row you clicked. From there you can **Remove** a widget, **Replace with...** another one, **Group** or **Ungroup**, **Copy** or **Cut**, change the stacking order (**Bring to front**, **Send to back** and more), or **Create component** from it, all without leaving the tree. See [Select, move and resize](select-and-edit.md#use-the-right-click-menu) for every entry.
+- Right-click a widget row for the same menu as on the board. On a row that's part of your selection, it acts on every selected widget. Any other row is selected first. From there you can copy, group, reorder, replace or remove widgets, or **Create component**, all without leaving the tree. See [Select, move and resize](select-and-edit.md#use-the-right-click-menu) for every entry.
 
 ## Reorder by dragging
 

@@ -44,7 +44,7 @@ Publishing on the App Store needs a membership in the Apple Developer Program. I
 
 Apple needs your bundle ID registered, as an App ID, before you can create your app in App Store Connect. You do this once per app, in your developer account. This needs the Account Holder or Admin role.
 
-1. In Nowa, click **Settings** → **Project Details** and copy your **Bundle Identifier**.
+1. In Nowa, open the account menu (your avatar at the bottom of the left sidebar), click **Project settings** → **Project Details** and copy your **Bundle Identifier**.
 2. Sign in to your [Apple Developer account](https://developer.apple.com/account) and open **Certificates, Identifiers & Profiles**.
 3. Click **Identifiers** in the sidebar, then the add button (**+**).
 4. Select **App IDs** and click **Continue**. Keep **App** as the type and click **Continue** again.
@@ -117,14 +117,14 @@ Use a team key like this one: the individual key on your profile can't create si
 
 Back in Nowa, add the key you created.
 
-1. Click **Settings** → **Deployment** and open the **iOS** tab. The **Distribution Certificate** card holds an **App Store Connect** section with a warning icon. Hover over it to read **Missing App Store Connect credentials**.
+1. Open **Project settings** → **Deployment**, then the **iOS** tab. The **Distribution Certificate** card holds an **App Store Connect** section with a warning icon. Hover over it to read **Missing App Store Connect credentials**.
 2. Enter your **Key ID** and **Issuer ID**.
 3. Next to **Private Key File**, click **Browse** and pick your `.p8` file. You can also paste the key text into the field.
 4. Click **Save**. The icon turns into a check mark (hover to read **App Store Connect credentials saved**).
 
 ![The iOS tab of the Deployment page for a project with no Apple credentials: the Distribution Certificate card with its warning icon, Generate, the Certificate Private Key field with Browse and Save, and the App Store Connect section (highlighted) with Key ID, Issuer ID, the Private Key File box, Browse and Save.](/img/docs/publish/publish-ios-1.png)
 
-Nowa saves your **Bundle Identifier** together with these credentials. If you change the identifier later, click the pencil (**Change credentials**) and **Save** again so Nowa picks up the new one. The same pencil is how you swap in a new API key. The X (**Discard changes**) closes the form without saving.
+To swap in a new API key later, click the pencil (**Change credentials**), enter the new details and click **Save**. The X (**Discard changes**) closes the form without saving.
 
 ## Add a distribution certificate {#apple-distribution-certificate}
 
@@ -138,18 +138,18 @@ If a build failed at **iOS code signing**, start with [the troubleshooting steps
 
 1. In the **Distribution Certificate** card, click **Generate**. A warning icon means no key is saved yet (**Missing distribution certificate**).
 2. Read the **Important!** warning. It says Apple allows three active certificates at a time, that the build fails if you've already used three, and that reusing a certificate is better. If your account is at that limit, revoke a certificate you no longer use first (see [Manage the saved key](#manage-the-saved-key)). Click **Generate anyways** to go on, or **Cancel**.
-3. In the next **Important!** dialog, click **Download** and save `ios_distribution_certificate_key.p12` somewhere safe. If you lose it, you can't sign your other iOS apps with this certificate and you have to generate a new one.
+3. In the next **Important!** dialog, click **Download** and save `ios_distribution_certificate_key.pem` somewhere safe, or click **Later** and download it any time with the download icon on the card. If you lose it, you can't sign your other iOS apps with this certificate and you have to generate a new one.
 
 After the first build with this key, the new certificate appears under **Certificates** in your developer account.
 
 ### Use a key you already have
 
-The easiest key to reuse is one Nowa gave you for another app: the `ios_distribution_certificate_key.p12` file you downloaded there. Using one certificate for all your apps and their updates keeps you clear of Apple's limit. If several people publish from one Apple account, each can have their own certificate until you reach the limit. After that, share one key.
+The easiest key to reuse is one Nowa gave you for another app: the `ios_distribution_certificate_key.pem` file you downloaded there (a key file from Nowa that ends in `.p12` works too). Using one certificate for all your apps and their updates keeps you clear of Apple's limit. If several people publish from one Apple account, each can have their own certificate until you reach the limit. After that, share one key.
 
-1. Click **Browse** next to **Certificate Private Key** and pick the key file. The file picker lists `.p12` files.
+1. Click **Browse** next to **Certificate Private Key (PEM)** and pick the key file. The file picker lists `.pem`, `.key` and `.p12` files.
 2. Click **Save**.
 
-Nowa reads the key as text, in the same format as its own download. A `.p12` file exported from Keychain Access on a Mac is a different kind of file, even though its name ends the same way, and Nowa can't read it. The card then shows a red error icon (hover to read **Failed to load or save certificate info**) and a refresh icon where **Generate** was. Click the refresh icon to reset the card, then let Nowa generate a key instead. If you'd rather keep your Mac certificate and you're comfortable with the command line, [What Nowa adds to your code](../code/generated-code.md#publishing) explains how to turn its key into the text format Nowa reads.
+Nowa needs a PEM private key: the key as plain text, in the same format as its own download. A `.p12` file exported from Keychain Access on a Mac is a different kind of file, so Nowa says "This file isn't a PEM private key", explains what to do and saves nothing. Let Nowa generate a key instead. If you'd rather keep your Mac certificate and you're comfortable with the command line, [What Nowa adds to your code](../code/generated-code.md#publishing) explains how to turn its key into the text format Nowa reads.
 
 ### Manage the saved key
 
@@ -170,11 +170,11 @@ With your credentials and certificate saved, you're ready to build.
 2. Follow the build. It signs your app in the **iOS code signing** step, builds the `.ipa` (the installable iPhone app file) and ends with a **Publishing** stage that uploads it to App Store Connect. [Build history and logs](./builds.md) explains the build card.
 3. When the build finishes, look for it in App Store Connect. By default, the `.ipa` is also listed under **Artifacts**, but you don't need to download it: Nowa has already uploaded it.
 
-You can also click **Deploy** in the top bar, then **Deploy** on the **iOS** row. Until everything above is saved, the row shows **Set up** instead. It opens the **Deployment** page on the **Android** tab, so switch to **iOS** there.
+You can also click **Deploy** in the top bar, then **Deploy** on the **iOS** row. Until everything above is saved, the row shows **Set up** instead, which opens the **iOS** tab.
 
 By default, Nowa's part ends at the upload. [After the upload](#after-the-upload) says what comes next in App Store Connect.
 
-To send a new build, raise **Build number** in **Settings** → **Project Details** (and **Build version** for a new release), then build again. Apple tells your uploads apart by the build number, so every upload needs a new one.
+To send a new build, raise **Build number** in **Project settings** → **Project Details** (and **Build version** for a new release), then build again. Apple tells your uploads apart by the build number, so every upload needs a new one.
 
 ## After the upload
 
@@ -193,17 +193,17 @@ Read Apple's [App Store Review Guidelines](https://developer.apple.com/app-store
 
 - **Payments.** [3.1.1 In-App Purchase](https://developer.apple.com/app-store/review/guidelines/#in-app-purchase) says "you must use in-app purchase" to unlock features or functionality, for example with subscriptions, in-game currencies or access to premium content. [3.1.3 Other Purchase Methods](https://developer.apple.com/app-store/review/guidelines/#other-purchase-methods) lists apps that "may use purchase methods other than in-app purchase". See [Stripe or RevenueCat?](../integrations/index.md#stripe-or-revenuecat).
 - **Google sign-in.** [4.8 Login Services](https://developer.apple.com/app-store/review/guidelines/#login-services) names Google Sign-In as an example of a third-party or social login service. An app that uses one to set up or authenticate the user's primary account "must also offer as an equivalent option another login service" with the features Apple lists, unless an exception applies.
-- **Accounts.** [5.1.1(v)](https://developer.apple.com/app-store/review/guidelines/#data-collection-and-storage): "If your app supports account creation, you must also offer account deletion within the app." The sign-up functions Nowa adds don't delete accounts. Apple's [Offering account deletion in your app](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion) has the details.
+- **Accounts.** [5.1.1(v)](https://developer.apple.com/app-store/review/guidelines/#data-collection-and-storage): "If your app supports account creation, you must also offer account deletion within the app." With Firebase, connect a "Delete account" button to the `deleteAccount` function Nowa adds (see [Functions Nowa adds](../integrations/firebase/auth.md#functions-nowa-adds)). The Supabase sign-up functions don't include one. Apple's [Offering account deletion in your app](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion) has the details.
 - **Privacy.** [5.1.1(i)](https://developer.apple.com/app-store/review/guidelines/#data-collection-and-storage): "All apps must include a link to their privacy policy in the App Store Connect metadata field and within the app in an easily accessible manner." For the link inside your app, use the [`openUrl` action](../logic/actions.md#open-a-link), which opens a web address. [App privacy details on the App Store](https://developer.apple.com/app-store/app-privacy-details/) covers what you provide in App Store Connect, including for third-party code.
 - **Demo account.** Apple's [Before You Submit](https://developer.apple.com/app-store/review/guidelines/#before-you-submit) list asks for "an active demo account or fully-featured demo mode" if your app includes account-based features.
 
 ## If the iOS code signing step fails
 
-Open the failed step under **Steps** in the build and read its log. Click **Explain with AI** to send the failure to Nowa AI, or **Documentation** to come back to this page. Then check these, one at a time:
+Open the failed step under **Steps** in the build and read its log. Click **Explain with AI** to have Nowa AI read the log and explain it, or **Documentation** to come back to this page. Then check these, one at a time:
 
 - **Apple's certificate limit.** Nowa's warning puts it at three active certificates. If you generated a new key while your account was already at the limit, revoke a certificate you no longer use (see [Manage the saved key](#manage-the-saved-key)), or click **Remove** and use a key you already have.
 - **The API key.** Use a team key with **Admin** or **App Manager** access. If you let Nowa generate your certificate key and an **App Manager** key doesn't work, try one with **Admin** access: Apple's [Certificates overview](https://developer.apple.com/support/certificates/) says only the Account Holder or an Admin can create distribution certificates. Access can't be changed, so generate a new team key and save it with the pencil (**Change credentials**).
-- **The bundle ID.** Nowa signs your app for the **Bundle Identifier** it saved with your credentials. If you changed **Bundle Identifier** since then, click the pencil and **Save** again.
+- **The bundle ID.** Nowa signs your app for your current **Bundle Identifier**, so it has to match the App ID you [registered with Apple](#register-your-bundle-id) letter for letter.
 
 ## Next steps
 

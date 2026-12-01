@@ -53,7 +53,7 @@ Steps below the whole Try run afterwards, whether there was an error or not, unl
 Good things to put in **On Error**:
 
 - **Show snackbar** (**GLOBALS**) with a friendly message. See [Show a snackbar](popups.md#show-a-snackbar).
-- A dialog or a bottom sheet: **MATERIAL** → `showDialog` or `showModalBottomSheet` ([Show dialogs, sheets, snackbars and pickers](popups.md)).
+- A dialog or a bottom sheet: **MATERIAL_UI** → `showDialog` or `showModalBottomSheet` ([Show dialogs, sheets, snackbars and pickers](popups.md)).
 - Steps that tidy up, such as setting `isLoading` back to false, or sending people to another screen.
 - `print` (**DART:CORE**) with `${error}` in its message (type `$` and pick `error`), to read the details in the logs while you test ([Write to the logs](actions.md#write-to-the-logs)).
 
@@ -71,7 +71,7 @@ A loop repeats steps, for example once for every item in a cart. Circuit has no 
 
 To go through a list without a loop, click **+** after the list and pick one of its functions, such as `forEach` (runs steps for each item).
 
-A `while` loop (it repeats its steps as long as a condition is true), written in code or by Nowa AI, shows as a **While** node with a **True** branch and a **Condition**, and you edit it like an If. Circuit can't draw other kinds of loops, such as a `for` loop, so ask Nowa AI to use `forEach` or `while` when you want to keep editing the function in Circuit.
+A `while` loop (it repeats its steps as long as a condition is true), written in code or by Nowa AI, shows as a **While** node with a **True** branch and a **Condition**, and you edit it like an If. A `for` loop shows as one **For loop** node marked **Edit in code mode**: the rest of the function stays editable, but you change that loop in [code mode](../code/code-mode.md). So ask Nowa AI to use `forEach` or `while` when you want to edit every step in Circuit.
 
 ## Next steps
 

@@ -10,7 +10,7 @@ Stripe lets your app take payments by card, Apple Pay and Google Pay. Nowa build
 ## Before you start
 
 - A Stripe account. While you build, work in a sandbox, Stripe's test environment, where no real money moves.
-- Supabase connected with **Connect**. **Use Keys** isn't enough: Nowa creates tables, deploys functions and saves secrets in your Supabase project through that authorization. See [Connect Supabase](./supabase/connect.md).
+- Supabase connected with **Connect**. **Use API keys** isn't enough: Nowa creates tables, deploys functions and saves secrets in your Supabase project through that authorization. See [Connect Supabase](./supabase/connect.md).
 - Users who sign in with Supabase Auth. The payment functions refuse anyone who isn't signed in. See [Sign users in with Supabase](./supabase/auth.md).
 - For **One-Time** and **Consumable**: a Supabase table with one row per item you sell, a unique ID column and a price column. See [Create a table](./supabase/database.md#create-a-table). For **Subscription**: a price created in Stripe (you need its Price ID).
 - If your app goes on the App Store or Google Play and sells digital goods, credits or subscriptions, read the store rules first: [Follow Apple's rules](../publish/ios.md#store-rules) and [Follow Google Play's rules](../publish/android.md#store-rules).
@@ -26,7 +26,7 @@ You find both on the [API keys page](https://dashboard.stripe.com/apikeys) of yo
 
 ## Turn on Stripe and add your keys
 
-1. Click the gear in the top bar (**Settings**) or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Stripe**.
+1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Stripe**.
 2. Turn on **Enabled**. Nowa adds Stripe to your project, so the rest of the page opens up.
 3. Under **1. API Keys**, fill in **Merchant Name** (the name customers see), **Country Code** (your business's two-letter country code; it starts as `US`, but it can be empty when you come back to the page, so check it) and **Publishable Key**. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark confirms the save.
 4. Under **Purchase Types**, select what your app sells.
@@ -41,9 +41,9 @@ You can select more than one type, and at least one always stays selected. You c
 
 Nowa saves the purchase types, and the table and field choices below, when you click **Deploy Configuration** or submit a field under **1. API Keys**. If you leave the page before that, choose them again.
 
-![The Stripe page in Settings with Enabled on. Under 1. API Keys, the Merchant Name, Country Code (US) and Publishable Key fields are highlighted, and under Purchase Types the One-Time, Consumable and Subscription buttons are highlighted, with One-Time selected and its note below. At the bottom: Connect to Supabase to configure backend settings, secrets, and deploy edge functions.](/img/docs/integrations/integrations-stripe-1.png)
+![The Stripe page in Settings with Enabled on. Under 1. API Keys, the Merchant Name, Country Code (US) and Publishable Key fields are highlighted. Under Purchase Types, One-Time is selected, with its note below, next to Consumable and Subscription. At the bottom: Connect to Supabase to configure backend settings, secrets, and deploy edge functions.](/img/docs/integrations/integrations-stripe-1.png)
 
-Nowa keeps the three values from step 3 in **Constants** (**Settings** → **General**) and builds them into your app. That's fine, because none of them is secret.
+Nowa keeps the three values from step 3 in **Constants** (**Project settings** → **General**) and builds them into your app. That's fine, because none of them is secret.
 
 ## Add your secret key and webhook
 
@@ -72,7 +72,7 @@ Saved secrets are never shown again, so both fields are empty when you reopen th
 
 Cards work without extra setup. To add wallets, use **2. Payment Methods**. Both wallets need the **Country Code** from step 3. Your app offers the payment methods that are turned on in your Stripe Dashboard's [Payment methods settings](https://dashboard.stripe.com/settings/payment_methods), so check that the wallets you want are on there too.
 
-**Google Pay.** Turn on **Google Pay**. Nowa sets it up in Google's test environment, which is right while you test (on a real Android phone: Google Pay can't be tested on an emulator). Before it can take real payments, Google has to approve your app (see [Go live](#go-live)) and you switch it to production. To switch, ask Nowa AI in **Agent** mode, for example "Switch Google Pay in my Stripe payment service from the test environment to production". If you edit code yourself, see [What Nowa adds to your code](../code/generated-code.md#stripe). Do this after your last **Deploy Configuration**, because deploying again puts it back to test.
+**Google Pay.** Turn on **Google Pay**. Your publishable key picks Google's environment: with a sandbox key (`pk_test_`), Google Pay runs in Google's test environment, which is right while you test (on a real Android phone: Google Pay can't be tested on an emulator). With a live key (`pk_live_`), it takes real payments, once Google has approved your app (see [Go live](#go-live)).
 
 **Apple Pay.** Turn on **Apple Pay** and enter your **Apple Merchant ID**. Apple only lets apps take Apple Pay with a merchant ID and a payment certificate, so you set those up once:
 
@@ -103,12 +103,12 @@ Your app sends only the row's ID. The function reads the price (and the currency
 :::warning
 Nowa multiplies the **Amount Field** by 100 before it sends the amount to Stripe. Store prices in whole currency units (`9.99`), not in cents, or customers are charged 100 times too much.
 
-In Nowa 3.13 this also happens for currencies that have no cents, such as the Japanese yen: a price of 500 yen is charged as 50,000. Check Stripe's list of [zero-decimal currencies](https://docs.stripe.com/currencies#zero-decimal) before you sell in one.
+This also happens for currencies that have no cents, such as the Japanese yen: a price of 500 yen is charged as 50,000. Check Stripe's list of [zero-decimal currencies](https://docs.stripe.com/currencies#zero-decimal) before you sell in one.
 :::
 
 ## Deploy the configuration
 
-Click **Deploy Configuration**. It stays disabled until the required fields are set: the **Apple Merchant ID** when Apple Pay is on, and, for One-Time and Consumable, a table, **ID Field**, **Amount Field** and a currency. Deploying takes a moment. Messages show progress and "Deployed successfully!" appears at the end. Errors Nowa catches show in red under the button.
+Click **Deploy Configuration**. It stays disabled until the required fields are set: the **Apple Merchant ID** when Apple Pay is on, and, for One-Time and Consumable, a table, **ID Field**, **Amount Field** and a currency. Deploying takes a moment. Messages show progress and "Deployed successfully!" appears at the end. If a step fails, deploying stops there and its error shows in red under the button.
 
 You'll find these in your Supabase project afterwards:
 
@@ -121,11 +121,11 @@ You'll find these in your Supabase project afterwards:
 
 In your app, Nowa adds the `StripePaymentService` your buttons call and prepares the Android and iOS versions for Stripe's payment screen. That includes turning on the iOS **Camera** permission.
 
-A failed Supabase step doesn't always show an error, so open your Supabase dashboard and confirm that the tables, the functions and your two secrets (`STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`) are there.
+To double-check, open your Supabase dashboard and confirm that the tables, the functions and your two secrets (`STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`) are there.
 
 ![Supabase dashboard listing the nowa_stripe_one_time_payments and nowa_stripe_consumable_payments tables created by Deploy Configuration](/img/docs/integrations/stripe-supabase-tables.png)
 
-After any change, such as a new purchase type or a different table, click **Deploy Configuration** again. Nowa keeps your existing payment tables and the payments in them.
+After any change, such as a new purchase type or a different table, click **Deploy Configuration** again. Do the same if you set up Stripe a while ago, so your project gets the latest payment code. Nowa keeps your existing payment tables and the payments in them.
 
 ![The lower half of the Stripe page in Settings with Supabase connected. Under 3. Business Table the products table is picked, and under 4. Map Fields ID Field is id, Amount Field is price and Currency is From Column with Currency Column currency (all highlighted). Below them is the Deploy Configuration button, now enabled.](/img/docs/integrations/integrations-stripe-2.png)
 
@@ -150,7 +150,7 @@ After you deploy, ask the agent to wire the button, for example: "When the user 
 | `getPaymentStatus(recordId)`, `getPaymentDetails(recordId)` | Return the signed-in user's payment status (`pending`, `succeeded` or `failed`) or full record for the item. Same naming rule. |
 | `subscribe(priceId:)` | Starts a subscription for a Stripe Price ID and opens the payment sheet. |
 | `getSubscriptionStatus()`, `getSubscriptionDetails()` | Return the status or full record of the user's latest subscription. |
-| `cancelSubscription()` | Cancels the user's subscription at the end of the billing period. In Nowa 3.13 it fails: see [Fix common problems](#fix-common-problems). |
+| `cancelSubscription()` | Cancels the user's subscription at the end of the billing period. |
 
 ## Go live
 
@@ -159,7 +159,7 @@ Once test payments work, switch to real ones:
 1. In your Stripe Dashboard, switch from your sandbox to live mode. Live mode works only once you've verified your business with Stripe: see [Activate your account](https://docs.stripe.com/get-started/account/activate). Then, on the [API keys page](https://dashboard.stripe.com/apikeys), copy the live publishable key (`pk_live_`), and click **Reveal live key** to copy the secret key (`sk_live_`).
 2. In Nowa, submit them in **Publishable Key** and **Secret Key**.
 3. Sandbox and live mode each have their own webhooks. Create the event destination again in live mode, with the same steps and events, and submit its signing secret in **Webhook Secret**.
-4. If you use Google Pay, request production access from Google, choosing **Gateway** as the integration type: see Stripe's [Go live with Google Pay](https://docs.stripe.com/google-pay#go-live). Once Google approves your app, switch Google Pay to production, as described above.
+4. If you use Google Pay, request production access from Google, choosing **Gateway** as the integration type: see Stripe's [Go live with Google Pay](https://docs.stripe.com/google-pay#go-live). Once Google approves your app, your live publishable key switches Google Pay to production.
 5. Publish your app again. The publishable key is built into your app, so people need the new version.
 
 ## Fix common problems
@@ -170,15 +170,14 @@ Once test payments work, switch to real ones:
 | "Payment already completed for this order" | A **One-Time** item can be bought once per user. Use **Consumable** for items people buy again. |
 | A payment stays `pending` | The webhook is not reaching Supabase. Check the endpoint URL, the events selected in Stripe, that the destination sends **Snapshot** events, and **Webhook Secret**. |
 | Payments fail although everything is set up | Check your keys. Nowa saves them exactly as you paste them, so a space before or after a key breaks it. Also make sure all keys and the webhook come from the same mode (sandbox or live). |
-| `cancelSubscription()` always fails | In Nowa 3.13 the cancel function Nowa deploys to Supabase has an error, so it can't run, even when **Deploy Configuration** says "Deployed successfully!". Until a fix ships, cancel subscriptions in your Stripe Dashboard. The webhook then updates the subscription's record. |
 
 ## Remove Stripe
 
 First remove any buttons or logic that use `StripePaymentService`, so nothing in your app still points at Stripe. Then turn **Enabled** off. Nowa takes the Stripe settings and `StripePaymentService` out of your app.
 
-Nowa also undoes the changes Stripe made to your Android and iOS app settings, such as Apple Pay, but in Nowa 3.13 only if you ran **Deploy Configuration** since you last opened the project. If you didn't, those settings stay. Ask Nowa AI in **Agent** mode to clean them up, for example: "Remove the Android and Apple Pay settings Stripe added to my app." Then run your app on a device to check it still starts. People who code can follow the checklist in [What Nowa adds to your code](../code/generated-code.md#stripe).
+Nowa also undoes the changes Stripe made to your Android and iOS app settings, such as Apple Pay, but only if you ran **Deploy Configuration** since you last opened the project. If you didn't, those settings stay. Ask Nowa AI in **Agent** mode to clean them up, for example: "Remove the Android and Apple Pay settings Stripe added to my app." Then run your app on a device to check it still starts. People who code can follow the checklist in [What Nowa adds to your code](../code/generated-code.md#stripe).
 
-The iOS **Camera** permission (**Settings** → **General** → **Permissions**) and your values in **Constants** stay. Your Supabase project isn't touched. Delete its tables, functions and secrets yourself if you no longer need them.
+The iOS **Camera** permission (**Project settings** → **General** → **Permissions**) and your values in **Constants** stay. Your Supabase project isn't touched. Delete its tables, functions and secrets yourself if you no longer need them.
 
 ## Next steps
 

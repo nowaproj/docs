@@ -60,7 +60,7 @@ The questions are labeled **Question 1 of 4** and so on. Click an answer and Now
 
 ## Log out
 
-Click the logout icon next to your name at the bottom of the dashboard sidebar. Inside a project, click your avatar in the top bar and choose **Logout**. Your cloud projects stay in your account, ready for the next time you sign in.
+Click the logout icon next to your name at the bottom of the dashboard sidebar. Inside a project, click your avatar at the bottom of the left sidebar and choose **Log out**. Your cloud projects stay in your account, ready for the next time you sign in.
 
 ## Next steps
 

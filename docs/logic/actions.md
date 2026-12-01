@@ -121,7 +121,7 @@ These categories are in the menu that opens when you click **+** in Circuit, and
 
 | Category | What's inside |
 |---|---|
-| **MATERIAL** | Dialogs, sheets and pickers (see [popups](popups.md)), plus `showAboutDialog`, a ready-made dialog with your app's name, a version if you fill one in, and a button that lists the licenses of the software your app uses. |
+| **MATERIAL_UI** | Dialogs, sheets and pickers (see [popups](popups.md)), plus `showAboutDialog`, a ready-made dialog with your app's name, a version if you fill one in, and a button that lists the licenses of the software your app uses. |
 | **DART:CORE** | `print`, and `Future` for waiting. |
 | **DART:ASYNC** | `Timer`. To repeat steps, make one with **Create...** (above). |
 | **SERVICES** | `Clipboard`, `HapticFeedback`, `SystemNavigator` and `SystemSound`. |

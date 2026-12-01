@@ -2,25 +2,25 @@
 title: Connect your own AI agent
 description: Let Claude Code, Claude Desktop or Cursor open your Nowa projects, see your board and build with Nowa's own tools while the board updates live.
 sidebar_label: Connect your own agent
-keywords: [external agent, connect external agent, MCP server, Claude Code, Claude Desktop, Cursor, bring your own agent, coding agent, MCP, mcp.json, add_image_assets, enterprise]
+keywords: [external agent, connect external agent, MCP server, Claude Code, Claude Desktop, Cursor, bring your own agent, coding agent, MCP, mcp.json, add_image_assets, monorepo]
 ---
 
 Already work with a coding agent? Connect Claude Code, Claude Desktop or Cursor to the Nowa desktop app, and it can open your projects, see your board and build with Nowa's own tools. Your board updates while it works, so you can watch every change land and keep editing visually as you go.
 
-<Badge type="enterprise" /> <Badge type="desktop" />
+<Badge type="desktop" />
 
 ## Before you start
 
-- Use the Nowa [desktop app](../get-started/desktop-app.md), signed in with an account that has access. Connecting your own agent is **Enterprise only** for now. To get access, email `team@nowa.dev` and the Nowa team will set you up.
+- Use the Nowa [desktop app](../get-started/desktop-app.md), signed in with an account that has access to external agents. It's open to a few accounts for now: to get access, email `team@nowa.dev` and the Nowa team will set you up.
 - Use Claude Code, Claude Desktop, Cursor or another coding agent that can add an MCP server by URL. An MCP server is the standard connection point that lets an AI agent use another app's tools, and the Nowa desktop app runs one for you.
 - For Claude Code, you'll run one command in a terminal, the command-line app on your computer (such as Terminal on macOS).
 
-Until your account has access, the **⋮** menu in the **AI Assistant** header doesn't show **Connect External Agent**. Nowa rechecks your account's access while it runs, so access starts and stops without a restart.
+Until your account has access, the **⋮** menu at the top of the **Assistant** panel doesn't show **Connect External Agent**. In the web app, the entry explains how to connect through the desktop app. Nowa rechecks your access while it runs, so access starts and stops without a restart.
 
 ## Connect your agent
 
 1. In the desktop app, open a project.
-2. Click **⋮** in the **AI Assistant** header, then **Connect External Agent**.
+2. Click **⋮** at the top of the **Assistant** panel, then **Connect External Agent**.
 3. Copy what your agent needs. The copy button next to each field confirms with a message such as "Claude Code copied".
    - **Claude Code**: copy the **Claude Code** command. In a terminal, go to the folder you start Claude Code from, paste the command and press <kbd>Enter</kbd>. Claude Code confirms with a line that starts with "Added".
    - **Other agents**: copy the **MCP Server URL**, paste it into your agent, and ask it to add Nowa as an MCP server. For Cursor, see [Add Nowa to Cursor](#add-nowa-to-cursor).
@@ -44,6 +44,8 @@ claude mcp add --transport http nowa --scope user "<MCP Server URL>"
 Your agent may ask your permission before it uses a Nowa tool, as it does for any MCP server. Approve it to let your agent work.
 
 The URL stays the same on this computer, so you only set up your agent once.
+
+The dialog also shows how many calls your plan has left, such as "25 of 30 calls left today": click it to open **Usage**. When they run out, Nowa refuses your agent's calls until the period resets.
 
 :::warning
 The URL contains a secret token and gives access to your projects. Keep it out of shared configs.
@@ -73,22 +75,29 @@ Your agent gets Nowa's building rules when it connects, so its changes fit the v
 
 | Group | Tools | What your agent can do |
 |---|---|---|
-| Projects | `list_projects`, `open_project`, `current_project` | List your local and cloud projects (cloud projects need you signed in), open one in the Nowa window, and check which one is open. Switching saves the open project first. |
+| Projects | `list_projects`, `open_project`, `current_project` | List your local and cloud projects (cloud projects need you signed in), open one in the Nowa window, and check which one is open. In a project with several packages, pick the package to edit. Switching saves the open project first. |
 | Orientation | `get_project_overview`, `get_guidelines`, `get_theme` | Read your screens and components, the home screen, the theme, an outline of your code, your **Custom Instructions**, the problem counts, what is open and selected, and Nowa's building rules. |
-| Board | `get_selection`, `get_widget_tree`, `open_in_canvas`, `screenshot`, `save_project` | See what you selected, read the widget tree (what the **Outline** shows), show a screen or widget on your board, take a screenshot, and save. A screenshot also reports build errors, overflows (content that doesn't fit) and placeholders. Saving restarts the Nowa Run preview if it is running. |
-| Setup | `set_permissions`, `add_image_assets` | Add or remove app permissions, the way the **Permissions** panel does. Add images from links or files on your computer to your project's images, ready to use. PNG, JPG, GIF, WebP, BMP and SVG work, up to 20 images per call and 20 MB each. |
-| Editing | `read_file_content`, `inspect`, `list_project_files`, `search_code`, `grep_files`, `write_top_level_code`, `write_class_member`, `remove_declaration`, `replace_expression`, `edit`, `write`, `analyze`, `read_logs`, `packages`, `download_font`, `model_generation_instructions` | The same tools Nowa AI uses: read and search your code, create and change screens, components, models and functions, edit other files, check problems and logs, manage packages and add Google fonts. |
+| Board | `get_selection`, `get_widget_tree`, `open_in_canvas`, `screenshot`, `save_project`, `list_boards`, `get_board`, `place_on_board` | See what you selected, read the widget tree (what the **Outline** shows), show a screen or widget on your board, take a screenshot, and save. List your boards, see what's on one and place widgets on it. A screenshot also reports build errors, overflows (content that doesn't fit) and placeholders. Saving restarts the Nowa Run preview if it is running. |
+| Setup | `set_permissions`, `add_image_assets` | Add or remove app permissions, the way **Permissions** in project settings does. Add images from links or files on your computer to your project's images, ready to use. PNG, JPG, GIF, WebP, BMP and SVG work, up to 20 images per call and 20 MB each. |
+| Editing | `read_file_content`, `inspect`, `list_project_files`, `search_code`, `grep_files`, `write_top_level_code`, `write_class_member`, `remove_declaration`, `replace_expression`, `edit`, `write`, `move_file`, `analyze`, `read_logs`, `read_build_log`, `git`, `packages`, `set_up_languages`, `download_font`, `model_generation_instructions` | The same tools Nowa AI uses: read and search your code, create and change screens, components, models and functions, edit, move and rename other files, check problems, app logs and the log of a failed build, use Git, manage packages, set up your app's languages and add Google fonts. |
 
 Give `add_image_assets` image links, such as the ones your agent gets from Figma's own MCP, and Nowa downloads the images for you.
+
+Nowa's building rules also have your agent place each new screen or component on your board in a row of its own, with its states, such as Loading, Empty and Error, beside it. Previews and sample data go in a `design` folder, so your app ships only the real widgets.
+
+<video controls playsInline preload="metadata" width="100%">
+  <source src="/videos/whats-new/3.14.1-agent-board-rows.mp4" type="video/mp4" />
+</video>
 
 Some safeguards keep your app working:
 
 - Code that Nowa can't read (it doesn't parse) is refused instead of saved.
 - An edit can't land on the wrong widget if the design changed in the meantime.
-- Nowa builds your app's main iOS and Android settings files from your project settings, so direct edits to those two files are refused. For permissions, your agent uses `set_permissions` instead. Working in the code? See [What Nowa adds to your code](../code/generated-code.md#project-files).
+- Your agent can edit your app's main iOS and Android settings files, but permissions go through `set_permissions`, and edits to Nowa's own project settings and to generated translation files are refused. Working in the code? See [What Nowa adds to your code](../code/generated-code.md#project-files).
+- In a project with several packages, your agent edits the package open in Nowa. Before it changes a file outside it, like your developers' app, Nowa asks in **Edit a file outside &lt;package&gt;?**: **Allow** lets it change that file until you close the project, and **Cancel** leaves the file as it is. See [Work with a monorepo](../code/import.md#work-with-a-monorepo).
 - Calls run one at a time. Opening a project gives up after 3 minutes.
 
-Some parts of Nowa AI's chat aren't available to a connected agent: tasks, clarifying questions, suggested next steps, bug reports, saving chat attachments and API generation from cURL.
+Some parts of Nowa AI's chat aren't available to a connected agent: tasks, clarifying questions, suggested next steps, bug reports, saving chat attachments, and Nowa AI's web searches and API test calls.
 
 ## If the dialog says the server isn't running
 

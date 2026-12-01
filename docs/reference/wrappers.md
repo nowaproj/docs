@@ -11,7 +11,7 @@ A wrapper goes around a widget and gives it one extra ability, while the widget 
 1. Select the widget on the board or in the **Outline**.
 2. In **Details**, scroll to the bottom and click **Add Wrapper**. A search list opens with the hint **Search for a wrapper**.
 3. Type part of the name, such as `pad` or `scroll`, then click the wrapper or press <kbd>Enter</kbd>.
-4. Set it up in its new section, below the widget's own settings.
+4. Its section appears below the widget's own settings, showing what it sets, such as **Padding 8**. Click it to open it and set it up.
 
 **Add Wrapper** shows only when exactly one widget is selected. Feel free to experiment: <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Z</kbd> takes a wrapper away again.
 
@@ -25,9 +25,13 @@ For example, say a widget has a **Container** wrapper and a **Padding** wrapper.
 
 To move a wrapper, hover over its section header and drag the grip icon (six dots) up or down. A colored line shows where it will land.
 
+To see the layers, point at a wrapper's section: the board outlines that layer, with what it sets. Hold <kbd>Ctrl</kbd> (<kbd>Control</kbd> on a Mac) and point at a widget to see all its layers at once.
+
 ## Remove a wrapper
 
 Hover over the wrapper's section header, click the **...** button and choose **Remove**. Only the wrapper goes: the widget inside stays. Changed your mind? <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Z</kbd> undoes adding, moving or removing a wrapper.
+
+Several wrappers, such as a **Padding**, a **Clip radius** and a **Container**, can often be one. Right-click the widget and choose **Simplify wrappers** to fold them into one **Container** where that looks the same. Rounding or turning a widget on the board also writes into one **Container** around it, which Nowa adds the first time.
 
 ## The wrappers you'll use most
 
@@ -40,7 +44,7 @@ These seven come up again and again. Each section says what the wrapper does, wh
 - It starts at 8 on every side. The first field sets the space on the left and right, the second the space on the top and bottom.
 - For a different value on each side, click **Individual padding**, the button next to the fields. You then get left, top, right and bottom. Click it again to go back to two fields.
 - Values can't go below 0.
-- On a Group, the first Padding shows in the Group's own **Padding** row instead of in a section of its own.
+- You can also drag it on the board: point at the selected widget's padding and drag its edge. See [Shape widgets on the board](../design/select-and-edit.md#shape-widgets-on-the-board).
 
 Where you put it matters: inside or outside a colored box gives a different look. See [Reorder wrappers](#reorder-wrappers).
 
@@ -109,7 +113,7 @@ No ripple when you tap an **Ink Well**? A filled widget, such as a Container wit
 
 ### Text Direction {#text-direction}
 
-**Text Direction** sets the reading direction for everything inside it. Pick `rtl` (right to left) for languages such as Arabic and Hebrew, or keep `ltr` (left to right), the default.
+**Text Direction** sets the reading direction for everything inside it. Pick `rtl` (right to left) for languages such as Arabic and Hebrew, or keep `ltr` (left to right), the default. A translated app flips for these languages by itself.
 
 It does more than move text: rows inside it also lay out their widgets from right to left, so the first widget in a row moves to the right. Add it to a screen's main widget to set the direction for the whole screen. A single Text widget also has its own **Text Direction** setting. See [Languages and right-to-left text](../design/localization.md#show-text-right-to-left).
 

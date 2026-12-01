@@ -2,7 +2,7 @@
 title: Manage your Supabase backend
 description: Save your Supabase backend into your project, rebuild it on another Supabase project, let Nowa AI manage it, or disconnect Supabase.
 sidebar_label: Manage your backend
-keywords: [Supabase backend, Pull Backend Files, Set up Backend, Set up Supabase backend, migrations, edge functions, storage buckets, supabase folder, Connect app with AI, Fix with AI, Disconnect, Supabase MCP, SupabaseService, template backend, copy project, Edge Function Secrets]
+keywords: [Supabase backend, Pull backend files, Set up backend, Set up Supabase backend, migrations, edge functions, storage buckets, supabase folder, Connect app with AI, Fix with AI, Disconnect, Supabase MCP, SupabaseService, template backend, copy project, Edge Function Secrets]
 ---
 
 Your app's backend is everything behind its screens: the tables and access rules in your Supabase project, its edge functions and its storage buckets. Nowa can save that backend into your project so it travels with your app, rebuild it on another Supabase project (handy for templates and copies), and let Nowa AI keep working on it.
@@ -15,13 +15,13 @@ Your app's backend is everything behind its screens: the tables and access rules
 
 ## Before you start
 
-- [Connect Supabase](connect.md) with **Connect**. Pulling and setting up a backend work through your Supabase account, so if you connected with **Use Keys**, Nowa opens the authorization step first.
+- [Connect Supabase](connect.md) with **Connect**. Pulling and setting up a backend work through your Supabase account, so if you connected with **Use API keys**, Nowa opens the authorization step first.
 
 ## Save your backend into the project
 
-**Pull Backend Files** copies your Supabase backend into a `supabase` folder in your Nowa project. Use it when the backend should travel with the project, for example before you share it, copy it or turn it into a template. If you use [Git](../../code/git.md), commit that folder with your project, as Nowa suggests when it's done.
+**Pull backend files** copies your Supabase backend into a `supabase` folder in your Nowa project. Use it when the backend should travel with the project, for example before you share it, copy it or turn it into a template. If you use [Git](../../code/git.md), commit that folder with your project, as Nowa suggests when it's done.
 
-1. Click ⋮ in the **Supabase** panel, then **Pull Backend Files**.
+1. Click **More** (⋯) in the **Supabase** tab of the **Data** panel, then **Pull backend files**.
 2. Click **Pull** in the **Pull backend files** dialog.
 3. When **Backend files pulled** appears, click **Done**. The dialog reports how many migrations, edge functions and storage buckets it wrote.
 
@@ -33,7 +33,7 @@ If Nowa shows **Pull failed** on a Supabase project that has no migration histor
 
 ## Set up a backend that came with a project
 
-Some projects come with a backend: a template, a copy of someone's project, or one you saved with **Pull Backend Files**. **Set up Backend** builds that backend on your own Supabase project, so the app finds the tables, edge functions and buckets it expects.
+Some projects come with a backend: a template, a copy of someone's project, or one you saved with **Pull backend files**. **Set up backend** builds that backend on your own Supabase project, so the app finds the tables, edge functions and buckets it expects.
 
 1. Connect Supabase with **Connect**. If the project has migration files that your Supabase project hasn't applied yet, Nowa opens **Set up Supabase backend**. It tells you how many migrations it will apply.
 2. Click **Set up**. Click **Skip** to do it later.
@@ -42,19 +42,19 @@ Some projects come with a backend: a template, a copy of someone's project, or o
 
 ![The Set up Supabase backend dialog that opens right after connecting a project that has migration files. The message says Nowa will create the tables, edge functions and storage buckets on the Supabase project you just connected (2 migrations), and the Skip and Set up buttons are highlighted.](/img/docs/integrations/integrations-supabase-backend-1.png)
 
-To run it later, click ⋮, then **Set up Backend**. The item appears when Nowa finds migration files in the project, which it checks when you connect and after you pull. After you reopen the project it's missing until Nowa checks again: click ⋮ → **Change API Keys** → **Connect**, then **Select** the same Supabase project. If nothing is left to apply, no dialog opens.
+To run it later, click **More**, then **Set up backend**. The item appears when the project has migration files. If nothing is left to apply, Nowa says "This project's backend is already set up."
 
-If you connected with **Use Keys**, Nowa asks you to authorize first. Afterward, click ⋮, then **Set up Backend** again.
+If you connected with **Use API keys**, Nowa asks you to authorize first. Afterward, click **More**, then **Set up backend** again.
 
 ![The Backend ready dialog after Set up. Highlighted: the summary line 1 migrations applied, the reminder that the app still runs on the data it shipped with, and the setup note that auth provider settings and secrets are not included. The Done and Connect app with AI buttons are below.](/img/docs/integrations/integrations-supabase-backend-2.png)
 
-**Backend ready** lists what Nowa did: how many migrations it applied, edge functions it deployed and buckets it created, or "Your backend was already up to date." It also shows the setup note that came with the backend. For a backend you saved with **Pull Backend Files**, the note reads: "Auth provider settings and secrets are not included; configure them manually after setup." To finish, set them up in your Supabase project: sign-in settings under **Authentication** → **Sign In / Providers** (see [Sign users in with Supabase](auth.md)), and secrets on the **Edge Function Secrets** page, where you enter each **Key** and **Value** and click **Save**.
+**Backend ready** lists what Nowa did: how many migrations it applied, edge functions it deployed and buckets it created, or "Your backend was already up to date." It also shows the setup note that came with the backend. For a backend you saved with **Pull backend files**, the note reads: "Auth provider settings and secrets are not included; configure them manually after setup." To finish, set them up in your Supabase project: sign-in settings under **Authentication** → **Sign In / Providers** (see [Sign users in with Supabase](auth.md)), and secrets on the **Edge Function Secrets** page, where you enter each **Key** and **Value** and click **Save**.
 
-The dialog also reminds you that your app still runs on the data it shipped with. Click **Connect app with AI** to switch it to your new backend. Nowa opens the **AI Assistant**, turns on the Supabase connector and sends a ready-made prompt for you, so this uses Nowa AI.
+The dialog also reminds you that your app still runs on the data it shipped with. Click **Connect app with AI** to switch it to your new backend. Nowa opens the **Assistant** panel, turns on the Supabase connector and sends a ready-made prompt for you, so this uses Nowa AI.
 
-If a step fails, the dialog says **Setup stopped** and names the step. Click **Fix with AI** to open Nowa AI with a ready-made prompt, or **Close** to stop. After a fix, run **Set up Backend** again from ⋮.
+If a step fails, the dialog says **Setup stopped** and names the step. Click **Fix with AI** to open Nowa AI with a ready-made prompt, or **Close** to stop. After a fix, run **Set up backend** again from **More**.
 
-In Nowa 3.13, a backend with two or more migrations can stop after the first one with `duplicate key value violates unique constraint "schema_migrations_pkey"`. Nothing needs fixing: click **Close**, then ⋮ → **Set up Backend** again, and Nowa carries on with the migrations that are left. Repeat until **Backend ready** appears.
+A backend with two or more migrations can stop after the first one with `duplicate key value violates unique constraint "schema_migrations_pkey"`. Nothing needs fixing: click **Close**, then **More** → **Set up backend** again, and Nowa carries on with the migrations that are left. Repeat until **Backend ready** appears.
 
 ## Let Nowa AI manage your backend {#nowa-ai}
 
@@ -62,7 +62,7 @@ With the Supabase connector on, Nowa AI can look at your backend and change it: 
 
 ## Disconnect Supabase {#disconnect-supabase}
 
-1. Click ⋮ in the **Supabase** panel, then **Disconnect**.
+1. Click **More** in the **Supabase** tab, then **Disconnect**.
 2. Confirm with **Yes**. Nowa asks "Are you sure you want to disconnect from supabase?" and warns that it will remove all queries and storage functions from your project.
 
 Nowa removes all your Supabase functions from the project, and your app no longer starts Supabase when it opens. Your Supabase project and its data, your data models, the saved URL and anon key in **Constants** and your saved `supabase` folder stay as they are.

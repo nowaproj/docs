@@ -15,7 +15,7 @@ Push notifications reach people even when your app is closed: an order update, a
 
 ## Turn on push notifications
 
-1. Open **Settings** → **Integrations** → **Firebase** and turn on **Push Notifications (FCM)**.
+1. Open **Project settings** → **Integrations** → **Firebase** and turn on **Push Notifications (FCM)**.
 2. The first time, Nowa opens **Add Missing Dependencies**: "Package flutter_local_notifications requires the following dependencies", with the Android permission `RECEIVE_BOOT_COMPLETED` in the list (it lets your app know when the phone has restarted). Click **Add**. The **Test Push Notifications** box appears below the switch.
 3. For iPhones and iPads, do the Apple setup in [Set up notifications for iPhone](#set-up-notifications-for-iphone).
 4. Run or publish your app again, so the new version includes notifications. See [Publish to Google Play](../../publish/android.md) and [Publish to the App Store](../../publish/ios.md).
@@ -28,7 +28,7 @@ Once your app has notifications, it asks people for permission to show them when
 
 | Platform | What to know |
 |---|---|
-| iPhone and iPad | Needs the Apple setup below. Nowa adds the background settings iOS needs to receive notifications the next time it rebuilds your app's iOS settings file, for example when you change an iOS permission. So before your first iPhone build, turn on an iOS permission your app doesn't use and turn it off again in [Permissions](../../account/project-settings.md#set-permissions), or ask Nowa AI in **Agent** mode to check that these settings are there. |
+| iPhone and iPad | Needs the Apple setup below. Nowa adds the background settings iOS needs to receive notifications. |
 | Android | Nowa turns on an Android build setting that the notification tools need. |
 | Web | Nowa doesn't set up push notifications for the web version of your app. |
 
@@ -65,7 +65,7 @@ If your app's identifier isn't registered yet, register it as [Register your bun
 - **In the macOS desktop app**, the **Open Xcode Workspace** link under the switch opens your project in Xcode. It works for local projects, whose files are on your Mac.
 - **If you don't use Xcode**, ask Nowa AI in **Agent** mode, for example: "Add the Push Notifications capability to my iOS app, the way Xcode's Signing & Capabilities does." Nowa can't check this part for you, so after your next iOS build, send a test notification to an iPhone to confirm it works. If something breaks, **Restore Checkpoint** undoes the AI's changes.
 
-If your app also takes Apple Pay through [Stripe](../stripe.md), add the capability again after each **Deploy Configuration** there: in Nowa 3.13, deploying rewrites the file that holds your app's capabilities and leaves push notifications out.
+If your app also takes Apple Pay through [Stripe](../stripe.md), add the capability again after each **Deploy Configuration** there: deploying rewrites the file that holds your app's capabilities and leaves push notifications out.
 
 The official guides have more detail: Firebase's [Upload your APNs authentication key](https://firebase.google.com/docs/cloud-messaging/flutter/client#upload-authentication-key), and Apple's [Create a private key](https://developer.apple.com/help/account/keys/create-a-private-key/) and [Enable app capabilities](https://developer.apple.com/help/account/identifiers/enable-app-capabilities/).
 
@@ -92,11 +92,7 @@ Nowa sends the test with your Google sign-in. If sending fails, a red message sh
 - "Network error occurred. Please check your connection."
 - "Unknown error occurred while sending notification."
 
-:::warning
-If Google no longer accepts Nowa's sign-in when you send, for example because it expired, Nowa disconnects Firebase from your project and the page returns to **Connect Firebase**. Only your Firestore collections and queries stay. Connect again, then turn **Authentication** and **Push Notifications (FCM)** back on.
-
-Google's sign-in expires after about an hour. To be safe, click **Refresh/Update apps and config files** before you send. If the page then shows **Connect Firebase**, click **Continue with Google** and sign in: that keeps your project connected.
-:::
+Google's sign-in expires after about an hour. If it has, Nowa says "Your Google sign-in expired. Sign in again to send a test notification." and the page shows **Continue with Google**. Sign in with the same account and send again. Your project stays connected.
 
 ## What a notification looks like
 

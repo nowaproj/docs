@@ -54,7 +54,7 @@ On the board, <kbd>Shift</kbd> + <kbd>A</kbd> (**Add auto layout** in the right-
 
 ![The Group section of Details for the home screen after switching to a Row: the three layout buttons (Stack, Row, Column) are highlighted with the Row arrow on, and below them the Alignment grid, Main Axis Size (max), Spacing (Fixed), Gap, Children and Padding.](/img/docs/design/design-layout-1.png)
 
-To add space inside the group, between its edges and its widgets, click **Add Wrapper** and choose [**Padding**](../reference/wrappers.md#padding). You can then also drag the padding's edge on the board (see [Shape widgets on the board](select-and-edit.md#shape-widgets-on-the-board)).
+To add space inside the group, between its edges and its widgets, click **Add Wrapper** and choose [**Padding**](../reference/wrappers.md#padding). On a screen, the new section lands below **Screen**, around the whole screen, so drag it up to just below **Group**. You can then also drag the padding's edge on the board (see [Shape widgets on the board](select-and-edit.md#shape-widgets-on-the-board)).
 
 Point at the section and a **⋯** button appears to the left of the three buttons. Its **Replace with...** swaps the group for another widget.
 

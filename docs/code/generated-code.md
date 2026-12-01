@@ -165,7 +165,7 @@ To add and use files, see [Images, videos and other files](../design/assets.md).
 - **Upload Image**, when you choose an asset for a widget, saves the file in `assets/` and selects it.
 - **A pasted image** is saved as `assets/pasted_image_<id>`, with its own file extension, and Nowa places an Image widget where your pointer is.
 - **Images from AI.** Images that Nowa AI saves from your chat attachments, and images a connected external agent adds with `add_image_assets`, go in `assets/images/`.
-- **`pubspec.yaml`.** Nowa lists each folder of `assets/` that holds files under `flutter:` → `assets:`, `assets/` itself and the folders in it at any depth, such as `assets/images/`. Whenever you import a file, pick a font or change a package, it adds new folders and drops `assets/` folders that are gone. Everything else you declared stays, such as other folders, single files and `path:` entries. A folder of only fonts isn't listed: fonts go under `fonts:`, as in [Fonts and icons](#fonts-and-icons).
+- **`pubspec.yaml`.** Nowa lists under `flutter:` → `assets:` every folder of `assets/` that holds files, `assets/` itself included, at any depth, such as `assets/images/`. Whenever you import a file, pick a font or change a package, it adds new folders and drops `assets/` folders that are gone. Everything else you declared stays, such as other folders, single files and `path:` entries. A folder of only fonts isn't listed: fonts go under `fonts:`, as in [Fonts and icons](#fonts-and-icons).
 
 ## Translations {#localization}
 
@@ -387,7 +387,6 @@ To set it up, see [Accept payments with Stripe](../integrations/stripe.md).
 ### Turn on Stripe
 
 - **Enabled** adds the `flutter_stripe` package, the start-up line `Stripe.publishableKey = AppConstants.stripePublishableKey;` and the constants `stripePublishableKey`, `stripeMerchantName` and `stripeMerchantCountryCode`, and sets `platform :ios, '15.0'` at least in `ios/Podfile`. After a **Deploy Configuration** with Apple Pay on and a merchant ID, `main()` also sets `Stripe.merchantIdentifier`.
-- `flutter_stripe` 15 is built on `material_ui`, so in a project not yet updated for Flutter 3.50.1, **Enabled** offers that update first (see [Packages](#packages)).
 - Your other choices (purchase types, table and column mapping, currency and wallets) are stored under `stripe_integration` in `.nowa/settings.json`.
 - **Secret Key** and **Webhook Secret** don't go into your app. Nowa stores them in your Supabase project as the edge function secrets `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`.
 - Every key is saved exactly as typed, without trimming spaces.
@@ -453,7 +452,7 @@ To set it up, see [In-app purchases with RevenueCat](../integrations/revenuecat.
 | `configureRevenuecat()` | Picks the key for the platform (Apple, Android or web) and calls `Purchases.configure(PurchasesConfiguration(apiKey))`. |
 | `fetchOfferings()` | Returns your offerings as a `Future<Offerings?>`, or `null` if the request fails. |
 | `purchasePackage(PurchaseParams purchase)` | Buys a package through `Purchases.purchase`. |
-| `restorePurchases()` | Restores the user's purchases through `Purchases.restorePurchases()` and returns their `CustomerInfo`, or `null` if it fails. Call it from a tap, such as a "Restore purchases" button. A project that turned RevenueCat on before Nowa had it gets it when you turn RevenueCat off and on. |
+| `restorePurchases()` | Restores the user's purchases through `Purchases.restorePurchases()` and returns their `CustomerInfo`, or `null` if it fails. A project that turned RevenueCat on before Nowa had it gets it when you turn RevenueCat off and on. |
 
 - These work with RevenueCat's own types, so for purchase flows beyond the paywall, ask Nowa AI or write the code yourself ([Write your own code](custom-code.md)).
 - Nowa doesn't add Apple's In-App Purchase capability to your iOS project. See [Before you publish](../integrations/revenuecat.md#before-you-publish).
@@ -513,11 +512,10 @@ Turning on **Enabled** adds the `app_links` package. From then on, each time Now
 
 | Field | Opens your app from | Where Nowa writes it |
 |---|---|---|
-| **URL Scheme** | Links like `myapp://products/12` | `Info.plist`, as a `CFBundleURLTypes` entry, and the Android manifest, as an intent filter for the scheme, as soon as you save it. |
+| **URL Scheme** | Links like `myapp://products/12` | `Info.plist`, as a `CFBundleURLTypes` entry (in one array with [Google sign-in's](#google-sign-in), so both work), and the Android manifest, as an intent filter for the scheme, as soon as you save it. |
 | **Host** | Links like `https://example.com/...` | The Android manifest only, as an App Links intent filter with `android:autoVerify="true"`. A path after the domain, as in `example.com/app`, becomes `android:pathPrefix="/app"`. |
 
 - **No iOS Universal Links.** Nowa doesn't add the associated-domains entitlement, so web links open your app on Android only until you set up Universal Links yourself ([Apple's guide](https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app)). On Android, `autoVerify` makes the system check that you own the domain, so your site must serve the verification file ([Android's guide](https://developer.android.com/training/app-links)).
-- **With Google sign-in.** Google sign-in, standalone or through Firebase, also adds a URL scheme once its client ID is saved. Nowa puts both in one `CFBundleURLTypes` array in `Info.plist`, so both work.
 - **Reading the link is up to your code.** Nowa registers the links and adds `app_links`, but it doesn't generate code that reads an incoming link. Your app's logic has to read it and open the right screen.
 - Turning **Enabled** off removes the package and the entries Nowa added to the Android and iOS files.
 

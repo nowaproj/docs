@@ -94,7 +94,7 @@ Some parts of Nowa AI's chat aren't available to a connected agent: tasks, clari
 
 ## Work in your team's monorepo
 
-In a project that holds several packages, such as your team's app and its UI package, your agent edits the package open in Nowa. Before it changes a file outside that package, like your developers' app, Nowa asks you: **Edit a file outside &lt;package&gt;?** names the file. Click **Allow** to let it, for that file until you close the project, or **Cancel** to keep the file as it is. Nowa AI asks the same way. See [Work with a monorepo](../code/import.md#work-with-a-monorepo).
+In a project that holds several packages, such as your team's app and its UI package, your agent edits the package open in Nowa. Before it changes a file outside that package, like your developers' app, Nowa asks you first, in a dialog titled **Edit a file outside &lt;package&gt;?** that names the file. Click **Allow** to let it change that file until you close the project, or **Cancel** to keep the file as it is. Nowa AI asks the same way. See [Work with a monorepo](../code/import.md#work-with-a-monorepo).
 
 A UI package holds your team's widgets and screens without an app of its own. There, your agent works the way a designer would:
 

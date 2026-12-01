@@ -90,7 +90,7 @@ Nowa lists route problems, such as two routes with the same path, a route withou
 
 ## Older projects that use the Navigator {#switch-an-older-project-to-gorouter}
 
-Older projects use Flutter's Navigator instead of GoRouter. Their screens have no **Route Settings** and they have no Router panel: you open a screen by picking it in a **Navigator** node, as in [Use the Navigator](./navigation.md#use-the-navigator). Nowa doesn't switch an existing project to GoRouter, so deep links, real web addresses with a working back button and redirects such as a login check need a GoRouter project, like every new one.
+Older projects use Flutter's Navigator instead of GoRouter. Their screens have no **Route Settings** and there's no Router panel: you open a screen by picking it in a **Navigator** node, as in [Use the Navigator](./navigation.md#use-the-navigator). Nowa doesn't switch an existing project to GoRouter, so deep links, real web addresses with a working back button and redirects such as a login check need a GoRouter project, like every new one.
 
 ## Next steps
 

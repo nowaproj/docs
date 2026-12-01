@@ -2,7 +2,7 @@
 title: Build reusable components
 description: Turn any widget into a component you can reuse across screens, give each copy its own content with params, and update every copy by editing it once.
 sidebar_label: Components
-keywords: [component, components, reusable widget, instance, instances, main component, detach, params, parameters, create component, library, widgets panel, files panel, stateful, reuse, copy as new widget, unique name]
+keywords: [component, components, reusable widget, instance, instances, main component, edit component, editing, done, detach, params, parameters, create component, library, widgets panel, files panel, stateful, reuse, copy as new widget, unique name]
 ---
 
 A component is a widget you build once and use as often as you like. Change it in one place and every copy changes with it, so your app stays consistent without hunting down each copy.
@@ -28,8 +28,8 @@ Your new component now shows up in the [Library](library.md) under **Project**, 
 
 To add an instance:
 
-- Drag it from the [Library](library.md) onto the board or into a screen. Find it under **Project**. The default filter already lists components.
-- Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>, type its name, check the highlighted result and press <kbd>Enter</kbd>. The Library puts it where your pointer last was. To see only components, choose **Components** in **Filter**. See [Add widgets](add-widgets.md).
+- Drag it from the [Library](library.md) onto the board or into a screen. Find it under **Project**.
+- Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>, type its name, check the highlighted result and press <kbd>Enter</kbd>. The Library puts it where your pointer last was. See [Add widgets](add-widgets.md).
 - Copy an instance and paste it, or hold <kbd>Alt</kbd>/<kbd>Option</kbd> and drag it.
 
 Instances have a purple label in the [Outline](outline.md), so you can tell them apart from plain widgets.
@@ -38,19 +38,21 @@ Instances have a purple label in the [Outline](outline.md), so you can tell them
 
 Some changes should reach every instance, and some only one. Here's how to make each kind.
 
-- **Change the component for everyone.** Drag it from the **Library** onto empty board space and click its title, or double-click it in the **Library** (or press <kbd>Enter</kbd> on it) to open it on its own. Edit it like any widget, and every instance updates. Wrappers count too: a wrapper such as **Padding** or **Container** that you add while the component's own board item is selected (or while it's open on its own) goes inside the component, so every instance gets it. A wrapper you add to one instance on a screen wraps only that instance.
-- **Edit inside an instance.** You can also select a widget inside an instance right where it is: double-click the instance on the board to go one level deeper, or expand the instance in the [Outline](outline.md) and pick the widget. If the row has nothing to expand, edit the component itself instead. Change the widget in **Details**. It belongs to the component, so every instance updates. To get back to the whole instance, click the component's name, the first crumb at the top of **Details**. The component's top widget has no crumbs, so click the instance's row in the **Outline** instead.
-- **Set values for one instance.** Select the instance inside a screen. **Details** lists the component's params. Change them there, and only this instance changes.
-- **Break the link.** Right-click an instance and choose **Detach**. It turns into plain widgets, and later changes to the component no longer reach it. In Nowa 3.13 the values you set on that instance are lost, and widgets linked to a param show a red box such as "[title] is not found": see [Detach loses an instance's param values](../troubleshooting/known-issues.md#detach).
+- **Change the component for everyone.** Drag it from the **Library** onto empty board space, or double-click it in the **Library** (or press <kbd>Enter</kbd> on it) to open it on its own. There it's open like a screen: edit it like any widget, and every instance updates. Wrappers count too: a wrapper such as **Padding** or **Container** that you add while the component's own board item is selected (or while it's open on its own) goes inside the component, so every instance gets it. A wrapper you add to one instance on a screen wraps only that instance.
+- **Edit inside an instance.** Inside a screen, an instance is one piece, like an instance in a design tool: a click selects all of it. Double-click it to go inside, on the widget under your pointer, or click **Edit** next to its name in **Details**. The rest of the board dims, and **Details** shows **Editing ProductCard** with a **Done** button. Your changes belong to the component, so every instance updates. Click **Done** when you're finished. <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + click picks a widget deep inside right away, and in the [Outline](outline.md) you can expand the instance and pick a row.
+- **Set values for one instance.** Click the instance inside a screen. **Details** lists the component's params first. Change them there, and only this instance changes.
+- **Break the link.** Right-click an instance and choose **Detach**. It turns into plain widgets that keep the values this instance had, and later changes to the component no longer reach it. A component that uses its own variables or functions can't be detached, and Nowa says which one is in the way.
 - **Make a separate copy.** Right-click an instance and choose **Copy as new widget**, name it and click **Submit**. You get a new component of its own, which you can change without touching the original. Nowa places the copy where your pointer last was, and the instance you right-clicked stays linked to the original. This is usually better than **Detach** when you want a variation.
+
+A component opened on its own keeps only the component. Anything else you place beside it there shows **Not saved: removed when you close this tab.**, so sketch on a board instead.
 
 ## Give a component params
 
 Params let each instance show its own content. On a recipe card, params for the title, the picture and the date let every card show a different recipe with the same design.
 
 1. Select the component's board item, or open the component on its own.
-2. Expand **Variables** above **Details**. It lists **Params**, **Variables** and **Functions**.
-3. Hover **Params** and click **+**. Nowa adds a param called `param`. In **Details**, type its name in **Name**, such as `title`, press <kbd>Enter</kbd> and choose its **Type**, such as **String** for text. The list opens a name field too, but there the letters t, r, v and f can trigger board shortcuts instead of typing.
+2. Open **Variables**, next to **Details** at the top right of the board. It lists **Params**, **Variables** and **Functions**.
+3. Hover **Params** and click **+**. Nowa adds a param called `param`. In **Details**, type its name in **Name**, such as `title`, press <kbd>Enter</kbd> and choose its **Type**, such as **String** for text.
 4. Link a property of a widget inside the component to the param: click the property's name in **Details** and pick the param. Each instance now has its own value for it in **Details**.
 
 Does the component need to remember something of its own while the app runs, such as whether a card is expanded? Hover **Variables** and click **+** to add a variable. Nowa sets up everything the component needs to keep that value, so there's nothing else to do. Learn more in [Pass data with parameters](../logic/parameters.md) and [Store data in variables](../logic/variables.md).
@@ -65,7 +67,7 @@ Open **Library** in the left sidebar. Your screens and components are under **Pr
 
 ![The Library with the project rows (the pages folder with HomePage, and the selected ProductCard component) and the right-click menu of the ProductCard row (highlighted): Insert, Open, Rename, Delete and Show in code, with the keys beside the first three.](/img/docs/design/design-components-2.png)
 
-- Type in the search field to find one. To list only one kind, choose **Screens** or **Components** in **Filter**.
+- Type in the search field to find one.
 - Click a row for its details card: a preview, its name, where it lives and the first lines of its description. Press <kbd>Esc</kbd> to put the card away.
 - Double-click a row, press <kbd>Enter</kbd>, or right-click it and choose **Open** to open it on its own.
 - Right-click it and choose **Insert**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Enter</kbd>, to put it on the open board. Dragging the row onto the board works too.

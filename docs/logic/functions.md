@@ -13,7 +13,7 @@ Functions keep your logic tidy. When two buttons should do the same thing, put t
 
 1. Select a screen or component and open the **Variables** panel. See [Store data in variables](variables.md).
 2. Hover **Functions** and click **+**. If a menu opens, click **Add Function**.
-3. A function named `func` appears. Select it, type a name in **Name** in **Details** and press <kbd>Enter</kbd>. A name that says what it does, such as `addToFavorites`, makes your logic easier to read later. Names follow the same rules as variable names. If the list opens a name field, don't type there: the letters t, r, v and f can trigger board shortcuts instead of typing.
+3. A function named `func` appears, selected, with its name ready to edit. Type a name and press <kbd>Enter</kbd>. A name that says what it does, such as `addToFavorites`, makes your logic easier to read later. Names follow the same rules as variable names.
 4. In **Details**, choose a **Return Type** if the function gives something back, such as `double` for a price. Leave it as `void` (nothing) if it only does things.
 5. Click **Edit**. [Circuit](circuit.md) opens, ready for your steps.
 
@@ -63,7 +63,7 @@ Some steps take time, such as a picker or an internet request. Turn on **await**
 
 ## Rename, change or remove a function
 
-Select the function. Change **Name** or **Return Type** in **Details**. Double-clicking it in the list also starts a rename, but there the letters t, r, v and f can trigger board shortcuts instead of typing. To delete it, click **Remove** in **Details**, or right-click it and choose **Remove**. If something uses the function, Nowa lists those places and asks before it removes it, so nothing breaks without you knowing.
+Select the function. Change **Name** or **Return Type** in **Details**, or double-click the function in the list to rename it there. To delete it, click **Remove** in **Details**, or right-click it and choose **Remove**. If something uses the function, Nowa lists those places and asks before it removes it, so nothing breaks without you knowing.
 
 :::tip Or ask Nowa AI
 In **Agent** mode, try: "Add a function that converts Celsius to Fahrenheit, and call it when the button is pressed." Open the function in Circuit to see how it was built. See [How Nowa AI works](../ai/index.md).

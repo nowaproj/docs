@@ -5,19 +5,19 @@ sidebar_label: Images, video and web content
 keywords: [image, svg, video player, youtube player, lottie, rive, web view, webview, html, markdown, pick image, upload image, asset, network image, animation, play video, flutter_svg, fit, cover, contain, background image, blend mode, tint, captions, image url]
 ---
 
-Pictures, videos and animations make an app feel alive: a photo on every recipe, a lesson video, a little animation when an order goes through. Add them from the [Library](../../design/library.md) (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>). Most take a web address or a file from your project's assets. A few need a package, and a few show a stand-in on the board until you run your app.
+Pictures, videos and animations make an app feel alive: a photo on every recipe, a lesson video, a little animation when an order goes through. Add them from the [Library](../../design/library.md) (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>). Most take a web address or a file from your project's assets. Most need a package, and a few show a stand-in on the board until you play or run your app.
 
 | Widget | Shows | Source | Needs a package |
 |---|---|---|---|
 | **Image** | A picture | **Network**, **Asset** or **Bytes** | No |
 | **SVG** | A vector image | **Network** or **Asset** | Yes |
-| **Video Player** | A video file | **Network** or **Asset** | No |
+| **Video Player** | A video file | **Network** or **Asset** | Yes |
 | **YouTube Player** | A YouTube video | A video ID | Yes |
 | **Lottie** | An animation (`.json`) | **Network** or **Asset** | Yes |
 | **Rive** | An animation (`.riv`) | **Network** or **Asset** | Yes |
-| **Web View** | A web page | An address | No |
-| **Html** | Text written in HTML | What you type | Yes, added from **Problems** |
-| **Markdown** | Text written in Markdown | What you type | No |
+| **Web View** | A web page | An address | Yes |
+| **Html** | Text written in HTML | What you type | Yes |
+| **Markdown** | Text written in Markdown | What you type | Yes |
 
 A package is a ready-made add-on that gives your app an extra ability, such as playing YouTube videos. When you add a widget that needs one with <kbd>Enter</kbd> or **Insert**, Nowa opens **Add Missing Dependencies**: click **Add**, and Nowa installs the package and places the widget. If you drag the widget in instead, nothing asks: **Problems** lists the missing package, and **Hot Fix** in **Details** adds it. See [Add a widget that needs a package](../../design/add-widgets.md#add-a-widget-that-needs-a-package).
 
@@ -36,7 +36,7 @@ An **Image** shows a photo, an illustration or a logo. It starts with a sample p
 
 **Color** and **Blendmode** tint the picture. With a **Color** alone, the picture turns into a flat shape in that color, which is handy for one-color icons and logos. To tint a photo instead, also pick a **Blendmode** such as `multiply` or `darken`.
 
-**Error Builder** is what shows when the picture can't load, such as a gray box or an icon, so a broken link never leaves a hole in your design. You can also paste an image onto the board or drag a file from the **Assets** chip of the [Library](../../design/library.md), and Nowa creates the Image for you.
+**Error Builder** is what shows when the picture can't load, such as a gray box or an icon, so a broken link never leaves a hole in your design. You can also paste an image onto the board or drag a file from the **Assets** group of the [Library](../../design/library.md), and Nowa creates the Image for you.
 
 ## Use a picture as a background {#background-image}
 
@@ -80,43 +80,31 @@ An SVG on the **Asset** tab with no file picked shows "No path" on the board. Pi
 
 A **Video Player** plays a video file inside your app, such as a lesson in a course app or a short product demo. It starts with a sample video from the web, so you can lay out the screen right away.
 
-1. Add a **Video Player**.
+1. Add a **Video Player**. If Nowa shows **Add Missing Dependencies**, click **Add**: Nowa adds the player to your project, with the package it needs.
 2. On **Network**, paste a direct link to a video file in **Url**, such as one that ends in `.mp4`. A link to a page that plays the video, like a YouTube page, won't work here: use the [YouTube Player](#youtube-player) for those.
 
    On **Asset**, click **Pick Video** or **Upload Video** to use a file from your project. A video in your assets ships inside your app, so a large file makes your app bigger to download. For long videos, a **Network** link is usually the better choice.
 3. **Auto Play** starts the video when the screen opens. **Show Controls Bar** shows the play, pause and seek controls. With both off, the video neither starts by itself nor shows a play button, so keep at least one on.
 
-Instant Play doesn't play videos everywhere. In the desktop app, and for any video on the **Asset** tab, it shows "Platform not supported, only available on iOS and Android". To watch the video for real, run your app on a phone or an emulator (a virtual phone on your computer) from the desktop app. See [Run on a device or emulator](../../test/devices.md).
+**Play** and **Instant play** show the video in the web app and the macOS app. In the Windows and Linux apps they show "Plays on macOS, iOS, Android and the web", and a video on the **Asset** tab shows "Asset videos play in the running app". To watch those, [run your app](../../test/run.md).
 
 ## Embed a YouTube video {#youtube-player}
 
 A **YouTube Player** plays a YouTube video right inside your app, so people don't have to leave it to watch.
 
 1. Add a **YouTube Player**. If Nowa shows **Add Missing Dependencies**, click **Add**.
-2. Under **Controller**, set **Initial Video Id** to the video's ID: the part after `v=` in its link. For `https://www.youtube.com/watch?v=9Q2MZes5lt8`, that's `9Q2MZes5lt8`, which is also what the starter uses. Paste the ID only, not the whole link.
-3. Under **Flags**, choose how it behaves:
-
-| Flag | What it does |
-|---|---|
-| **Auto Play**, **Mute** | Start playing as soon as the video loads, and start with the sound off. The starter has **Auto Play** off and **Mute** on. |
-| **Loop** | Plays the video again when it ends. |
-| **Hide Controls**, **Controls Visible At Start** | Hide YouTube's controls, or show them as soon as the video starts. |
-| **Disable Drag Seek** | Stops people from jumping through the video by dragging sideways. |
-| **Enable Caption**, **Caption Language** | Captions, on in English (`en`) unless you change them. Use a two-letter code such as `es` or `fr`. |
-| **Hide Thumbnail**, **Force HD** | Hide the preview picture before the video plays, and play in high definition when possible. |
-| **Start At**, **End At** | The second where playback starts and where it stops. |
-| **Is Live**, **Show Live Fullscreen Button** | For live streams: live controls, with or without a fullscreen button. The player's **Live UIColor** sets their color. |
-
-Below **Controller**, the player has its own settings:
+2. Under **Controller**, set **Video Id** to the video's ID: the part after `v=` in its link. For `https://www.youtube.com/watch?v=9Q2MZes5lt8`, that's `9Q2MZes5lt8`, which is also what the starter uses. Paste the ID only, not the whole link.
+3. Choose how it plays, under **Controller** and its **Params**:
 
 | Setting | What it does |
 |---|---|
-| **Width**, **Aspect Ratio** | The player's size. The shape is 16:9, like on YouTube, unless you change it. |
-| **Controls Time Out** | How long the controls stay visible: 3 seconds unless you change it. |
-| **Show Video Progress Indicator**, **Progress Indicator Color** | A progress line under the player, and its color. |
-| **Thumbnail**, **Buffer Indicator** | Your own picture while the player loads, and your own widget while the video buffers. |
-| **Top Actions**, **Bottom Actions**, **Actions Padding** | Your own widgets in the player's top and bottom bars, and the space around them. |
-| **On Ready**, **On Ended** | Logic that runs when the player is ready and when the video ends, such as showing the next lesson. See [Respond to taps and other events](../../logic/events.md). |
+| **Auto Play**, **Mute** | Start playing as soon as the video loads, and start with the sound off. The starter has **Auto Play** off and **Mute** on. |
+| **Start Seconds**, **End Seconds** | The second where playback starts and where it stops. |
+| **Loop** | Plays the video again when it ends. |
+| **Show Controls**, **Show Fullscreen Button** | YouTube's controls, on unless you change them, and its fullscreen button, off unless you change it. |
+| **Enable Caption**, **Caption Language** | Captions, on in English (`en`) unless you change them. Use a two-letter code such as `es` or `fr`. |
+
+Below **Controller**, **Aspect Ratio** sets the player's shape: 16:9, like on YouTube, unless you change it. **Auto Hide Duration** is how long the controls stay before they hide: 3 seconds unless you change it.
 
 ## Add a Lottie animation {#lottie}
 
@@ -142,23 +130,21 @@ If Nowa can't read the file, **Details** shows "Error loading Rive file" instead
 
 A **Web View** shows a web page inside your app, such as your booking page, your terms of service or a help center you already have online.
 
-Add a **Web View** and set the address in **Url**. It starts at `https://nowa.dev`. If you leave out `http`, Nowa adds `https://`. Paste the address rather than typing it: in Nowa 3.13 a `/` you type in **Details** is dropped (see [Known issues](../../troubleshooting/known-issues.md#slash-in-details)). Run your app to see the page. In the web app, **Play** loads it too.
+Add a **Web View**. If Nowa shows **Add Missing Dependencies**, click **Add**. Set the address in **Url**. It starts at `https://nowa.dev`. If you leave out `http`, Nowa adds `https://`. Run your app to see the page. **Play** loads it too in the web app and the macOS app. On Windows and Linux, in Nowa and in your app, it shows a button that opens the page in the browser instead.
 
 ## Show HTML {#html}
 
 **Html** turns HTML, the language web pages are written in, into formatted text with headings, bold text, lists and links. Use it for content you already have as HTML, such as an article from your blog.
 
-Add an **Html** widget and type or paste your HTML in **Data**. It starts as `<h1>Hello World</h1>`. **Shrink Wrap**, on at first, makes the widget only as wide as its content.
-
-Html needs the `flutter_html` package, and Nowa doesn't ask about it: no **Add Missing Dependencies**, no **Hot Fix**. After you add the widget, **Problems** shows `'flutter_html' is imported but is not in the pubspec.`, which means the package isn't in your project yet. Click **Fix** next to that message and Nowa adds it. You can also add it on the **Packages** page: see [Add packages](../../code/packages.md).
+Add an **Html** widget. If Nowa shows **Add Missing Dependencies**, click **Add**. Type or paste your HTML in its **Html** field. It starts as `<h1>Hello World</h1>`.
 
 ## Show Markdown {#markdown}
 
 Markdown formats plain text with a few simple marks, such as `#` for a heading and `**bold**` for bold. It's a quick way to show formatted text, such as a recipe's steps or an answer in a FAQ, without designing each line.
 
-Add a **Markdown** widget and type or paste your Markdown in **Data**. It starts as `# Hello World`. People can select the text unless you turn off **Selectable**. **Shrink Wrap**, on at first, makes the widget only as tall as its text. **Style** sets the text style.
+Add a **Markdown** widget. If Nowa shows **Add Missing Dependencies**, click **Add**. Type or paste your Markdown in **Data**. It starts as `# Hello World`. **Shrink Wrap**, on at first, makes the widget only as tall as its text.
 
-In both **Data** boxes, type `$` to put a variable into the text. See [Put a value inside text](../../logic/expressions.md#dollar). In Nowa 3.13 a `/` you type in either box is dropped, so paste text that has one, such as an HTML closing tag or a link. Double-click either widget on the board to edit its text in place.
+Both widgets show on the board as they do in your app. In either text box, type `$` to put a variable into the text. See [Put a value inside text](../../logic/expressions.md#dollar). Double-click either widget on the board to edit its text in place.
 
 ## Know what the board shows
 

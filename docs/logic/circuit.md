@@ -42,7 +42,7 @@ Everything else sits in categories under them. They start closed and open on the
 | Category | What's inside |
 |---|---|
 | **PACKAGE:** and your package name, such as `PACKAGE:MY_APP` | Things from your own project: the requests of a [REST API collection](../integrations/rest-api/index.md), your [keys and constants](../integrations/constants.md) under `AppConstants`, and functions that sit in a file of their own. |
-| One per library (a set of ready-made functions): **DART:CORE**, **MATERIAL**, **SERVICES**, **NOWA_RUNTIME** and more | Ready-made actions from Flutter, Dart and the packages (add-ons) your app uses, such as `openUrl` (opens a web link) and `print` (writes a message to the logs). See [Use ready-made actions](actions.md). A package you add brings its own. |
+| One per library (a set of ready-made functions): **DART:CORE**, **MATERIAL_UI**, **SERVICES**, **NOWA_RUNTIME** and more | Ready-made actions from Flutter, Dart and the packages (add-ons) your app uses, such as `openUrl` (opens a web link) and `print` (writes a message to the logs). See [Use ready-made actions](actions.md). A package you add brings its own. |
 | **OPERATORS** | Math (`plus`, `divide`...), comparisons (`greaterThan`, `equal`...) and logic (`logicalAnd`, `logicalOr`). |
 | **LOCALS** | Variables, params and functions of the current screen or component, plus **refresh** ([Store data in variables](variables.md)). |
 | **GLOBALS** | **Navigator** and **GoRouter** ([Navigate between screens](navigation.md)), **checkPlatform** (where the app runs), **Media Query** (the screen's size), **Show snackbar** and your global states. |
@@ -63,13 +63,13 @@ Nodes come in a few kinds. Knowing them makes any circuit easier to read, includ
 | Both | Does something and hands back a result. | An internet request that returns the reply, a date picker that returns the picked date |
 | Branch | Decides which steps run next. | **If Statement**, **Try** |
 
-When a node hands something back, its **Details** show **Store result** so you can keep the value. See [Keep a node's result](#store-result).
+When a node hands something back, its **Details** show **Store result** so you can keep the value. See [Keep a node's result](#store-result). When a step acts on something, its title names that too, such as `emailController.clear` (empties the email field).
 
 ## Read a circuit, top to bottom
 
 Here's a small example from a water-tracking app. A function called `loadGoal` has three steps:
 
-1. **get** (from **SHARED PREFERENCES**) reads the daily goal saved on the device. Its **Type** is set to `int` (a whole number), so the node reads `getInt`. **Store result** keeps the value in a local variable named `savedGoal`.
+1. **get** (from **SHARED PREFERENCES**) reads the daily goal saved on the device. Its **Type** is set to `int` (a whole number), so the node reads `sharedPrefs.getInt`. **Store result** keeps the value in a local variable named `savedGoal`.
 2. An **If Statement** asks whether a goal was saved, with the condition `savedGoal != null` ("savedGoal isn't empty").
 3. In the **True** branch, **Set dailyGoal** copies the saved goal into the screen's `dailyGoal` variable, and **refresh** redraws the screen. The **False** branch is empty, so the screen keeps its default goal.
 
@@ -123,7 +123,7 @@ Some actions finish later: a picker waits for a tap, an internet request waits f
 - **onValue** runs separate logic when the result arrives, without pausing the steps below. Click **+** to create it. A new Circuit panel opens for a function that receives the result as `value`.
 - **onError** runs logic if the action fails. Clicking **+** next to either one creates both, and the **onError** function starts with a step that prints the error.
 
-With **await** on, only the **await** switch shows.
+With **await** on, only the **await** switch shows. Turning it on for a node that already has **onValue** removes its **onValue** and **onError** with the steps inside them, and undo doesn't bring them back.
 
 ## If, Try and loops {#if-try-and-loops}
 

@@ -16,7 +16,7 @@ The **AI Assistant** panel is already open on the left when you open a project. 
 The panel has three parts:
 
 - **Header**: the **Chat history** icon (the clock) on the left opens your past sessions and shows a dot while other chats run. Next to it is **AI Assistant**, or the name Nowa AI gives your session once it gets going (a session is one conversation). **+** (**New chat**) starts a new session, even while Nowa AI is busy. **⋮** (**Options**) opens **Custom Instructions**, plus **Connect External Agent** if your plan includes it.
-- **Conversation**: your messages, Nowa AI's replies, and a line for each step it takes.
+- **Conversation**: your messages, Nowa AI's replies, and a line that shows what it's doing, then sums up its steps.
 - **Chat field**: where you type. Under it are the mode chip (it shows the mode and the thinking level, like **Agent · Thinking**), **+** (**Add context**), the Supabase and Figma connector icons, and **Send**.
 
 :::note

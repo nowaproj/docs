@@ -2,7 +2,7 @@
 
 You check one writer group you didn't write. Read `_rewrite/P16-BRIEF.md`, `_rewrite/P16-WRITE.md`, the group's rows in
 `_rewrite/p16/PLAN.md` and its log `_rewrite/p16/write-<group>.md`. See the changes with
-`git -C /home/user/docs diff -- <the group's pages>` (other groups edit other pages at the same time).
+`git -C /home/user/docs diff origin/main -- <the group's pages>` (work-in-progress commits already hold some edits, so always diff against `origin/main`; other groups edit other pages at the same time).
 
 ## Check
 

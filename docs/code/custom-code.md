@@ -19,7 +19,7 @@ Put your Dart in files under `lib/`, the folder that holds your app's code. Nowa
 Here's a widget and a function you could add:
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StarRating extends StatelessWidget {
   const StarRating({super.key, required this.stars});
@@ -43,7 +43,7 @@ String readingTime(String article) {
 }
 ```
 
-Nowa keeps code you write exactly as you wrote it, until you change that declaration visually. See [how code and design stay in sync](index.md#how-code-and-design-stay-in-sync).
+Nowa keeps code you write exactly as you wrote it, until you change that declaration visually. See [how code and design stay in sync](index.md#how-code-and-design-stay-in-sync). The samples import Material from `material_ui`, as Nowa does. A project not yet [updated for Flutter 3.50.1](packages.md#flutter-update) imports `package:flutter/material.dart` instead.
 
 ## Use your code in the visual editor
 
@@ -59,8 +59,8 @@ A widget that Nowa can read opens like any other component, so you can change it
 
 A few things people often write themselves, and how they fit in:
 
-- **A widget around a package.** Wrap a widget from a [pub.dev package](packages.md), such as a map from `flutter_map`, in a widget of your own with the settings you need, then drop it on any screen. On the board it shows as a placeholder unless Nowa has built-in support for the package; **Run** shows the real thing. (For Google Maps, Nowa has a built-in integration: [Add Google Maps](../integrations/google-maps.md).)
-- **A function that does the math.** Write a function that, for example, uses the `geolocator` package to work out the distance between two places, then call it from Circuit where you need it. The board gives a stand-in value for package functions it doesn't support; **Run** shows the real distance.
+- **A widget around a package.** Wrap a widget from a [pub.dev package](packages.md), such as a map from `flutter_map`, in a widget of your own with the settings you need, then drop it on any screen. On the board it shows for real when the package is built into Nowa or [runs from source](packages.md#choose-how-the-board-shows-a-package), and as a placeholder otherwise; **Run** always shows the real thing. (For Google Maps, Nowa has a built-in integration: [Add Google Maps](../integrations/google-maps.md).)
+- **A function that does the math.** Write a function that, for example, uses the `geolocator` package to work out the distance between two places, then call it from Circuit where you need it. `geolocator` talks to the phone, so the board gives a stand-in value; **Run** shows the real distance.
 - **A class with its own logic.** Give a class fields and a method, then create objects of it in Circuit and show the result in your UI:
 
 ```dart
@@ -79,7 +79,7 @@ class Product {
 Flutter's `@Preview` annotation marks a function, a static method or a constructor that builds a widget in one particular state. Nowa reads each one as a **variant** of the widget it builds, so you can see the states together.
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/widget_previews.dart';
 
 @Preview(name: 'Five stars', group: 'Ratings', size: Size(220, 48))
@@ -91,6 +91,7 @@ A variant's name is its `name:` argument or, without one, its function's name in
 - **Opened on its own.** Open the screen or component by itself, for example by double-clicking it in the [Library](../design/library.md). A variant without a `group:` appears as its own canvas below it, titled with its name. Variants with the same `group:` stack in one column, headed by the group's name.
 - **On a variant's title.** Hover it for **Play**, **Open in new tab** and **Add to board**. **Add to board** asks which board and puts the variant there. If the package has no boards, Nowa says "This package has no boards yet".
 - **In the Library.** Variants are rows under their widget. Insert one to place that state on the board, at its `size:` if the `@Preview` sets one.
+- **On a board.** Select a widget or variant you placed on a board by itself, not inside a screen. The **Variant** section in **Details** lists the widget and its variants: pick one to switch to that state.
 
 Nowa also reads previews from Dart files in a `design/` folder at the top of your project (or of a package, in a workspace), when the file mentions the widget by name and has a `@Preview`.
 

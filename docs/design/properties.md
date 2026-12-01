@@ -9,7 +9,7 @@ Select a widget and **Details** lists everything you can change about it, from c
 
 ## Open the Details panel
 
-**Details** floats at the top right of the board, under **Variables**. Select a widget on the board or in the [Outline](outline.md) to see its properties. Click the title bar to collapse the panel, and drag its left edge to make it wider or narrower. Code mode doesn't show it. With nothing selected on a board, **Details** shows the [board's settings](boards.md#set-the-board-color-and-grid).
+**Details** floats at the top right of the board, open from the start. Select a widget on the board or in the [Outline](outline.md) to see its properties. Click the title bar to fold the panel into a small chip, and click the chip to open it again. Drag its left edge to make it wider or narrower. The **Variables** button in its header opens the variables panel above it. Code mode doesn't show it. With nothing selected on a board, **Details** shows the [board's settings](boards.md#set-the-board-color-and-grid).
 
 ![Details for a selected Text named Write something: the breadcrumbs (HomePage and the text), the widget name with its Create a component button, the Layout section (L, T, R, B, W, H and the constraints), the Text section (highlighted) with Text, Text Align, Text Direction, Overflow and Style, and the Add Wrapper button (highlighted) at the bottom.](/img/docs/design/design-properties-1.png)
 
@@ -18,10 +18,12 @@ From top to bottom, **Details** shows:
 | Section | What it holds |
 |---|---|
 | Breadcrumbs | The screen or component the widget is in, the widget it sits in, and the widget itself. Click a name to select it. |
-| Name | The widget's name. Plain widgets have a **Create a component** button ([components](components.md)). Screens and components have **Rename**, **Open in New Tab** (unless already open) and a line that reads **Add description** until you write one. |
+| Name | The widget's name. Plain widgets have a **Create a component** button ([components](components.md)). Double-click a screen's or component's name to rename it. Screens and components have **Open in New Tab** (unless already open) and a line that reads **Add description** until you write one, and a component on a screen has **Edit**, which takes you inside it. |
+| How it's built | A note under the name when your app builds the widget in a special way, such as "For each product in products" (one per item of a list) or "Shown when product.isNew". |
 | **Layout** | Position and size. See [Lay out widgets](layout.md). |
 | The widget's own properties | A **Text**, for example, lists **Text**, **Text Align**, **Text Direction**, **Overflow** and **Style**. |
-| One section per wrapper | See [Add a wrapper](#add-a-wrapper). |
+| **Selection colors** | For a selection that holds other widgets, such as a screen: every color used inside it. See [Widgets that keep their own color](themes.md#widgets-that-keep-their-own-color). |
+| One section per wrapper | Closed at first, with what it sets, such as **Padding 16**. See [Add a wrapper](#add-a-wrapper). |
 | **Add Wrapper** | The button at the bottom. |
 
 Select several widgets and the name reads **Widget x N**. A property where their values differ shows **Mixed**, and a change you make applies to all of them, which is handy for giving several buttons the same color at once.
@@ -35,9 +37,9 @@ Each property has an editor that fits what it holds. The board updates as you ty
 | The property holds | The editor |
 |---|---|
 | Text | A text box. A **Text** widget's text grows to several lines. Type `$` to put a [value inside the text](../logic/expressions.md#dollar), such as a person's name. No value shows `null` (empty). |
-| A number | A number box, `-` when empty. Drag its left edge sideways to change the value. Some have a minimum, such as 0 for padding. |
+| A number | A number box, `-` when empty. Drag its left edge sideways to change the value, or press <kbd>↑</kbd> or <kbd>↓</kbd> to step it by 1 (by 10 with <kbd>Shift</kbd>). Some have a minimum, such as 0 for padding. |
 | True or false | A switch. |
-| A color | A swatch, a HEX box and an opacity box. Click the swatch to open the picker. A **Container**'s picker also offers **Solid** and the gradients **Linear**, **Radial** and **Sweep**. To follow your theme, see [Use theme colors and text styles](theme-styles.md). |
+| A color | A swatch, a HEX box and an opacity box. Click the swatch to open the picker. A **Container**'s picker also offers **Solid** and the gradients **Linear**, **Radial** and **Sweep**. To drag a Linear or Radial gradient's ends and color stops on the board, right-click the widget and choose **Edit gradient**. To follow your theme, see [Use theme colors and text styles](theme-styles.md). |
 | A text style | The **Style** button. See [Use a theme text style](theme-styles.md#use-a-theme-text-style). |
 | An icon | A button with the icon and its name. See [Choose an icon](fonts-icons.md#choose-an-icon). |
 | An image, video or animation | Tabs such as **Network**, **Asset** and **Bytes**, and buttons such as **Pick Image**. See [Images, videos and other files](assets.md). |
@@ -73,8 +75,8 @@ A wrapper is a widget that goes around another to add a look or a behavior. Wrap
 
 1. Select one widget on the board or in the [Outline](outline.md).
 2. Click **Add Wrapper** at the bottom of **Details**. A search box opens with the hint **Search for a wrapper**.
-3. Type part of a name, such as `pad`, then click a wrapper or press <kbd>Enter</kbd>. The wrapper gets its own section in **Details**, except a **Padding** on a [group](layout.md#groups), which shows in the group's own **Padding** row.
-4. Edit its properties there. A new **Padding** starts with 8 on every side.
+3. Type part of a name, such as `pad`, then click a wrapper or press <kbd>Enter</kbd>. The wrapper gets its own section in **Details**, which shows what it sets, such as **Padding 8**.
+4. Click the section to open it and edit its properties. A new **Padding** starts with 8 on every side.
 
 ![The wrapper search box with pad typed and Padding highlighted as the first result (Clip radius is the second, with the keys to select, navigate and close below), next to the Details panel for a selected Button scrolled down to the Button section, with the Add Wrapper button (highlighted) below it.](/img/docs/design/design-properties-2.png)
 
@@ -82,6 +84,7 @@ Think of wrappers as layers around the widget. Each new one goes around the ones
 
 - **Reorder.** Hover a wrapper's name and drag the grip that appears. A line shows where it will land.
 - **Remove.** Hover the wrapper's name, click the three dots, then choose **Remove**. Undo brings it back.
+- **See it on the board.** Point at a wrapper's section and the board outlines that layer, with its name and value. Hold <kbd>Ctrl</kbd> (<kbd>Control</kbd> on a Mac) and point at a widget to see all its layers at once.
 
 **Add Wrapper** is hidden when you select several widgets. Nowa has 32 wrappers, from **Padding** and **Visibility** to **Gesture Detector** and **Scroll View**. [Wrappers](../reference/wrappers.md) lists them all and what each one does.
 

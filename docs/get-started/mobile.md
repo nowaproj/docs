@@ -39,7 +39,7 @@ The chat pill sits at the bottom. Tap it and type, or tap the microphone and say
 Tap the pill and a row of chips appears above it:
 
 - The first chip shows your mode, **Design**, **Plan** or **Agent**. Tap it to pick another.
-- The next chip shows the thinking level, such as **Thinking**. Tap it to open **Model** and pick another.
+- The next chip shows the thinking level, such as **Thinking**. Tap it to open **Model** and pick another. On the free plan, **Thinking** and **Deep Thinking** show a lock: they need a paid plan.
 - **Attach** adds an **Image** or **Components**.
 - **Supabase** turns the Supabase connector on or off (it lets Nowa AI work on your Supabase backend).
 - **History** reopens past sessions.

@@ -66,7 +66,6 @@ While your app plays, its controls sit in the top bar.
 | **Select** (<kbd>V</kbd>) | Picks a widget to change it or to ask Nowa AI about it. See below. |
 | **Start over** | Runs your app again from the beginning, with its data reset, as if it had just opened. |
 | **Share** | Copies a link to your app. See [Share your app](share.md#share-from-instant-play). |
-| **Run target** | Opens the **Run on** menu. |
 
 Change something on the board, in **Details** or with Nowa AI, and your app starts again with the change.
 
@@ -91,7 +90,7 @@ Play and Instant play are quick because Nowa interprets your app (reads it and a
 
 Expect these differences:
 
-- Some code that was written by hand, and some packages (ready-made add-ons), show as placeholders or not at all. [What Nowa can show on the board](../code/limitations.md) lists what is supported.
+- Some code that was written by hand, and widgets from some packages (ready-made add-ons), show as placeholders or not at all. [What Nowa can show on the board](../code/limitations.md) lists what is supported, and how to show a package for real.
 - Widgets that need a real device show a note instead. The **Google Maps** and **RevenueCat Paywall** widgets say "Run on a simulator/emulator or mobile device to preview".
 - Some services are simulated. Firebase sign-in, for example, doesn't really sign you in: Nowa asks you to pick a test user or a test error, so you can try both paths of your flow.
 

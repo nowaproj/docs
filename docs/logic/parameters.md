@@ -19,8 +19,8 @@ A screen or component that looks and works the same everywhere doesn't need para
 ## Add a param
 
 1. Select the screen or component and expand **Variables**. See [Open the Variables panel](./variables.md#open-the-variables-panel).
-2. Hover the **Params** section title and click **+**. A new param appears, selected.
-3. In **Details**, type a name in **Name** and press <kbd>Enter</kbd>. The list opens a name field too, but there the letters t, r, v and f can trigger board shortcuts instead of typing.
+2. Hover the **Params** section title and click **+**. A new param appears, selected, with its name ready to edit.
+3. Type a name, such as `title`, and press <kbd>Enter</kbd>.
 4. In **Details**, choose the **Type** and set the **Default Value**. The type picker works as described in [Choose a type](./variables.md#choose-a-type).
 
 Add as many params as you need. A recipe card might have one for the title, one for the picture and one for the cooking time.
@@ -80,7 +80,7 @@ When one screen opens another, it can hand over the values the new screen needs.
 
 ## Rename, retype or remove a param
 
-Select the param in the **Params** list and use **Details**. Double-clicking it also starts a rename, but in the list the letters t, r, v and f can trigger board shortcuts instead of typing. Renaming, changing the type and removing work as they do for variables: see [Rename, retype or remove a variable](./variables.md#rename-retype-or-remove-a-variable).
+Select the param in the **Params** list and use **Details**, or double-click it to rename it right in the list. Renaming, changing the type and removing work as they do for variables: see [Rename, retype or remove a variable](./variables.md#rename-retype-or-remove-a-variable).
 
 Need a param's value in something that changes? Copy it into a variable. For example, fill the variable from the param in an **InitState Function**, which runs when the screen opens. See [Create functions](./functions.md).
 

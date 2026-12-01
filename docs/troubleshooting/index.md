@@ -26,7 +26,7 @@ If the preview itself won't open, see [The preview won't start](#the-preview-won
 - **Nothing to run** with "Cannot find lib/main.dart, so there is no app to launch.": your app's main file is missing. Click **Fix** on "Main file is not found" in **Problems** to get a new one, then click **Run** again.
 - "Your app couldn't start because of a code error" or "The app preview failed to start": click **Fix with AI**, or fix the error yourself, then click **Retry**.
 - "The preview hit a problem on our side — your app is fine": click **Retry**, and if it keeps happening, **Report issue**.
-- "Your app needs more memory": your app used more memory than the preview gives it, so the preview stopped. Your app itself is fine. On a free plan, click **Upgrade** for a bigger preview, or **Retry**. On a paid plan, click **Retry**, and **Report issue** if it keeps happening.
+- "Your app needs more memory": the preview ran out of memory and stopped, but your app itself is fine. On a free plan, click **Upgrade** for a bigger preview, or **Retry**. On a paid plan, click **Retry**, then **Report issue** if it keeps happening.
 - "Your preview session timed out": click **Restart**.
 - "Your app is running" with an **Open in Browser** button, in the Linux desktop app: nothing is wrong. The in-app preview isn't available on Linux yet, so click **Open in Browser** to see your app. See [Choose where to run](../test/run.md#choose-where-to-run).
 
@@ -47,7 +47,7 @@ See [Big boards and errors](../design/boards.md#big-boards-and-errors).
 Nowa draws your screens by reading your app's code. When it can't read or run a part, it keeps that part as it is or skips it, and tells you why.
 
 - **A widget of yours:** open **Problems** and look for `'<name>' could not be loaded: <reason>`. Or select the placeholder: **Details** shows **Kept as code** and the reason. To make it editable on the board again, select it and ask Nowa AI in **Agent** mode: "Why does this widget show as a placeholder? Can you make it editable?" See [See code Nowa couldn't read](../test/problems.md#see-code-nowa-couldnt-read).
-- **A widget from a package:** in the **Library**, click **Show packages**, right-click the package and choose **Load from source**. Nowa then runs the package's own code, so its widgets look on the board as they do in your app. A plugin (a package that talks to the phone, such as a camera package) can't load this way and keeps its placeholders. See [How Nowa loads your packages](../code/packages.md#how-nowa-loads-your-packages).
+- **A widget from a package:** in the **Library**, click **Show packages**, right-click the package and choose **Load from source**, so the board draws its real widgets. A plugin (a package that talks to the phone) can't load this way and keeps its placeholders. See [How Nowa loads your packages](../code/packages.md#how-nowa-loads-your-packages).
 
 Either way, click **Run** to see the real app, which builds all of your code.
 
@@ -58,7 +58,7 @@ Packages are ready-made add-ons your app uses, such as maps or sign-in. **Proble
 - `'<package>' is imported but is not in the pubspec.`: click **Fix**, and Nowa adds the package.
 - `'<package>' is a dev dependency, so Nowa does not load it. Move it to dependencies to use it in lib/.`: ask Nowa AI in **Agent** mode to move the package from dev dependencies to dependencies. If you edit code yourself, move it to `dependencies` in `pubspec.yaml`.
 - `'<package>' is installed but failed to load, so nothing it defines is available: <reason>`: click **Fix** to load it again. If it still fails, read the reason and try another version: in the **Library**, click **Show packages**, right-click the package and choose **Change version**.
-- `<package> <version> needs the Flutter 3.50.1 update`, or **Problems** says `<name> moved out of nowa_runtime. Update the project for Flutter 3.50.1 to use it.`: your project was made with an older Nowa. Click **Update** (or **Set up Git & update**) on the **Update for Flutter 3.50.1** card at the bottom right of the editor. **Fix** on the problem opens the card too. You can undo the update from the **Git** panel.
+- `<package> <version> needs the Flutter 3.50.1 update`, or **Problems** says `<name> moved out of nowa_runtime. Update the project for Flutter 3.50.1 to use it.`: your project was made with an older Nowa. Click **Update** on the **Update for Flutter 3.50.1** card at the bottom right (**Fix** on the problem opens it). You can undo the update from the **Git** panel.
 
 See [Fix problems that have no button](../test/problems.md#fix-problems-that-have-no-button) and [Add packages](../code/packages.md).
 
@@ -109,9 +109,9 @@ See [Use the project menu](../account/projects.md#project-menu).
 
 ## Flutter SDK path is not set
 
-The preview and the code check of a local project need Flutter, Google's free toolkit that builds your app. Nowa uses the Flutter set in **Local setup**, or else the one installed on your computer. When it finds neither, the message reads "Flutter SDK path is not set. Please configure it in the settings." Open the account menu (your avatar at the bottom of the left side bar), click **Account settings**, then **Local setup**, where Nowa can also download Flutter for you. See [Set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk).
+The preview and the code check of a local project need Flutter, Google's free toolkit that builds your app. When Nowa finds none, in **Local setup** or on your computer, the message reads "Flutter SDK path is not set. Please configure it in the settings." Open the account menu (your avatar at the bottom of the left side bar) → **Account settings** → **Local setup**, where Nowa can also download Flutter for you. See [Set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk).
 
-If your Flutter is older than Nowa's, the version in the status bar turns amber and its popup says "Older than Nowa's 3.50.1; local runs may fail". Click **Local setup** in that popup and update Flutter there.
+If your Flutter is older than Nowa's, the version in the status bar turns amber and warns "Older than Nowa's 3.50.1; local runs may fail". Click it, then **Local setup**, and update Flutter there.
 
 ## No devices in the Run on menu
 

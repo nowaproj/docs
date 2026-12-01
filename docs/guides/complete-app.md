@@ -21,11 +21,9 @@ On the dashboard, keep the **Design** chip and describe the whole app in the box
 
 > A recipe box app. People sign in with email and password. The home screen lists recipes with a title and a short description. Tapping a recipe opens a detail screen with the ingredients and the steps.
 
-Click the send button (tooltip **Build it**). Nowa AI designs the screens on your board with demo data. Answer any **Questions** card, then wait for **Your app design is complete**.
+Click the send button (tooltip **Build it**). Nowa AI designs the screens on your board with demo data. Answer any **Questions** card, then wait until the chat sums up what it built.
 
-Design mode builds the look and flow only, so nothing works yet: no one can sign in and the recipes are made up. You'll make it work from step 3 on, one feature at a time, so you can check each piece. (**Make it real** on the design card is the shortcut: Nowa switches to **Agent** mode and starts with the feature Nowa AI recommends.) Unsure what to ask at any point? Switch to **Plan** mode: Nowa AI writes a plan you can review and changes nothing until you click **Implement this plan**.
-
-![The editor after the Recipe Box Design run: the board (highlighted) shows the recipe list home screen, the sign-in screen and the recipe detail screen side by side, and the AI Assistant panel shows the Your app design is complete card (highlighted) with the Make it real button.](/img/docs/guides/guides-complete-app-1.png)
+Design mode builds the look and flow only, so nothing works yet: no one can sign in and the recipes are made up. You'll make it work from step 3 on, one feature at a time, so you can check each piece. (A **Suggested next steps** entry marked **Agent** is a shortcut: it fills in the prompt and switches to **Agent** mode for you.) Unsure what to ask at any point? Switch to **Plan** mode: Nowa AI writes a plan you can review and changes nothing until you click **Implement this plan**.
 
 Details: [Build your first app](../get-started/first-app.md), [Design, Plan and Agent modes](../ai/modes.md).
 
@@ -40,19 +38,19 @@ Prefer to ask? Select the card and tell Nowa AI in **Agent** mode: "Turn this ca
 
 ## 3. Connect Supabase
 
-Next, give your app somewhere to keep its recipes and accounts. This part happens in the **Supabase** panel, because you need to approve the connection yourself.
+Next, give your app somewhere to keep its recipes and accounts. This part happens in the **Supabase** tab of the **Data** panel, because you need to approve the connection yourself.
 
-1. Click **Supabase** in the left sidebar, then **Connect**.
+1. Click **Data** in the left sidebar, open the **Supabase** tab, then click **Connect**.
 2. Approve Nowa in the browser window that opens.
 3. Click **Create New Project** and fill in the form to make a Supabase project for this app, or click **Select** next to one you already have.
 
-Nowa sets up everything your app needs to talk to Supabase, including ready-made sign-up, sign-in and sign-out actions: `signUp`, `signIn` and `signOut`, listed under **Authentication** in the panel.
+Nowa sets up everything your app needs to talk to Supabase, including ready-made sign-up, sign-in and sign-out actions: `signUp`, `signIn` and `signOut`, listed under **Auth** in the tab.
 
 Nowa has no table editor, so ask Nowa AI to create the recipes table (or create it in Supabase yourself). Switch to **Agent** mode, click the Supabase icon in the chat field to turn on the connector, and ask:
 
 > Create a recipes table with a uuid id, a title, a description, ingredients and steps. Signed-in people can read it but not change it. Add three sample recipes.
 
-A uuid is a long unique ID for each row. Read each action Nowa AI asks about, then approve it. "Signed-in people can read it but not change it" asks for Row Level Security (RLS): rules on the table that decide who can read and write each row. To check the result, click ⋮ in the **Supabase** panel, then **Tables**, and look for your recipes table.
+A uuid is a long unique ID for each row. Read each action Nowa AI asks about, then approve it. "Signed-in people can read it but not change it" asks for Row Level Security (RLS): rules on the table that decide who can read and write each row. To check the result, click **More** (⋯) in the **Supabase** tab, then **Tables**, and look for your recipes table.
 
 Details: [Connect Supabase](../integrations/supabase/connect.md), [Connect Figma and Supabase to Nowa AI](../ai/connectors.md).
 
@@ -60,8 +58,8 @@ Details: [Connect Supabase](../integrations/supabase/connect.md), [Connect Figma
 
 First, create a test user so you have someone to sign in as:
 
-1. In the **Supabase** panel, click `signUp` under **Authentication**. Type an **Email** and a **Password** under **Testing values** and click **Run**.
-2. Run `signIn` with the same values, after you confirm the email if Supabase asks. It asks by default, and its built-in email sender only writes to your Supabase team's addresses, so use your own email here. See [Decide whether new users confirm their email](../integrations/supabase/auth.md#confirm-email). The section now reads **Testing as:** and your email.
+1. In the **Supabase** tab, click `signUp` under **Auth**. Type an **Email** and a **Password** under **Testing values** and click **Run**.
+2. Run `signIn` with the same values, after you confirm the email if Supabase asks. It asks by default, and its built-in email sender only writes to your Supabase team's addresses, so use your own email here. See [Decide whether new users confirm their email](../integrations/supabase/auth.md#confirm-email). **Auth** now reads **Testing as** and your email.
 
 Then ask Nowa AI in **Agent** mode, with the Supabase connector on:
 
@@ -71,7 +69,7 @@ To check it, hover the login screen's title, click **Play**, and sign in with yo
 
 **Or do it yourself:**
 
-1. Use the login screen Nowa AI designed, or add the **Authentication Template** with the **Screen** tool. Its two screens, login and register, come without routes (the addresses that open screens in your app), so give each screen you use a route in the **Router** panel: see [Give a screen a path](../logic/navigation.md#give-a-screen-a-path).
+1. Use the login screen Nowa AI designed, or add the **Authentication Template** with the **Screen** tool. Its two screens, login and register, come without routes (the addresses that open screens in your app), so give each screen you use a route: see [Give a screen a path](../logic/navigation.md#give-a-screen-a-path).
 2. Select the login button and click the button next to **On Pressed** in **Details**. Circuit opens. Hover the dot under the top node, click **+**, search for `SupabaseService` (the group that holds your Supabase actions) and pick `signIn`.
 3. Link **Email** and **Password** to what people type: click each label, open **LOCALS**, pick the matching text field's controller (it holds what the user typed), then choose `text`.
 4. Signing in takes a moment, so the `signIn` node has **Future Options** (a Future is something that finishes later). Select the node, find **Future Options** in **Details** and click **+** next to **onValue**, which runs when sign-in works. In the Circuit that opens, add a **GoRouter** node of type `go` with the list screen's path in **Location**. `go` replaces the login screen, so Back doesn't lead back to it.
@@ -94,8 +92,8 @@ To check it, play the login screen, sign in with your test user, and look for yo
 
 **Or do it yourself:**
 
-1. In the **Supabase** panel, click **+** next to **Generate a Query**, then **Query Templates**. If it says **No Tables Found**, click **Fetch Tables**. Choose **Get All Records**, pick your recipes table, click **Create new model class** and **Generate Function**. A model describes one recipe's fields, so Nowa knows each recipe has a title, a description and so on. Repeat for **Get Record by ID** and pick your model under **Use Existing Model**. Nowa names each function after its action and your table, so a `recipes` table gives `getAllRecipes` and `getByIdRecipes`.
-2. Make sure **Testing as:** shows your email, then click `getAllRecipes` and **Run**. The result lists your sample recipes, so you know the query works before you build on it.
+1. In the **Supabase** tab, click **+** (**Add query**), then **Query Templates**. If it says **No Tables Found**, click **Fetch Tables**. Choose **Get All Records**, pick your recipes table, click **Create new model class** and **Generate Function**. A model describes one recipe's fields, so Nowa knows each recipe has a title, a description and so on. Repeat for **Get Record by ID** and pick your model under **Use Existing Model**. Nowa names each function after its action and your table, so a `recipes` table gives `getAllRecipes` and `getByIdRecipes`.
+2. Make sure **Auth** reads **Testing as** and your email, then click `getAllRecipes` and **Run**. The result lists your sample recipes, so you know the query works before you build on it.
 3. Select the recipe **List View** (or add one), click **Add Wrapper** and choose **Data Builder**, the wrapper that loads data and shows it when it arrives. Set **Source** to **Supabase** and **Query** to `getAllRecipes`.
 4. Select the List View. If **Type** shows **Normal**, choose **Builder**, so the list makes one row per recipe. Click **List**, open **LOCALS** and pick `data`, the recipes the Data Builder loaded.
 5. Set **Item Builder** to `RecipeCard` with **Pick Widget**, then link each of its params to the matching field of `element`, the recipe that row shows.
@@ -115,7 +113,7 @@ To check it, play the login screen, sign in and tap a recipe card: the detail sc
 **Or do it yourself:**
 
 1. Give the detail screen an `id` param, so it knows which recipe to load. Its **Type** must match the `id` that `getByIdRecipes` takes: keep **String** (text), the default, because the table's `id` is a uuid. If the types differ, **Problems** shows an error.
-2. Open the **Router** panel and select the detail screen's route (if it has none, see [Give a screen a path](../logic/navigation.md#give-a-screen-a-path)). Type `/recipe/:id` in **Path** and press <kbd>Enter</kbd>. The `:id` part is a placeholder, so every recipe gets its own address. Then drag the `id` chip onto the screen's `id` param under **Screen Parameters**.
+2. Select the detail screen, click **Open Router Editor** (the route icon next to **Route Settings** in **Details**) and select the screen's route (if it has none, see [Give a screen a path](../logic/navigation.md#give-a-screen-a-path)). Type `/recipe/:id` in **Path** and press <kbd>Enter</kbd>. The `:id` part is a placeholder, so every recipe gets its own address. Then drag the `id` chip onto the screen's `id` param under **Screen Parameters**.
 3. Open `RecipeCard` on its own: in the [Library](../design/library.md), double-click it, or select it and press <kbd>Enter</kbd>. Select its main widget, click **Add Wrapper** and choose **Gesture Detector**, which makes any widget react to a tap.
 4. Click the button next to **On Tap** and add a **GoRouter** node of type `push`. `push` opens the detail screen on top of the list, so Back returns to it. Type `/recipe/` in **Location**, then type `$` (it lets you insert a value) and pick the `id` param, so each card opens its own recipe.
 5. On the detail screen, wrap the content in a **Data Builder** with **Source** set to **Supabase** and **Query** set to `getByIdRecipes`. Link its `id` input to the screen's `id` param, then show the fields of `data`.
@@ -126,7 +124,7 @@ Details: [Open a detail screen when a list item is tapped](../logic/navigation.m
 
 1. Hover the login screen's title and click **Play**. Sign in, open a recipe and go back.
 2. Click **Run** to try the real app in a phone frame. The red number in the status bar counts the errors in **Problems**. If you see one you don't understand, ask Nowa AI in **Agent** mode: "Check my project for problems and fix them."
-3. Try it on a phone. In a cloud project, **Open on Mobile** shows a QR code. In the desktop app, pick your device in the **Run on** menu.
+3. Try it on a phone. In a cloud project, **Open on mobile** shows a QR code. In the desktop app, pick your device in the **Run on** menu.
 
 Details: [Preview and test](../test/index.md), [Run on a device or emulator](../test/devices.md).
 
@@ -134,11 +132,11 @@ Details: [Preview and test](../test/index.md), [Run on a device or emulator](../
 
 <Badge type="cloud" /> <Badge type="paid" />
 
-First, set the basics in **Settings** → **Project Details**: **App Name**, **Bundle Identifier** (your app's unique ID in the stores, such as `com.yourname.recipebox`: replace the `com.example` start), **Build version**, **Build number** and **App Icon**. Under **Permissions**, switch on what the app needs.
+First, open **Project settings** (your avatar at the bottom of the left sidebar, or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>) and set the basics under **Project Details**: **App Name**, **Bundle Identifier** (your app's unique ID in the stores, such as `com.yourname.recipebox`: replace the `com.example` start), **Build version**, **Build number** and **App Icon**. Under **Permissions**, switch on what the app needs.
 
 - **Web:** click **Deploy**, then **Deploy** on the **Web** row. Nowa builds the site and shows its address, ready to share.
-- **Google Play:** open **Settings** → **Deployment** → **Android**. To test, turn on **Debug mode** and click **Build** for an `.apk`, a file you can install on an Android phone. For the store, turn **Debug mode** off, click **Generate** for a signing key (it proves that every update comes from you), download the key and keep it safe, click **Build**, then upload the `.aab`, the file Google Play asks for, in Google Play Console.
-- **App Store:** open **Settings** → **Deployment** → **iOS**, save your App Store Connect credentials and a distribution certificate, then click **Build**. Nowa sends the build to App Store Connect, where you submit it for review.
+- **Google Play:** open **Project settings** → **Deployment** → **Android**. To test, turn on **Debug mode** and click **Build** for an `.apk`, a file you can install on an Android phone. For the store, turn **Debug mode** off, click **Generate** for a signing key (it proves that every update comes from you), download the key and keep it safe, click **Build**, then upload the `.aab`, the file Google Play asks for, in Google Play Console.
+- **App Store:** open **Project settings** → **Deployment** → **iOS**, save your App Store Connect credentials and a distribution certificate, then click **Build**. Nowa sends the build to App Store Connect, where you submit it for review.
 
 Details: [Publish to the web](../publish/web.md), [Publish to Google Play](../publish/android.md), [Publish to the App Store](../publish/ios.md). Before you publish, work through the [publish checklist](ship-tips.md#publish-checklist).
 

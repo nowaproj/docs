@@ -12,7 +12,7 @@ Nowa AI does its best work when you steer it: the right mode, the right context 
 - **Design** is for the look and flow of a new app, or for restyling. It builds with demo data and doesn't touch a backend, so it's a safe place to explore ideas.
 - **Plan** is for big or unclear work. Nowa AI reads your project, asks questions and writes a plan, and changes nothing. Click **Implement this plan** when you like it.
 - **Agent** is for everything that has to work: logic, data, packages (ready-made add-ons for your app), files, Figma and Supabase.
-- The thinking level sets how much Nowa AI reasons before it acts. **Instant** suits small edits, **Thinking** suits most requests, and **Deep Thinking** suits big features and tricky logic.
+- The thinking level sets how much Nowa AI reasons before it acts. **Instant** suits small edits, **Thinking** suits most requests, and **Deep Thinking** suits big features and tricky logic (**Thinking** and **Deep Thinking** need a paid plan).
 
 **Fix with AI** on an error sends its ready-made prompt in the active mode, and Plan never changes your project. Switch to **Agent** first if you want the fix applied. See [Design, Plan and Agent modes](../ai/modes.md).
 
@@ -71,14 +71,14 @@ Connectors let Nowa AI work directly in other tools you use.
 
 - Turn on **Supabase** (the icon in the chat field), switch to **Agent** mode and ask for backend work: tables, Row Level Security policies (rules for who can read and change each row), functions and migrations (recorded changes to your database's structure). For example: "Create a tasks table where each person sees only their own tasks, then list them on the home screen."
 - Turn on **Figma** to bring in images, icons, colors and text styles from your design.
-- Connectors switch off when you reopen the project.
-- Read each **Approval Required** card before you click **Approve**. **Auto-approve tools**, in the Figma icon's menu, skips the cards for every connector, Supabase backend changes included, so use it only for requests you trust.
+- A connector you turn on stays on for this project, on this device, as long as its account stays connected.
+- Read each **Approval Required** card before you click **Approve**. **Auto-approve tools (all connectors)**, in the menu of a connector's button once it's on, skips the cards for every connector, Supabase backend changes included, so use it only for requests you trust.
 
 See [Connect Figma and Supabase to Nowa AI](../ai/connectors.md).
 
 ## Review what the agent did
 
-- Read the steps in the conversation. The **Writing code** cards list what Nowa AI changed: hover a name to highlight it on the board, and click it to jump there. You don't have to read any code.
+- Read the steps in the conversation. When Nowa AI is done, one line sums up what it changed: click it to list every step, and click **Open** next to a change to jump to that screen or file. You don't have to read any code.
 - Check the board, click **Play**, and open the logic in **Circuit** if the request touched behavior.
 - When **Constants updated** appears, click **Open Constants** and check the values. See [Keep secrets out of your app](data-and-state-tips.md#keep-secrets-out-of-your-app).
 - Ask in **Agent** mode: "Check my project for problems and fix them." For a bug in the running app, **Run** it first, so Nowa AI has logs (the messages your app writes as it runs) to read.

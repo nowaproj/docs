@@ -140,7 +140,7 @@ Snapping is off while you hold <kbd>Shift</kbd> or <kbd>Alt</kbd>/<kbd>Option</k
 | Turn **Select** on or off while your app plays in **Instant play** | <kbd>V</kbd> | <kbd>V</kbd> |
 | Go back to using your app in **Instant play** | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
 
-The restart key does what the restart button in the top bar does: it puts your latest saved changes into the running app. In a local project that's **Hot reload**, which updates the app in place. In a cloud project it's **Hot restart**, which starts the app again. Playing a single screen on the board has no shortcut: hover the screen's title and click **Play**. See [Run your app](../test/run.md) and [Play your app on the board](../test/instant-play.md).
+The restart key does what the restart button in the top bar does: it puts your latest saved changes into the running app. In a local project that's **Hot reload**, which updates the app in place. In a cloud project it's **Hot restart**, which starts the app again. Playing a single screen on the board has no shortcut: hover the screen's title and click **Play**. See [Run your app](../test/run.md) and [Play your app instantly](../test/instant-play.md).
 
 ## Chat with Nowa AI
 

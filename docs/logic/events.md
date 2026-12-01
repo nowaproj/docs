@@ -61,7 +61,7 @@ A **Button** or **Icon Button** also has an **Enabled** switch in **Details**. S
 
 ## Reuse a function, or let a parent decide
 
-- **Run a function you already made**: open the event in Circuit, add a node, open **LOCALS** and pick the function. The event now runs it, and you keep the steps in one place. See [Create functions](functions.md).
+- **Run a function you already made**: click the event's name, such as **On Pressed**, open **LOCALS** and pick the function. To run it along with other steps, add it in the event's Circuit instead (**LOCALS** → the function). Either way, you keep the steps in one place. See [Create functions](functions.md).
 - **Let the parent decide**: click the event's name and choose **Create Param...**. Nowa adds a param to your component and links the event to it, so each place that uses the component can set its own logic. A product card, for example, can run "add to cart" on one screen and "open details" on another. Developers call this a callback. See [Pass data with parameters](parameters.md).
 
 ## Remove an event's logic

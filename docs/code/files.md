@@ -45,7 +45,7 @@ In the Library, click **Add** (+) in the header and choose what to make.
 
 A model or global state asks for a name: a valid Dart name that nothing else in your project uses and that isn't a Dart keyword.
 
-A new model or global state opens right away, and the Library lists it even on **Widgets**. To find it again later, click **All**: **Widgets** shows only screens, components and widgets. A folder shows in the Library only when something is in it. In the [playground](../get-started/playground.md), a new empty folder isn't in the **Files** tree in code mode either.
+A new model or global state opens right away, and the Library widens its list to show it. To find it again later, click **All**: **Widgets** shows only screens, components and widgets. A folder shows in the Library only when something is in it. In the [playground](../get-started/playground.md), a new empty folder isn't in the **Files** tree in code mode either.
 
 To add a board, click **Create new board** in the **Boards** chip in the top bar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> (see [Work with boards](../design/boards.md)). In code mode, a blank tab (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>T</kbd>) offers **New Widget** and **Upload a File** too.
 

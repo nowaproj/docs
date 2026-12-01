@@ -1,8 +1,8 @@
 ---
 title: Work with boards
-description: Create and switch boards, set the board color and grid, move around, organize your flows, and manage the screens, components and widgets on them.
+description: Create and switch boards, set the board color, grid and preview language, move around, organize your flows, and manage the screens, components and widgets on them.
 sidebar_label: Boards
-keywords: [board, boards, design board, canvas, workspace, new board, rename board, delete board, boards chip, search boards, board picker, back, forward, board color, show grid, zoom, pan, toolbar, view only, organize boards, recent files]
+keywords: [board, boards, design board, canvas, workspace, new board, rename board, delete board, boards chip, search boards, board picker, back, forward, board color, show grid, preview language, zoom, zoom menu, zoom to fit, pan, toolbar, view only, organize boards, recent files]
 ---
 
 A board is your design space: a large, free-form area where your screens, components and widgets sit side by side, so you can see a whole flow at once. Make as many boards as you like, for example one for sign-up and one for checkout.
@@ -36,16 +36,19 @@ A screen can sit on more than one board, so you can show it in two flows without
 
 Each board keeps its own settings, saved with the board, so they're still there next time you open it. The grid is only a visual guide: widgets don't snap to it.
 
+When your app is set up for several languages, **Details** also has **All boards** → **Language**. Pick one and every board shows your app in it, right to left for languages such as Arabic. It only changes the preview, not your app. See [Languages and right-to-left text](localization.md).
+
 ## Move around the board
 
 | To | Do this |
 |---|---|
 | Pan | Scroll, or swipe with two fingers on a trackpad. Hold <kbd>Shift</kbd> while scrolling to pan sideways. |
 | Pan with the mouse | Hold <kbd>Space</kbd> and drag, or drag with the middle mouse button. |
-| Zoom | Hold <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> and scroll, or pinch on a trackpad. It zooms where your pointer is. |
-| Zoom to something | Select it and press <kbd>F</kbd>. Double-clicking its row in the [Outline](outline.md) does the same. |
+| Zoom | Hold <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> and scroll, or pinch on a trackpad. It zooms where your pointer is. <kbd>+</kbd> and <kbd>-</kbd> zoom in and out. |
+| Zoom to something | Select it and press <kbd>F</kbd> or <kbd>Shift</kbd> + <kbd>2</kbd>. Double-clicking its row in the [Outline](outline.md) does the same. |
+| See everything, or 100% | Press <kbd>Shift</kbd> + <kbd>1</kbd> to fit everything in view, or <kbd>Shift</kbd> + <kbd>0</kbd> for 100%. |
 
-There are no zoom buttons. Each board remembers its zoom and position on your device, so you pick up where you left off.
+The zoom level in the toolbar, such as **100%**, opens the same choices: **Zoom in**, **Zoom out**, **Zoom to fit**, **Zoom to selection** and **Zoom to 100%**. Each board remembers its zoom and position on your device, so you pick up where you left off.
 
 ## Know your board items
 
@@ -54,6 +57,7 @@ Everything directly on a board is a board item: a screen, a component, or a loos
 - **Title bar.** Screens and components have one above them. It shows the name, and a home icon on your home screen. Hover it to see **Play** and **Open in new tab**. Double-click it to rename the item.
 - **Select and move.** Click the title to select the whole item, then drag it. <kbd>Shift</kbd> + click adds more items to the selection.
 - **Place exactly.** With an item selected, type **X**, **Y**, **W** and **H** under **Layout** in **Details**.
+- **Size.** Screens show at their device size. A component or loose widget without a size of its own fits its content, up to the device width, and one that scrolls takes the device size.
 - **Loose widgets** have no title bar. They live only on the board, so they're not part of your app until you place them inside a screen. That makes the board a good spot for sketching ideas or keeping spare parts nearby.
 - **Frame.** Anything that spills past an item's edge, such as content that doesn't fit, an error box or a blur, is cut off at its frame, so it never covers the items around it.
 
@@ -72,6 +76,7 @@ The toolbar floats at the bottom of the board.
 | **Screen** | none | Opens the template picker to create a screen. See [Create and set up screens](screens.md). |
 | **Text** | <kbd>T</kbd> | Place a text. |
 | **Widget** | <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd> | Opens the Library to add a widget. See [Add widgets](add-widgets.md). |
+| Zoom level, such as **100%** | <kbd>+</kbd>, <kbd>-</kbd> | Opens the zoom menu. See [Move around the board](#move-around-the-board). |
 
 The **Screen** tool is hidden when a screen or component is open on its own. While something is playing, the toolbar gives way to the Play bar.
 
@@ -88,7 +93,7 @@ If one item fails while drawing, only that item shows **This screen failed to re
 
 ## View-only boards
 
-With the **View Only** role in a shared project you can browse, select, copy and export, but not edit. The toolbar shows **View only** instead of the tools. To copy a widget or export it as an image, right-click its row in the [Outline](outline.md) and choose **Copy** or **Export as image...**. See [Workspaces and team members](../account/workspaces.md).
+With the **View Only** role in a shared project you can browse, select, copy and export, but not edit. The toolbar shows **View only** instead of the tools. To copy a widget or export it as an image, right-click it on the board, or its row in the [Outline](outline.md), and choose **Copy** or **Export as image...**. See [Workspaces and team members](../account/workspaces.md).
 
 ## Next steps
 

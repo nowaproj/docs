@@ -19,7 +19,7 @@ Pictures, videos and animations make an app feel alive: a photo on every recipe,
 | **Html** | Text written in HTML | What you type | Yes |
 | **Markdown** | Text written in Markdown | What you type | Yes |
 
-A package is a ready-made add-on that gives your app an extra ability, such as playing YouTube videos. When you add a widget that needs one with <kbd>Enter</kbd> or **Insert**, Nowa opens **Add Missing Dependencies**: click **Add**, and Nowa installs the package and places the widget. If you drag the widget in instead, nothing asks: **Problems** lists the missing package, and **Hot Fix** in **Details** adds it. See [Add a widget that needs a package](../../design/add-widgets.md#add-a-widget-that-needs-a-package).
+A package is a ready-made add-on that gives your app an extra ability, such as playing YouTube videos. When you add a widget that needs one, with <kbd>Enter</kbd>, **Insert** or by dragging it onto a screen, Nowa opens **Add Missing Dependencies**: click **Add**, and Nowa installs the package. See [Add a widget that needs a package](../../design/add-widgets.md#add-a-widget-that-needs-a-package).
 
 ## Add an image {#image}
 

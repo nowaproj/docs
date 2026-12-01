@@ -10,7 +10,7 @@ Stripe lets your app take payments by card, Apple Pay and Google Pay. Nowa build
 ## Before you start
 
 - A Stripe account. While you build, work in a sandbox, Stripe's test environment, where no real money moves.
-- Supabase connected with **Connect**. **Use Keys** isn't enough: Nowa creates tables, deploys functions and saves secrets in your Supabase project through that authorization. See [Connect Supabase](./supabase/connect.md).
+- Supabase connected with **Connect**. **Use API keys** isn't enough: Nowa creates tables, deploys functions and saves secrets in your Supabase project through that authorization. See [Connect Supabase](./supabase/connect.md).
 - Users who sign in with Supabase Auth. The payment functions refuse anyone who isn't signed in. See [Sign users in with Supabase](./supabase/auth.md).
 - For **One-Time** and **Consumable**: a Supabase table with one row per item you sell, a unique ID column and a price column. See [Create a table](./supabase/database.md#create-a-table). For **Subscription**: a price created in Stripe (you need its Price ID).
 - If your app goes on the App Store or Google Play and sells digital goods, credits or subscriptions, read the store rules first: [Follow Apple's rules](../publish/ios.md#store-rules) and [Follow Google Play's rules](../publish/android.md#store-rules).
@@ -26,7 +26,7 @@ You find both on the [API keys page](https://dashboard.stripe.com/apikeys) of yo
 
 ## Turn on Stripe and add your keys
 
-1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Stripe**.
+1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Stripe**.
 2. Turn on **Enabled**. Nowa adds Stripe to your project, so the rest of the page opens up.
 3. Under **1. API Keys**, fill in **Merchant Name** (the name customers see), **Country Code** (your business's two-letter country code; it starts as `US`, but it can be empty when you come back to the page, so check it) and **Publishable Key**. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark confirms the save.
 4. Under **Purchase Types**, select what your app sells.
@@ -43,7 +43,7 @@ Nowa saves the purchase types, and the table and field choices below, when you c
 
 ![The Stripe page in Settings with Enabled on. Under 1. API Keys, the Merchant Name, Country Code (US) and Publishable Key fields are highlighted, and under Purchase Types the One-Time, Consumable and Subscription buttons are highlighted, with One-Time selected and its note below. At the bottom: Connect to Supabase to configure backend settings, secrets, and deploy edge functions.](/img/docs/integrations/integrations-stripe-1.png)
 
-Nowa keeps the three values from step 3 in **Constants** (**Settings** → **General**) and builds them into your app. That's fine, because none of them is secret.
+Nowa keeps the three values from step 3 in **Constants** (**Project settings** → **General**) and builds them into your app. That's fine, because none of them is secret.
 
 ## Add your secret key and webhook
 
@@ -177,7 +177,7 @@ First remove any buttons or logic that use `StripePaymentService`, so nothing in
 
 Nowa also undoes the changes Stripe made to your Android and iOS app settings, such as Apple Pay, but only if you ran **Deploy Configuration** since you last opened the project. If you didn't, those settings stay. Ask Nowa AI in **Agent** mode to clean them up, for example: "Remove the Android and Apple Pay settings Stripe added to my app." Then run your app on a device to check it still starts. People who code can follow the checklist in [What Nowa adds to your code](../code/generated-code.md#stripe).
 
-The iOS **Camera** permission (**Settings** → **General** → **Permissions**) and your values in **Constants** stay. Your Supabase project isn't touched. Delete its tables, functions and secrets yourself if you no longer need them.
+The iOS **Camera** permission (**Project settings** → **General** → **Permissions**) and your values in **Constants** stay. Your Supabase project isn't touched. Delete its tables, functions and secrets yourself if you no longer need them.
 
 ## Next steps
 

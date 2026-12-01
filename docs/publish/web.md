@@ -16,7 +16,7 @@ Publish your app as a website straight from Nowa. One click builds it, hosts it 
 
 ## Publish your app
 
-1. Click **Deploy** in the top bar, then **Deploy** on the **Web** row. Or open the account menu (your avatar at the bottom of the left side bar), click **Project settings** → **Deployment**, open the **Web** tab and click **Publish**.
+1. Click **Deploy** in the top bar, then **Deploy** on the **Web** row. Or open the account menu (your avatar at the bottom of the left sidebar), click **Project settings** → **Deployment**, open the **Web** tab and click **Publish**.
 2. Wait while Nowa works. The status reads **Saving**, then **Creating**, then **Deploying**: Nowa saves your project, checks it, then builds and hosts it. **Creating** appears only when Nowa has to set up your site first. Click **Cancel** to stop.
 3. When it finishes, the **Your Website** card shows **Published** with the date, and your site's address below it.
 4. Click the open icon (**Open in browser**) to visit the site, or the copy icon (**Copy**) to copy the address.
@@ -71,7 +71,7 @@ Serve your site from an address you own, such as `example.com`, instead of the o
 Once **Set** turns into **DNS**, the domain and the **Also www.** switch can't be changed. To change them, click the trash icon in the field (**Remove custom domain**), even while the domain is pending, and start again.
 
 :::note
-Each project has one live site. The separate Development mode from older versions is gone, as [What's New](/new/whats-new/3-8-2) explains.
+Each project has one live site. There's no separate Development mode.
 :::
 
 ## Next steps

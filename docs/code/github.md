@@ -15,7 +15,7 @@ GitHub is a website that keeps Git repositories online. A repository is your pro
 
 ## Connect your GitHub account {#connect-github}
 
-1. Open the Git settings. Click **Settings** in the dashboard sidebar, or in a project open the account menu (your avatar at the bottom of the left side bar) and click **Account settings**. Then, under **Editor settings**, click **Git**.
+1. Open the Git settings. Click **Settings** in the dashboard sidebar, or in a project open the account menu (your avatar at the bottom of the left sidebar) and click **Account settings**. Then, under **Editor settings**, click **Git**.
 2. Under **GitHub Integration**, click **Connect GitHub**. GitHub opens in your browser, and Nowa shows "Waiting for Authorization..." while you approve. It waits up to two minutes; click **Cancel** to stop waiting.
 3. Approve Nowa on GitHub. If GitHub asks which repositories Nowa can use, choose **All repositories**, or **Only select repositories** and pick the ones that hold your apps. You can change this later.
 4. Back in Nowa, once the approval comes through, the account shows with its avatar, its username and how many repositories Nowa can use, such as "Personal · 3 repositories".
@@ -75,7 +75,7 @@ Every commit carries a name and an email, so you and your teammates can see who 
 
 To change it:
 
-1. Open the account menu (your avatar at the bottom of the left side bar), click **Project settings** (or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>), then **Git**. You can also hover the branch row in the **Git** panel and click **Git settings**.
+1. Open the account menu (your avatar at the bottom of the left sidebar), click **Project settings** (or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>), then **Git**. You can also hover the branch row in the **Git** panel and click **Git settings**.
 2. Under **Identity**, type your **Name** and **Email**.
 3. Click **Set Identity**. Your next commits carry the new name; earlier commits keep the one they were made with.
 

@@ -23,7 +23,7 @@ The web needs nothing beyond your Nowa plan. The stores have their own accounts:
 
 ## Check your app details {#app-details}
 
-Stores and phones read these from your project, so set them before your first build. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. The settings open on **Project Details**.
+Stores and phones read these from your project, so set them before your first build. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. The settings open on **Project Details**.
 
 | Setting | What to enter |
 |---|---|

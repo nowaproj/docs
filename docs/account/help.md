@@ -9,10 +9,10 @@ Stuck, or something looks broken? The **?** button puts the Nowa team one click 
 
 ## Open the support panel
 
-- In a project, click **?** (tooltip **Help**) at the bottom of the left side bar, then **Support**.
+- In a project, click **?** (tooltip **Help**) at the bottom of the left sidebar, then **Support**.
 - On the dashboard, click the round **?** button at the bottom right.
 
-![The Help menu open at the bottom of the left side bar: Docs, Talk to an expert, Support and Shortcuts, above the Notifications bell and the Settings gear, which your avatar replaces once you're signed in.](/img/whats_new/3.16.1-sidebar-help.png)
+![The Help menu open at the bottom of the left sidebar: Docs, Talk to an expert, Support and Shortcuts, above the Notifications bell and the Settings gear, which your avatar replaces once you're signed in.](/img/whats_new/3.16.1-sidebar-help.png)
 
 A red badge on **?** counts your unread replies. In the editor in a narrow browser window, such as on a phone, open **More** (⋮) and click **Support** instead.
 
@@ -60,7 +60,7 @@ Want hands-on help from someone who knows Nowa well? Click **Hire an Expert** in
 
 ## Stay up to date {#notifications}
 
-The bell (tooltip **Notifications**) sits next to the version number on the dashboard and at the bottom of the left side bar in a project. A badge counts the ones you haven't seen. Open the bell to read the list, which Nowa then marks as read. Click a notification that has an action to follow it, either a link or the full announcement. "No notifications" means you're caught up.
+The bell (tooltip **Notifications**) sits next to the version number on the dashboard and at the bottom of the left sidebar in a project. A badge counts the ones you haven't seen. Open the bell to read the list, which Nowa then marks as read. Click a notification that has an action to follow it, either a link or the full announcement. "No notifications" means you're caught up.
 
 Announcements can also appear as banners at the bottom right. At most two show at a time, and an announcement past its expiration date no longer shows as a banner. Click the close button (**Dismiss announcement**) to hide one.
 

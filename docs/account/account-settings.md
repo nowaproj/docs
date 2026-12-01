@@ -10,7 +10,7 @@ Account settings is the one place for everything about you in Nowa: your profile
 ## Open account settings
 
 - On the dashboard, click **Settings** in the sidebar.
-- In a project, click your avatar at the bottom of the left side bar to open the account menu, then **Account settings**. The same menu has **Project settings** and **Log out**.
+- In a project, click your avatar at the bottom of the left sidebar to open the account menu, then **Account settings**. The same menu has **Project settings** and **Log out**.
 
 The window has two groups. In a narrow browser window, such as on a phone, it opens as a full-screen list of the account pages instead.
 
@@ -69,7 +69,7 @@ To disconnect, click **Disconnect**, then **Yes** under "Are you sure?". Nowa wa
 ## Log out
 
 - On the dashboard, click the logout icon next to your name in the sidebar (tooltip **Logout**).
-- In a project, click your avatar at the bottom of the left side bar, then **Log out**.
+- In a project, click your avatar at the bottom of the left sidebar, then **Log out**.
 - In **Account details**, click **Log out**.
 
 Whichever you use, Nowa signs you out and opens the sign-in page. Your projects stay where they are, ready for the next time you sign in.

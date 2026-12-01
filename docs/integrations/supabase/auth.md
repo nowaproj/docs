@@ -84,7 +84,7 @@ Or ask Nowa AI. In **Agent** mode, try: "Add a sign-in screen that uses Supabase
 
 Google sign-in with Supabase has three parts: client IDs from Google, Nowa's **Google Sign-In** settings, and Google turned on in Supabase.
 
-1. Create your Google client IDs and add them in **Settings** → **Integrations** → **Google Sign-In**, as [Google Sign-In](../google-sign-in.md) describes.
+1. Create your Google client IDs and add them in **Project settings** → **Integrations** → **Google Sign-In**, as [Google Sign-In](../google-sign-in.md) describes.
 2. In the Supabase dashboard, go to **Authentication** → **Sign In / Providers** and open **Google**.
 3. Turn Google on, then paste your client IDs into **Client IDs**, separated by commas, with the Web Client ID first.
 4. Turn on **Skip nonce check**, which Google sign-in on iOS needs, and save.

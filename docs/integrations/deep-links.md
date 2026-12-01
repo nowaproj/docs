@@ -16,7 +16,7 @@ Decide which links you need:
 
 ## Turn on deep links
 
-1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Deep Links**.
+1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Deep Links**.
 2. Turn on **Enabled**.
 3. Under **Configuration**, fill in **URL Scheme**, **Host** or both.
 4. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark confirms the save.

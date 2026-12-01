@@ -10,7 +10,7 @@ RevenueCat takes care of the tricky parts of selling inside your app: subscripti
 ## Before you start
 
 - A RevenueCat account with a project. You can create both at [app.revenuecat.com](https://app.revenuecat.com).
-- Your app's **Bundle Identifier**, set in **Settings** → **Project Details**. RevenueCat asks for it when you add your iOS and Android apps. See [Check your app details](../publish/index.md#app-details).
+- Your app's **Bundle Identifier**, set in **Project settings** → **Project Details**. RevenueCat asks for it when you add your iOS and Android apps. See [Check your app details](../publish/index.md#app-details).
 - The store rules for selling inside an app: [Follow Apple's rules](../publish/ios.md#store-rules) and [Follow Google Play's rules](../publish/android.md#store-rules).
 
 ## Set up what you sell in RevenueCat
@@ -34,7 +34,7 @@ The real stores each need a little setup of their own before you can sell. Apple
 
 ## Turn on RevenueCat and add your keys {#turn-on-revenuecat}
 
-1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **RevenueCat**.
+1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **RevenueCat**.
 2. Turn on **Enabled**. Nowa sets up everything your app needs to talk to RevenueCat and starts it each time your app opens, so you can go straight to your keys.
 3. Under **Configuration**, paste the public key for each platform you ship. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark shows it's saved.
 

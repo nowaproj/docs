@@ -20,7 +20,7 @@ These features depend on your plan. If yours doesn't include one, Nowa usually t
 | Your own domain for the web version | **Custom Domain** shows **Premium**. | [Publish to the web](../publish/web.md) |
 | Android and iOS builds | Their rows in the **Deploy** menu show **Premium**. | [Get ready to publish](../publish/index.md) |
 | Premium templates | Adding a template marked **Premium** opens **Time to level up**. | [Start from a template](../design/templates.md) |
-| Connecting your own AI agent (desktop app) | **Connect External Agent** doesn't show in the **⋮** menu of the **AI Assistant** panel. It's open to a few accounts for now, and its dialog shows how many calls your plan has left. | [Connect your own AI agent](../ai/external-agent.md) |
+| Connecting your own AI agent (desktop app) | **Connect External Agent** doesn't show in the **⋮** menu of the **Assistant** panel. It's open to a few accounts for now, and its dialog shows how many calls your plan has left. | [Connect your own AI agent](../ai/external-agent.md) |
 
 The [desktop app](../get-started/desktop-app.md) itself is free on every plan, so you can install it whichever plan you're on.
 
@@ -28,7 +28,7 @@ Nowa AI, Android and iOS builds, and code downloads also come with an allowance 
 
 ## See your plan and invoices
 
-1. On the dashboard, click **Settings** in the sidebar. In a project, click your avatar at the bottom of the left side bar, then **Account settings**.
+1. On the dashboard, click **Settings** in the sidebar. In a project, click your avatar at the bottom of the left sidebar, then **Account settings**.
 2. Click **Billing**.
 
 The page shows:
@@ -63,7 +63,7 @@ Open **Settings** → **Usage** to see how much you have left. It has two parts:
 
 ![The Usage page of the account settings window. Plan Usage Limits (highlighted) shows the Starter plan badge and an AI Usage row with its reset time, a progress bar and 0% used. Extra AI Usage (highlighted) shows its description, the Current balance (blurred) and the Buy credits button.](/img/docs/account/account-plans-and-usage-1.png)
 
-Inside a project, the **AI Assistant** panel keeps you posted as you work, so you can see a limit coming:
+Inside a project, the **Assistant** panel keeps you posted as you work, so you can see a limit coming:
 
 - Once you've used most of your plan's AI allowance, a ring with "N% used" appears just above the message field. Point at it to see when it resets.
 - When the plan is used up, it reads "100% used · Using extra credits" if you have extra credits to keep going, or "100% used · No extra credits".

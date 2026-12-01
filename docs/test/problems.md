@@ -46,7 +46,7 @@ Click **Fix**. Nowa applies the fix and checks again, so the row disappears once
 You don't have to understand a problem to get it fixed. Nowa AI can read the same list of problems, run the full code check and change your project, so it's the easiest way through anything without a **Fix** button.
 
 - **Ask in the chat.** Switch to **Agent** mode, the mode that lets the AI change your project, and try: "Check my project for problems and fix them." Or paste one message you copied: "Problems says `Undefined name 'total'.` on the cart screen. What does it mean? Please fix it." Afterwards, look at **Problems** again and click **Run** to check the app still behaves.
-- **Fix with AI** appears next to a preview error ([Run your app](run.md#fix-a-preview-that-wont-start)) and a failed web publish ([Publish to the web](../publish/web.md#if-publishing-fails)). It sends the error log to the **AI Assistant** chat. Use **Agent** mode so the AI can change your project.
+- **Fix with AI** appears next to a preview error ([Run your app](run.md#fix-a-preview-that-wont-start)) and a failed web publish ([Publish to the web](../publish/web.md#if-publishing-fails)). It sends the error log to the chat in the **Assistant** panel. Use **Agent** mode so the AI can change your project.
 - **Explain with AI** appears on a failed step of a cloud build ([When a build fails](../publish/builds.md#when-a-build-fails)). It asks the AI what went wrong.
 
 ## Fix problems that have no button
@@ -54,7 +54,7 @@ You don't have to understand a problem to get it fixed. Nowa AI can read the sam
 Here's what each message means and how to solve it. Whenever a fix would mean changing code, ask Nowa AI to do it for you.
 
 - `'<package>' is a dev dependency, so Nowa does not load it. Move it to dependencies to use it in lib/.`: the package is set up as a tool for building and testing only, not as part of your app. Ask Nowa AI in **Agent** mode: "Move the package [package name] from dev dependencies to dependencies." If you edit code yourself: in `pubspec.yaml`, move it from `dev_dependencies` to `dependencies`.
-- `'<package>' is in the pubspec from a source Nowa does not load, so nothing it defines is available.`: the package comes from somewhere other than the usual package site, such as a Git repository or a folder, so the board can't draw anything from it. **Run** shows whether the real app builds with it.
+- `'<package>' is in the pubspec from a source Nowa does not load, so nothing it defines is available.`: the package comes from a package server other than pub.dev, so the board can't draw anything from it. **Run** shows whether the real app builds with it.
 - `No Home screen Selected, select one of screens as Home Screen`: your app doesn't know which screen to open first. Select a screen and click **Make home screen**. See [Choose the home screen](../design/screens.md#choose-the-home-screen).
 - **Router problems**, such as `Duplicate route path found: "/home".`: two screens share the same address. Fix the route in the Router (**Open Router Editor** in a screen's **Details**). See [Edit a route](../logic/router.md#edit-a-route).
 - `Firebase package name '…' does not match the app package name '…'. Try refreshing the config files`: your Firebase files were made for a different app ID (your app's unique name in the stores), for example before you changed it. **Navigate** opens the **Firebase** settings. See [Refresh the apps and config files](../integrations/firebase/connect.md#refresh-the-apps-and-config-files).

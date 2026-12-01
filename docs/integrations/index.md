@@ -15,7 +15,7 @@ A backend is where your app's shared data lives, so everyone who uses your app s
 |---|---|---|---|
 | Good for | [Sign-in](./supabase/auth.md), a [database](./supabase/database.md) and [file storage](./supabase/storage.md) in one place. Stripe builds on it. | [Sign-in](./firebase/auth.md) with Email/Password, Google or Phone, the [Cloud Firestore](./firebase/firestore.md) database and [push notifications](./firebase/notifications.md). | Any service with a web API: your own server, a public API or Xano. |
 | What you get | Ready-made sign-in functions, query and storage templates, and a panel to test them. | Your Android, iOS and web apps registered in Firebase and set up in your project, plus sign-in functions you pick in Circuit. | A collection per API, with requests you test and turn into models. [Import](./rest-api/import.md) from Swagger, Postman, Xano or cURL. |
-| Start here | [Connect Supabase](./supabase/connect.md), from the **Supabase** tab of the **Data** panel | [Connect Firebase](./firebase/connect.md), from **Settings** → **Integrations** → **Firebase** | [Connect a REST API](./rest-api/index.md), from the **Api** tab of the **Data** panel |
+| Start here | [Connect Supabase](./supabase/connect.md), from the **Supabase** tab of the **Data** panel | [Connect Firebase](./firebase/connect.md), from **Project settings** → **Integrations** → **Firebase** | [Connect a REST API](./rest-api/index.md), from the **Api** tab of the **Data** panel |
 
 ## Show the data on your screens
 

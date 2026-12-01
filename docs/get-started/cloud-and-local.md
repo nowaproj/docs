@@ -34,7 +34,7 @@ Editing, Nowa AI and **Run** work in both. If you don't write code, a cloud proj
 Either way, Nowa needs an internet connection, even in the desktop app and for local projects: it checks your account with Nowa's servers when you open the dashboard or a project.
 
 :::warning
-**Delete** on a local project erases its folder from your disk. To keep the files, use **Remove from list** in the project's ⋮ menu instead.
+**Delete** on a local project you created in Nowa erases its folder from your disk; one you imported or cloned only leaves your list. To keep the files, use **Remove from list** in the project's ⋮ menu instead.
 :::
 
 ## Tell which kind you have

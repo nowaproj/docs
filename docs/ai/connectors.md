@@ -22,7 +22,7 @@ Before you start, sign in to Nowa. Nowa AI reaches your Supabase project through
 1. Click the Supabase icon in the chat field.
 2. Follow what Nowa asks for:
    - If the project isn't connected to Supabase yet, authorize Nowa in the browser window that opens. Then choose **Create New Project** to make a Supabase project for this app, or click **Select** next to one you already have. See [Connect Supabase](../integrations/supabase/connect.md) for the details.
-   - If you connected the project with **Use Keys**, Nowa first asks **OAuth Authentication Required**, because the connector needs your permission on your Supabase account, not only your app's keys. Click **Authenticate** and approve in the browser.
+   - If you connected the project with **Use API keys**, Nowa first asks **OAuth Authentication Required**, because the connector needs your permission on your Supabase account, not only your app's keys. Click **Authenticate** and approve in the browser.
    - If the project is already connected, there's nothing more to do.
 3. When the icon is highlighted and its tooltip reads **Manage MCP**, the connector is on. Switch to **Agent** mode and describe what you want.
 

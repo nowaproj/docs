@@ -65,7 +65,7 @@ Hover a screen's title and click **Play** to tap and scroll at its current size.
 
 **Full Screen** in the same toolbar opens a bigger view with a **Device** panel. See [Share your app](../test/share.md#what-people-see-in-a-preview).
 
-**In Instant play.** Choose **Instant play** in the **Run on** menu (the arrow next to **Run**) to play your whole app in place of the board, without a build. The frame button at the left of the top bar switches between **Phone**, **Tablet**, **Desktop** and **Full screen**. See [Play your app on the board](../test/instant-play.md).
+**In Instant play.** Choose **Instant play** in the **Run on** menu (the arrow next to **Run**) to play your whole app in place of the board, without a build. The frame button at the left of the top bar switches between **Phone**, **Tablet**, **Desktop** and **Full screen**. See [Play the whole app with Instant play](../test/instant-play.md#instant-play).
 
 **In the real app.** **Run** shows your compiled app in a phone frame. The same frame button switches to **Tablet**, or to **Full screen**, which drops the frame. See [Run your app](../test/run.md) and [Run on a device or emulator](../test/devices.md).
 

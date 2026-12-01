@@ -57,7 +57,7 @@ Look at a result before you edit on top of it, and if you use Git, commit before
 
 ## Save standing rules with Custom Instructions
 
-Put rules for every request in **Custom Instructions** (up to 5,000 characters), from the **⋮** menu in the **AI Assistant** header. They apply to this project only and are saved with it, so you don't have to repeat yourself. Good candidates:
+Put rules for every request in **Custom Instructions** (up to 5,000 characters), from the **⋮** menu at the top of the **Assistant** panel. They apply to this project only and are saved with it, so you don't have to repeat yourself. Good candidates:
 
 - "Use theme colors and text styles, never fixed colors."
 - "Put anything used on more than one screen in a component."

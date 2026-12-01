@@ -86,7 +86,7 @@ To line up widgets placed freely, in a **Stack** or on the board, select them, r
 
 ## Edit text on the board
 
-Double-click a **Text**, **Markdown** or **Html** widget (the last two show formatted text), or place one with the **Text** tool, and type. Press <kbd>Esc</kbd> or click away to save. Rich text (text that mixes styles, such as one bold word in a sentence) is edited in **Details**. If the text comes from a variable, editing it here replaces that link with the text you typed. Undo brings the link back.
+Double-click a **Text**, **Markdown** or **Html** widget (the last two show formatted text), or place one with the **Text** tool, and type. Press <kbd>Esc</kbd> or click away to save. Rich text (text that mixes styles, such as one bold word in a sentence) is edited in **Details**. If the text comes from a variable, editing it here replaces that link with the text you typed. Undo brings the link back. A translatable text keeps its link: typing over it changes its words in the language the boards show. See [Translate a text](localization.md#translate-a-text).
 
 ## Copy, cut and paste
 
@@ -103,7 +103,7 @@ Right-click a widget to see everything you can do with it. An unselected widget 
 | **Copy**, **Cut**, **Paste to replace** | See [Copy, cut and paste](#copy-cut-and-paste). |
 | **Bring to front**, **Send to back**, **Order** | Move the widget to the last or first place among the widgets in its group, or, under **Order**, one place later (**Bring forward**) or earlier (**Send backward**). Keys: <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>&#93;</kbd> or <kbd>&#91;</kbd> for one place, plus <kbd>Alt</kbd>/<kbd>Option</kbd> to go all the way. |
 | **Group**, **Ungroup** | **Group** (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>G</kbd>) puts the selected widgets into one group, which matches its parent inside a **Row**, **Column** or **Stack** and is a **Stack** elsewhere. **Ungroup** shows when one group is selected: it moves the children out and removes the group. The key never ungroups. |
-| **Add auto layout**, **Remove auto layout**, **Simplify wrappers** | Line several widgets up in a **Row** or **Column**, place them freely again, or fold a stack of wrappers into one. See [Lay out widgets](layout.md) and the [list of wrappers](../reference/wrappers.md). |
+| **Add auto layout**, **Remove auto layout**, **Simplify wrappers** | Line several widgets up in a **Row** or **Column**, place them freely again, or fold a stack of wrappers into one. See [Switch between stack, row and column](layout.md#switch-between-stack-row-and-column) and [Remove a wrapper](../reference/wrappers.md#remove-a-wrapper). |
 | **Align**, **Edit gradient**, **Flip** | See [Shape widgets on the board](#shape-widgets-on-the-board) and [Snap, measure and align](#snapping-and-guides). |
 | **Create component**, **Detach**, **Copy as new widget** | See [Build reusable components](components.md). |
 | **Add child...**, **Replace with...** | Opens the widget picker dialog to fill an empty widget, or to swap the widget for the one you pick. **Replace with...** keeps its children and the properties the new widget also has. See [Add widgets](add-widgets.md#put-a-widget-inside-a-container). |

@@ -11,7 +11,7 @@ Every Android and iOS build runs in Nowa's cloud and leaves a record. Start a bu
 
 ## Start a build
 
-1. Open the account menu (your avatar at the bottom of the left side bar), click **Project settings** → **Deployment** and open the **Android** or **iOS** tab. On **Android**, **Debug mode** decides which build you start and which builds you see: debug and release builds are listed separately. It's off whenever you open the page from **Project settings**, so turn it on to see your debug builds.
+1. Open the account menu (your avatar at the bottom of the left sidebar), click **Project settings** → **Deployment** and open the **Android** or **iOS** tab. On **Android**, **Debug mode** decides which build you start and which builds you see: debug and release builds are listed separately. It's off whenever you open the page from **Project settings**, so turn it on to see your debug builds.
 2. In **Start New Build**, pick a **Branch**. It starts on the branch you have checked out.
 3. Click **Build**. Above the button, Nowa reminds you: "Starting a build will commit all changes to the selected branch."
 

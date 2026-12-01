@@ -35,7 +35,7 @@ The main area has:
 - **Projects**, with **Search...**, a sort menu, a grid and list switch and the **New project** button. In the desktop app, projects stored on your computer (local projects) get their own **On this device** section. See [Create and manage projects](./projects.md).
 - The **?** button at the bottom right, which opens the support panel. See [Get help](./help.md).
 
-Inside a project, help, notifications and your account sit at the bottom of the left side bar instead. Your avatar there opens the account menu, with **Project settings**, **Account settings** and **Log out**.
+Inside a project, help, notifications and your account sit at the bottom of the left sidebar instead. Your avatar there opens the account menu, with **Project settings**, **Account settings** and **Log out**.
 
 ## Dialogs the dashboard may show
 

@@ -15,7 +15,7 @@ Push notifications reach people even when your app is closed: an order update, a
 
 ## Turn on push notifications
 
-1. Open **Settings** → **Integrations** → **Firebase** and turn on **Push Notifications (FCM)**.
+1. Open **Project settings** → **Integrations** → **Firebase** and turn on **Push Notifications (FCM)**.
 2. The first time, Nowa opens **Add Missing Dependencies**: "Package flutter_local_notifications requires the following dependencies", with the Android permission `RECEIVE_BOOT_COMPLETED` in the list (it lets your app know when the phone has restarted). Click **Add**. The **Test Push Notifications** box appears below the switch.
 3. For iPhones and iPads, do the Apple setup in [Set up notifications for iPhone](#set-up-notifications-for-iphone).
 4. Run or publish your app again, so the new version includes notifications. See [Publish to Google Play](../../publish/android.md) and [Publish to the App Store](../../publish/ios.md).

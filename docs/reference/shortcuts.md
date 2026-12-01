@@ -111,7 +111,7 @@ In a Stack, later widgets are drawn in front, so <kbd>]</kbd> brings a widget fo
 | Pan by dragging | Hold <kbd>Space</kbd> and drag, or drag with the middle mouse button | Hold <kbd>Space</kbd> and drag, or drag with the middle mouse button |
 | Zoom toward the pointer | <kbd>Ctrl</kbd> + scroll, or pinch on a trackpad | <kbd>Cmd</kbd> + scroll, or pinch on a trackpad |
 | Select several items | Drag a box on an empty part of the board | Drag a box on an empty part of the board |
-| Add to the selection (board, **Outline**, screen and component titles) | <kbd>Shift</kbd> + click | <kbd>Shift</kbd> + click |
+| Add to the selection (board, **Outline**, screen and component titles, and **Instant play** with **Select** on) | <kbd>Shift</kbd> + click | <kbd>Shift</kbd> + click |
 | Select a range in **Files** (code mode) | <kbd>Shift</kbd> + click | <kbd>Shift</kbd> + click |
 | Add or remove one item in **Files** (code mode) | <kbd>Ctrl</kbd> + click | <kbd>Cmd</kbd> + click |
 | Select the innermost widget under the pointer | <kbd>Ctrl</kbd> + click | <kbd>Cmd</kbd> + click |
@@ -144,7 +144,7 @@ The restart key does what the restart button in the top bar does: it puts your l
 
 ## Chat with Nowa AI
 
-These work in the chat field of the **AI Assistant** panel. See [Chat with Nowa AI](../ai/chat.md) and [Give Nowa AI context](../ai/context.md).
+These work in the chat field of the **Assistant** panel. See [Chat with Nowa AI](../ai/chat.md) and [Give Nowa AI context](../ai/context.md).
 
 | Action | Windows / Linux | macOS |
 |---|---|---|

@@ -76,7 +76,7 @@ Spotted something that's off? Fix it without leaving your app.
 3. Open **Details** beside your app and change the text, color or spacing.
 4. Press <kbd>Esc</kbd>, or click **Select** again, to go back to using your app.
 
-Nowa AI sees what you pick, too. With **Select** on, ask the **AI Assistant** to "make this button bigger", and it knows exactly which button you mean.
+Nowa AI sees what you pick, too. With **Select** on, ask it to "make this button bigger", and it knows exactly which button you mean.
 
 ## Know what Play can't show {#know-what-instant-play-cant-show}
 

@@ -44,7 +44,7 @@ Publishing on the App Store needs a membership in the Apple Developer Program. I
 
 Apple needs your bundle ID registered, as an App ID, before you can create your app in App Store Connect. You do this once per app, in your developer account. This needs the Account Holder or Admin role.
 
-1. In Nowa, open the account menu (your avatar at the bottom of the left side bar), click **Project settings** → **Project Details** and copy your **Bundle Identifier**.
+1. In Nowa, open the account menu (your avatar at the bottom of the left sidebar), click **Project settings** → **Project Details** and copy your **Bundle Identifier**.
 2. Sign in to your [Apple Developer account](https://developer.apple.com/account) and open **Certificates, Identifiers & Profiles**.
 3. Click **Identifiers** in the sidebar, then the add button (**+**).
 4. Select **App IDs** and click **Continue**. Keep **App** as the type and click **Continue** again.

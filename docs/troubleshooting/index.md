@@ -109,7 +109,7 @@ See [Use the project menu](../account/projects.md#project-menu).
 
 ## Flutter SDK path is not set
 
-The preview and the code check of a local project need Flutter, Google's free toolkit that builds your app. When Nowa finds none, in **Local setup** or on your computer, the message reads "Flutter SDK path is not set. Please configure it in the settings." Open the account menu (your avatar at the bottom of the left side bar) → **Account settings** → **Local setup**, where Nowa can also download Flutter for you. See [Set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk).
+The preview and the code check of a local project need Flutter, Google's free toolkit that builds your app. When Nowa finds none, in **Local setup** or on your computer, the preview says "Flutter SDK path is not set. Please configure it in the settings.", and the code check in **Problems** says the same after "Exception:". Open the account menu (your avatar at the bottom of the left sidebar) → **Account settings** → **Local setup**, where Nowa can also download Flutter for you. See [Set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk).
 
 If your Flutter is older than Nowa's, the version in the status bar turns amber, and clicking it shows "Older than Nowa's 3.50.1; local runs may fail". Click **Local setup** there to update Flutter.
 
@@ -164,7 +164,7 @@ Wait a few minutes, then reload the page or restart the desktop app. If it lasts
 
 ## Still stuck?
 
-You're not on your own. Click **?** at the bottom of the left side bar, then **Support**, and choose **Report an issue** or **Chat with support**. Or email [team@nowa.dev](mailto:team@nowa.dev). See [Get help](../account/help.md#report-an-issue).
+You're not on your own. Click **?** at the bottom of the left sidebar, then **Support**, and choose **Report an issue** or **Chat with support**. Or email [team@nowa.dev](mailto:team@nowa.dev). See [Get help](../account/help.md#report-an-issue).
 
 ## Next steps
 

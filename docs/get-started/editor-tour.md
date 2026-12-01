@@ -11,7 +11,7 @@ The editor is where your app comes together. It's made of a handful of areas tha
 
 1. **Top bar**: where you are, plus the main actions (**Run** and **Deploy**).
 2. **Sidebar**: a strip of icons on the left. The icons at the top open panels, and help, notifications and your account sit at the bottom.
-3. **Side panel**: the panel you opened. **AI Assistant** is open by default, so you can start talking to Nowa AI right away.
+3. **Side panel**: the panel you opened. **Assistant** is open by default, so you can start talking to Nowa AI right away.
 4. **Board**: the large area in the middle, where your screens, components and widgets sit.
 5. **Details**, **Variables** and the **Outline**: panels docked on the board, the first two at the top right and the Outline at the top left.
 6. **Board toolbar**: the tools at the bottom of the board.
@@ -37,7 +37,7 @@ Click an icon to open its panel, and click it again to close it. You can also pr
 
 | Icon | What it opens | Number | Learn more |
 |---|---|---|---|
-| **Assistant** | **AI Assistant**: chat with Nowa AI. | 1 | [How Nowa AI works](../ai/index.md) |
+| **Assistant** | Chat with Nowa AI. | 1 | [How Nowa AI works](../ai/index.md) |
 | **Library** | Everything you can put on the board: your screens, components, models and more, Nowa's built-in widgets, your packages' widgets and your assets (the images and other files your app uses). Search, add, open and drag them onto the board, and manage the packages your app uses. | 2 | [Find and add things with the Library](../design/library.md) |
 | **Themes** | Colors, text styles and widget styles for the whole app, so every screen matches. | 3 | [Create and edit themes](../design/themes.md) |
 | **Search** | Find text across your project, such as a label you want to reword, and replace it everywhere at once. **Symbols** finds names, such as a screen's. | 4 | [Manage project files](../code/files.md) |

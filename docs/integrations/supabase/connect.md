@@ -43,7 +43,7 @@ Nowa can create a Supabase project for your app while you connect, so there's no
 Once you've authorized Nowa, **Connect** skips the browser step and shows your Supabase projects right away. Nowa works with one organization at a time: click **Change organization** to authorize a different one. Projects that aren't active show **Unavailable** and can't be selected. Their status appears under the name.
 
 :::tip
-You can also start from the chat. Click the Supabase icon in the chat field of the **AI Assistant** panel. If the project isn't connected yet, the same connection flow opens.
+You can also start from the chat. Click the Supabase icon in the chat field of the **Assistant** panel. If the project isn't connected yet, the same connection flow opens.
 :::
 
 ### Create a new Supabase project {#create-a-new-supabase-project}
@@ -53,7 +53,7 @@ You can also start from the chat. Click the Supabase icon in the chat field of t
 
    | Field | What to enter |
    |---|---|
-   | **Project Name** | Starts as your project's **Package Name** (in **Settings** → **Project Details**) plus `-backend`, such as `my_app-backend`. Keep it, or type a name you'll recognize in Supabase. |
+   | **Project Name** | Starts as your project's **Package Name** (in **Project settings** → **Project Details**) plus `-backend`, such as `my_app-backend`. Keep it, or type a name you'll recognize in Supabase. |
    | **Region** | Where Supabase keeps your data. Pick the one closest to most of your users, so your app responds faster. It starts as West US (North California). |
    | **Database Password** | A password that protects your database. Nowa needs at least 4 characters, but choose a strong one and keep it somewhere safe, such as a password manager. The eye icon shows what you typed. |
 
@@ -90,7 +90,7 @@ When the connection succeeds, Nowa:
 
 - Sets Supabase up so it starts as soon as your app opens.
 - Adds three ready-made functions, `signIn`, `signUp` and `signOut`, to `SupabaseService`, the one place that holds all your Supabase functions. Everything you add from a template joins them there, and Nowa AI can add more. In Circuit you'll find them under `SupabaseService`, and a Data Builder lists them under **Select Supabase Functions**.
-- Saves your project URL and anon key as two constants, `supabaseUrl` and `supabaseAnonKey`. You can see and edit them in **Settings** → **General** → **Constants**. See [Keys and constants](../constants.md).
+- Saves your project URL and anon key as two constants, `supabaseUrl` and `supabaseAnonKey`. You can see and edit them in **Project settings** → **General** → **Constants**. See [Keys and constants](../constants.md).
 
 Working in the code? See [What Nowa adds to your code](../../code/generated-code.md#supabase).
 

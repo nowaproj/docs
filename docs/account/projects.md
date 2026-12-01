@@ -104,7 +104,7 @@ Click ⋮ on a project card or row.
 **Delete** opens a confirmation that says "This action cannot be reversed." Click **Delete Project** to go ahead. A cloud project is removed from your account.
 
 :::warning
-**Delete** on a local project that Nowa created also erases its folder from your computer, and Nowa can't bring it back. The confirmation names the folder, and its button reads **Delete Project and Files**. To keep the files, use **Remove from list**. A local project you imported or cloned, or one inside a Git repository, is only taken off the list: Nowa asks **Remove "name" from Nowa?** and says "The files stay on disk." The exact rules are in [Work with local projects](../code/local-projects.md#remove-from-list-or-delete).
+**Delete** on a local project that Nowa created also erases its folder from your computer, and Nowa can't bring it back. The confirmation names the folder, and its button reads **Delete Project and Files**. To keep the files, use **Remove from list**. A local project you imported or cloned is only taken off the list: Nowa asks **Remove "name" from Nowa?** and says "The files stay on disk." The exact rules are in [Work with local projects](../code/local-projects.md#remove-from-list-or-delete).
 :::
 
 ## Fix "Project not found" {#project-not-found}

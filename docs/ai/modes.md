@@ -69,7 +69,7 @@ The level applies to every mode, and switching modes keeps it. Nowa remembers yo
 **Thinking** and **Deep Thinking** are part of every paid plan. On the free plan, Nowa AI runs at **Instant**, and the other two levels show a lock with the tooltip **Needs a paid plan**. Picking one opens **Time to level up**, where **Upgrade** shows the plans. See [Plans, billing and AI usage](../account/plans-and-usage.md).
 
 :::note
-Older versions had a "Think Mode" toggle. It's gone: the thinking level sets how much Nowa AI reasons, and you can read its thinking among the steps in the conversation.
+Looking for "Think Mode"? There's no separate toggle: the thinking level sets how much Nowa AI reasons, and you can read its thinking among the steps in the conversation.
 :::
 
 ## When to use which

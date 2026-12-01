@@ -17,7 +17,7 @@ The screens people open pile up like a stack of cards. Opening a screen with `pu
 
 | | GoRouter | Navigator |
 |---|---|---|
-| Used by | New projects (since Nowa 3.5) | Older projects |
+| Used by | New projects | Older projects |
 | You point to a screen by | Its path, such as `/settings` | Picking the screen |
 | Web addresses, the browser's back button, deep links | Supported | Limited or not out of the box |
 

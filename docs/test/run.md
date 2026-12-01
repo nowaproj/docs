@@ -73,7 +73,7 @@ A local project runs the preview with Flutter on your computer. If it isn't set 
 
 ### Let Nowa AI fix it
 
-**Fix with AI** opens the **AI Assistant** and puts a ready-made prompt with the error log into the chat, so you don't have to describe the problem yourself. If the AI isn't busy, the prompt is sent at once. Otherwise it waits in the chat field.
+**Fix with AI** opens the **Assistant** panel and puts a ready-made prompt with the error log into the chat, so you don't have to describe the problem yourself. If the AI isn't busy, the prompt is sent at once. Otherwise it waits in the chat field.
 
 It runs in the chat's current mode, so switch to **Agent** mode to let the AI change your project. In **Plan** mode it only writes a plan. The same button appears on web publishing errors, and **Explain with AI** appears on failed app builds. See [Publish to the web](../publish/web.md) and [Build history and logs](../publish/builds.md).
 

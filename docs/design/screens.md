@@ -29,7 +29,7 @@ Try "Create a login screen with email and password fields and a Sign in button."
 
 ## Set up a screen
 
-Click the screen's title to select it. In **Details**, the **Screen** section holds the screen's frame: the parts around your content.
+Click the screen's title to select it. In **Details**, the **Screen** section (click it to open it) holds the screen's frame: the parts around your content.
 
 | Setting | What it does |
 |---|---|
@@ -52,7 +52,7 @@ A widget counts as a screen when it has the **Screen** wrapper. Without it, it's
 
 ## Name the route
 
-A route is a screen's address in your app, such as `/settings`. Other screens use it to open this one, and on the web it becomes part of the page's link. **Route Settings**, in the **Screen** section, sets it. It appears in projects that use GoRouter, which all new projects do. For an older project, see [Switch an older project to GoRouter](../logic/router.md#switch-an-older-project-to-gorouter).
+A route is a screen's address in your app, such as `/settings`. Other screens use it to open this one, and on the web it becomes part of the page's link. **Route Settings**, in the **Screen** section, sets it. It appears in projects that use GoRouter, which all new projects do. For an older project, see [Older projects that use the Navigator](../logic/router.md#switch-an-older-project-to-gorouter).
 
 1. In **Route Settings**, type a path such as `/settings` in **Path** and press <kbd>Enter</kbd>. If the path can't be used, the field tells you why, for example **The path must start with '/'**. You can also set it in the Router panel: click the route icon next to **Route Settings** (**Open Router Editor**).
 2. To pass data in the address, such as which recipe to show, expand **Route Parameters** and click **+** (**Add Route Parameter**). It works once the screen has a path.

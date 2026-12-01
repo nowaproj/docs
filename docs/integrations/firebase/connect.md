@@ -12,7 +12,7 @@ Once you're connected, sign-in and push notifications are each a switch away, an
 ## Before you start
 
 - **A Firebase project**, and a Google account that can manage it. Nowa can't create the project for you, but it only takes a minute: see [Create a Firebase project](#create-a-firebase-project) below.
-- **Your Bundle Identifier**, set in **Settings** → **Project Details** before you connect. It's your app's unique ID, such as `com.yourcompany.recipes`. Nowa registers your Android and iOS apps in Firebase under this ID, so settle on it first. See [Project settings](../../account/project-settings.md).
+- **Your Bundle Identifier**, set in **Project settings** → **Project Details** before you connect. It's your app's unique ID, such as `com.yourcompany.recipes`. Nowa registers your Android and iOS apps in Firebase under this ID, so settle on it first. See [Project settings](../../account/project-settings.md).
 - **On Windows?** You can connect Firebase in the Windows desktop app, but you can't test Firestore queries inside Nowa there. See [Firebase on Windows](../../troubleshooting/known-issues.md#firebase-on-windows).
 
 ## Create a Firebase project
@@ -30,7 +30,7 @@ That's all you need in the console for now. You don't have to add any apps there
 
 ## Connect your project
 
-1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>.
+1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>.
 2. In the **Settings** list, click **Firebase** under **Integrations**.
 3. Click **Continue with Google**. Google's sign-in opens in a window, or in your browser if you use the desktop app.
 4. Approve the request, so Nowa can see and set up your Firebase projects. Your projects appear under **Projects**.
@@ -46,7 +46,7 @@ Why step 8 matters: reloading the page or closing Nowa soon after **Connect Apps
 ![The Firebase page in Settings after picking a Firebase project: under Apps, the lines Android App, iOS App and Web App will be automatically created and the Connect Apps button, all highlighted.](/img/docs/integrations/integrations-firebase-connect-1.png)
 
 :::note
-Nowa AI can't connect Firebase for you. If you ask, it points you to **Settings** → **Integrations** → **Firebase**, so that Nowa sets everything up the right way.
+Nowa AI can't connect Firebase for you. If you ask, it points you to **Project settings** → **Integrations** → **Firebase**, so that Nowa sets everything up the right way.
 :::
 
 ## If something goes wrong
@@ -70,7 +70,7 @@ Working in the code? See [What Nowa adds to your code](../../code/generated-code
 
 ## The connected page
 
-Once you're connected, **Settings** → **Integrations** → **Firebase** becomes your control panel for Firebase. It shows these sections, top to bottom.
+Once you're connected, **Project settings** → **Integrations** → **Firebase** becomes your control panel for Firebase. It shows these sections, top to bottom.
 
 | Section | What it does |
 |---|---|
@@ -96,7 +96,7 @@ Refresh reuses the apps Nowa already connected. It doesn't register new ones. To
 
 ## Disconnect Firebase
 
-1. Open **Settings** → **Integrations** → **Firebase** and click **Disconnect Project**.
+1. Open **Project settings** → **Integrations** → **Firebase** and click **Disconnect Project**.
 2. In the **Disconnect Firebase Project** dialog, choose what happens to your Cloud Firestore collections and queries:
    - **Keep Files** keeps them, so you can reuse them with another Firebase project. Your queries show errors until you connect again.
    - **Clear All Files** deletes them too.

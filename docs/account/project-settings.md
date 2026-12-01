@@ -9,7 +9,7 @@ Project settings are where your app gets its identity: the name people see under
 
 ## Open project settings {#open-app-settings}
 
-1. In a project, open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. If you haven't signed in, the gear (**Settings**) in that spot opens them.
+1. In a project, open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. If you haven't signed in, the gear (**Settings**) in that spot opens them.
 2. The settings open in a popup over your project, on **Project Details**. Pick another page in the list on the left.
 3. When you're done, click outside the popup or press <kbd>Esc</kbd>. You're right back where you were.
 

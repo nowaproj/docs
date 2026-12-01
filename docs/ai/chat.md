@@ -9,7 +9,7 @@ Type what you want, press <kbd>Enter</kbd> and watch Nowa AI work. Every step it
 
 ## Send a message
 
-1. Click the chat field at the bottom of the **AI Assistant** panel and type your request.
+1. Click the chat field at the bottom of the **Assistant** panel and type your request.
 2. Press <kbd>Enter</kbd> or click **Send**. Your message appears in the conversation and Nowa AI starts working.
 
 To add a new line instead of sending, press <kbd>Shift</kbd>, <kbd>Ctrl</kbd> or <kbd>Cmd</kbd> + <kbd>Enter</kbd>. <kbd>Alt</kbd>/<kbd>Option</kbd> + <kbd>Backspace</kbd> deletes the previous word.

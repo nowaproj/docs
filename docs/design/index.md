@@ -34,7 +34,7 @@ The board is part of the desktop-width layout. On a phone-sized window Nowa show
 
 ## Design with Nowa AI and by hand
 
-The **AI Assistant** panel is open next to the board when you open a project. Describe a screen and [Nowa AI](../ai/index.md) builds it. When it creates a screen, it places it on your board, so you see the result right away. Then refine by hand: select a widget and change it in **Details**.
+The **Assistant** panel is open next to the board when you open a project. Describe a screen and [Nowa AI](../ai/index.md) builds it. When it creates a screen, it places it on your board, so you see the result right away. Then refine by hand: select a widget and change it in **Details**.
 
 The two work well together. The widget you select on the board is attached to your next message automatically, so you can point at exactly what you want changed. See [Give Nowa AI context](../ai/context.md).
 

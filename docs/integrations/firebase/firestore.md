@@ -32,7 +32,7 @@ Rules (Firestore Security Rules) decide who can read and change your data. You e
 
 ## Add collections and queries {#add-collections-and-queries}
 
-Your collections and queries live in the **Firestore** tab of the **Data** panel, the database icon in the left side bar.
+Your collections and queries live in the **Firestore** tab of the **Data** panel, the database icon in the left sidebar.
 
 1. Open the **Data** panel and click the **Firestore** tab. It lists your **Collections** and **Queries**, with a search field on top.
 2. Click **+** (**Add**) and choose **New collection** or **New query**. In a project that has none yet, you can also click **Add collection**.

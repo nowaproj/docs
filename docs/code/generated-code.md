@@ -45,7 +45,7 @@ Each line brings its own import, and they all run before `runApp`, so Firebase, 
 
 You can't delete `lib/main.dart`. If it goes missing anyway, or loses its `main()`, **Problems** offers **Fix**, which opens **Reset main file**. **Reset** writes a fresh `lib/main.dart` and replaces everything in the old one. That file uses Flutter's `Navigator` (a `MaterialApp` with `initialRoute` and `routes`), expects a `HomePage` class in `lib/pages/home_page.dart`, and its `MultiProvider` lists only `AppState`. So afterwards:
 
-- In a GoRouter project, make `MyApp` return `MaterialApp.router(routerConfig: appRouter, ...)` again and import `globals/router.dart`, yourself or with Nowa AI. Don't use **Enable GoRouter** in the Router panel for this: it replaces `lib/globals/router.dart` with a single route for the home screen.
+- In a GoRouter project, make `MyApp` return `MaterialApp.router(routerConfig: appRouter, ...)` again and import `globals/router.dart`, yourself or with Nowa AI.
 - Attach your other global states again ([Global state](#global-state)).
 
 See [Find and fix problems](../test/problems.md#fix-a-problem-with-one-click).
@@ -90,7 +90,7 @@ A few more changes happen outside those files:
 - **Permissions** are stored under `permissions` in `.nowa/settings.json`. See [Set permissions](../account/project-settings.md#set-permissions).
 - Integrations edit a few more files, such as `MainActivity.kt` and `ios/Runner/Runner.entitlements`. Their sections below list them.
 - **Android files for Flutter 3.50.1.** Flutter 3.50.1 needs Gradle 9.3.1, the Android Gradle Plugin 9.1.1 and Kotlin 2.4.10 or later. When yours are older, Nowa asks before an Android cloud build or device run (**Your Android files need updating**), and **Update** raises them to 9.5.0, 9.3.1 and 2.4.20 in `android/gradle/wrapper/gradle-wrapper.properties`, `android/settings.gradle.kts` and `android/build.gradle.kts` (or `.gradle`), keeping every other line. With Git, it commits that alone as "Update Android files for Flutter 3.50.1", unless something is staged or those files had other changes. Files that predate Flutter's Gradle plugin loader are replaced with Nowa's templates, the manifest included, so hand changes to them are lost. Opening a project never changes these files.
-- Nowa AI and a [connected external agent](../ai/external-agent.md) can edit any project file, `Info.plist` and the Android manifest included, for things like a background mode or a service. Permissions go through their `set_permissions` tool, and Nowa refuses their edits to `.nowa/`.
+- Nowa AI and a [connected external agent](../ai/external-agent.md) can edit any project file, `Info.plist` and the Android manifest included, for things like a background mode or a service. Permissions go through their `set_permissions` tool, and Nowa refuses their edits to `.nowa/`. In a UI package (one with no `lib/main.dart` of its own, in a monorepo or with a `design/` folder), their previews, mock data and prototypes go in `design/<feature>.dart`, and Nowa refuses an edit that would make `lib/` export them.
 
 ### The `.nowa` folder
 
@@ -173,6 +173,7 @@ To make your app speak several languages, see [Languages and right-to-left text]
 
 - **The setup.** Your app translates the way Flutter recommends, with ARB files. When Nowa AI sets up your languages, it adds `flutter_localizations`, `intl` and `generate: true` to `pubspec.yaml`, an `l10n.yaml` that reads the ARB files from `lib/l10n/` (one per language, such as `app_en.arb` and `app_ar.arb`, with your app's first language as the template that declares every message), and `AppLocalizations`' delegates and locales on your `MaterialApp`. Widgets read a message as `AppLocalizations.of(context).greeting`.
 - **Generated code.** Whenever an ARB file changes, from the board, Nowa AI, the code editor or Git, Nowa writes `lib/l10n/app_localizations.dart` and one file per language right away, as `flutter gen-l10n` would, without running Flutter, so it works in cloud projects too. On `material_ui`, they bring Material's, Cupertino's and the widgets' translations through `GlobalMaterialLocalizations.delegates`. Change the ARB files, not these: Nowa AI's edits to them are refused.
+- **From Details.** Adding a language under **All boards** → **Language** writes `app_<language>.arb` next to the template with only its `@@locale`, and removing one deletes that file and its generated file, with no undo. **Translate** adds the text to the template under a key made from its words, such as `welcomeBack` for "Welcome back!", and writes `AppLocalizations.of(context).welcomeBack` in its place; undo takes the message out of every ARB file. Emptying a translation removes its key, so the template's text shows. The language the boards show is saved as `preview_locale`, never in your app's code.
 - **A broken ARB file** shows in **Problems**, under **Languages**: `The translations could not be generated, so the app still shows the last ones that were: <error>`.
 - **Your own way.** An app that already translates in its own way keeps it, unless you ask Nowa AI to move it to ARB files. The board also runs localization delegates written in your project: a `LocalizationsDelegate` whose `load` returns your own translations class, which widgets read with `Localizations.of(context, YourClass)`. If a delegate fails to load, the board keeps drawing, and **Logs** says `Could not load <DelegateClass>: <error>`.
 
@@ -215,7 +216,7 @@ To move between screens, see [Navigate between screens](../logic/navigation.md) 
 - **Routes.** Each route is a `GoRoute`, such as `GoRoute(path: '/home-page', builder: (context, state) => const HomePage())`, and sub-routes go in its `routes` list. A path parameter, such as `:id` in `/product/:id`, is read in the builder with `state.pathParameters['id']` and passed to the screen's constructor. A query parameter is read with `state.uri.queryParameters['q']`.
 - **Router Configuration.** **Initial Location** is the router's `initialLocation`, the path your app opens first. **Redirect Logic**, on the router or on one route, adds a `redirect` function that takes `context` and `state` and starts by returning `null`, which lets everyone through. **Remove # in URLs** adds `usePathUrlStrategy();` to `main()` and the `flutter_web_plugins` SDK package.
 - **Navigation steps.** The **GoRouter** step writes `GoRouter.of(context).push('/path')`, and its **Type** is the method, such as `push`, `go` or `pop`. The **Navigator** step writes `Navigator.of(context).push(MaterialPageRoute(builder: ...))`.
-- **Older projects**, and one saved from the **Simple app** playground, use Flutter's `Navigator`, with the `routes` map in `MaterialApp` described under [Screens and routes](#screens-and-routes). To move one to GoRouter, see [Switch an older project to GoRouter](../logic/router.md#switch-an-older-project-to-gorouter).
+- **Older projects**, and one saved from the **Simple app** playground, use Flutter's `Navigator`, with the `routes` map in `MaterialApp` described under [Screens and routes](#screens-and-routes). See [Older projects that use the Navigator](../logic/router.md#switch-an-older-project-to-gorouter).
 
 ## Actions and popups {#actions-and-popups}
 
@@ -235,7 +236,7 @@ In code you can combine platform checks, as in `NPlatform.isAndroid || NPlatform
 
 The categories in Circuit's **+** menu hold more than the pages show:
 
-- **MATERIAL** also has `showMenu`, `showSearch` (it needs a `SearchDelegate`, which you write in code) and `showAboutDialog`.
+- **MATERIAL_UI** also has `showMenu`, `showSearch` (it needs a `SearchDelegate`, which you write in code) and `showAboutDialog`.
 - **DART:ASYNC** has `Timer`, `unawaited` and `scheduleMicrotask`.
 - **PACKAGE:** followed by your package name, such as `PACKAGE:MY_APP`, lists your own functions, classes with public static members, such as `AppConstants`, and singletons, classes with one shared instance (a static `_instance` and a factory constructor), such as `SupabaseService` and your API collections.
 - A package you add brings its own category, listing its functions and the same kinds of classes. To make an object from any other class, use **Create...**.

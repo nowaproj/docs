@@ -29,7 +29,7 @@ Nowa uses the **Bundle Identifier** as your app's package name on Android, the u
 
 Debug builds are for quick tests on your own phone. They're unsigned, so you can build one before you have a key.
 
-1. Open the account menu (your avatar at the bottom of the left side bar), click **Project settings** → **Deployment** and open the **Android** tab.
+1. Open the account menu (your avatar at the bottom of the left sidebar), click **Project settings** → **Deployment** and open the **Android** tab.
 2. Turn on **Debug mode**. Its note reads "Unsigned builds for quick testing on devices. Turn off for store-ready release builds."
 3. Pick a **Branch** and click **Build**. Leave the default unless you work with several branches. [Start a build](./builds.md#start-a-build) explains what a branch is and the build card.
 4. When the build finishes, open **Latest Build**, click the `.apk` file under **Artifacts** to download it, then install it on an Android device.

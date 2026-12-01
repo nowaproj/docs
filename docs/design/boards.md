@@ -36,7 +36,7 @@ A screen can sit on more than one board, so you can show it in two flows without
 
 Each board keeps its own settings, saved with the board, so they're still there next time you open it. The grid is only a visual guide: widgets don't snap to it.
 
-When your app is set up for several languages, **Details** also has **All boards** → **Language**. Pick one and every board shows your app in it, right to left for languages such as Arabic. It only changes the preview, not your app. See [Languages and right-to-left text](localization.md).
+When your app is set up for several languages, **Details** also has **All boards** → **Language**. Pick one and every board shows your app in it, right to left for languages such as Arabic. It only changes the preview, not your app. See [See your screens in each language](localization.md#preview-a-language).
 
 ## Move around the board
 

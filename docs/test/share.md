@@ -96,7 +96,7 @@ Sometimes you want to share more than the app: a template for others to build on
 
 This works for cloud projects. In a local project, **Sharing** has only the **Cover**. Members with **View Only** access don't see **Sharing**.
 
-1. Open the account menu (your avatar at the bottom of the left side bar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Then click **Project Details**.
+1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Then click **Project Details**.
 2. Scroll to **Sharing** and turn on **Public project**. Nowa asks "Make this project public?": "Your project becomes open source, anyone with the link can read every file and save their own copy of it." A warning adds that this "would expose any API keys, tokens and any other secrets".
 3. Tick "I checked, there are no secrets in this project" and click **Make public**. **Make public** stays dimmed until the box is ticked. **Cancel** leaves the project private.
 4. The link and three icon buttons appear next to the switch: **Copy link**, **Open in a new tab** and **Link options**. Click **Copy link**, or **Open in a new tab** to try it yourself.
@@ -117,7 +117,7 @@ Click **Link options** to choose what visitors see first. A popup opens over the
 |---|---|
 | **Code mode** | Opens the project in code mode, where the project's files are shown as code. |
 | **Preview** | Plays the app next to the code. Needs **Code mode**. |
-| **Assistant** | Opens the **AI Assistant** panel. |
+| **Assistant** | Opens the **Assistant** panel. |
 | **Opened file** | Picks the file that opens first. Click it and search for a file, or choose **Default**. |
 
 ### Choose the project cover

@@ -14,7 +14,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Term | What it means |
 |---|---|
 | Agent mode | The Nowa AI mode that builds everything, from design to working features. Chip: **Agent**. See [Design, Plan and Agent modes](../ai/modes.md#agent-mode). |
-| AI Assistant | The panel where you chat with Nowa AI. Open it with the **Assistant** icon in the sidebar. See [Chat with Nowa AI](../ai/chat.md). |
+| AI Assistant | The **Assistant** panel, where you chat with Nowa AI. Open it with the **Assistant** icon in the sidebar. Its header reads **AI Assistant** until the chat gets a name. See [Chat with Nowa AI](../ai/chat.md). |
 | AppState | The global state every new project starts with. See [Share data across your app](../logic/global-state.md). |
 | Board | The design surface where your screens, components and widgets sit side by side, like pages pinned to a wall. Switch boards from the **Boards** chip in the top bar. See [Work with boards](../design/boards.md). |
 | Board item | Anything placed directly on a board: a screen, a component or a loose widget such as a shape. Screens and components have a title bar with **Play** and **Open in new tab**. See [Work with boards](../design/boards.md#know-your-board-items). |
@@ -35,7 +35,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Details panel | The panel on the right of the board that shows the selected item's properties. See [Change widget properties](../design/properties.md). |
 | Embedded preview | Where **Run** shows your real, compiled app, right inside Nowa. See [Run your app](../test/run.md). |
 | Event | A property like **On Pressed** or **On Tap** that starts your logic when something happens. See [Respond to taps and other events](../logic/events.md). |
-| External agent | Claude Code, Claude Desktop or Cursor connected to build in Nowa, from **Connect External Agent** in the **⋮** menu of the **AI Assistant** panel. Desktop app, if your plan includes it. See [Connect your own AI agent](../ai/external-agent.md). |
+| External agent | Claude Code, Claude Desktop or Cursor connected to build in Nowa, from **Connect External Agent** in the **⋮** menu of the **Assistant** panel. Desktop app, open to a few accounts for now (email `team@nowa.dev`). See [Connect your own AI agent](../ai/external-agent.md). |
 | Files panel | The sidebar panel labeled **Files**, shown in code mode. It lists the whole project tree. In the designer, the Library takes its place. See [Manage project files](../code/files.md). |
 | Global state | App-wide data and functions that every screen can use, such as a shopping cart. See [Share data across your app](../logic/global-state.md). |
 | Instance | One use of a component. Every instance follows the component's design, and params give each one its own content, such as a different recipe on each card. See [Build reusable components](../design/components.md). |
@@ -51,14 +51,14 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Plan mode | The Nowa AI mode that writes a plan you review before anything changes. Chip: **Plan**. See [Design, Plan and Agent modes](../ai/modes.md#plan-mode). |
 | Play | Playing one screen or component right on the board: hover its title and click **Play**. See [Play your app instantly](../test/instant-play.md). |
 | Playground | The editor you can use without an account, at `app.nowa.dev/playground`. See [Try Nowa without an account](../get-started/playground.md). |
-| Project settings | The settings of one project: name, identifiers, permissions, constants and more. Open them from your avatar at the bottom of the left side bar → **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. See [Project settings](../account/project-settings.md). |
+| Project settings | The settings of one project: name, identifiers, permissions, constants and more. Open them from your avatar at the bottom of the left sidebar → **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. See [Project settings](../account/project-settings.md). |
 | Public project | A cloud project that anyone with its link can open in Nowa and keep their own copy of. Turn it on in **Project Details** → **Sharing**. See [Share your app](../test/share.md). |
 | Router | The editor that lists your app's routes, the paths that open your screens, and decides which screen opens first. Open it with the route icon (**Open Router Editor**) under **Route Settings** in a screen's **Details**. See [Set up routes in the Router panel](../logic/router.md). |
 | Run | The top-bar button that runs your app on the target you pick in **Run on**: **Instant play**, the **Embedded preview** or a device. See [Run your app](../test/run.md). |
 | Screen | A page of your app, such as a home page, a product page or a checkout. The **Library** lists your screens. See [Create and set up screens](../design/screens.md). |
 | Session | One conversation with Nowa AI. Start one with **New chat**; reopen old ones in **Chat history**. See [Undo AI changes and reopen chats](../ai/undo-and-history.md#start-a-new-session). |
 | Share Preview | A link and QR code that let people try your app in a browser. Click **Share preview** while an item plays on the board. Cloud projects only. See [Share your app](../test/share.md). |
-| Support panel | The panel with **Your tickets**, **Report an issue**, **Chat with support** and more. Open it from **?** (**Help**) → **Support** at the bottom of the left side bar, or with the round **?** on the dashboard. See [Get help](../account/help.md). |
+| Support panel | The panel with **Your tickets**, **Report an issue**, **Chat with support** and more. Open it from **?** (**Help**) → **Support** at the bottom of the left sidebar, or with the round **?** on the dashboard. See [Get help](../account/help.md). |
 | Template | A ready-made screen or component, such as a login flow or a dashboard, that you add and make your own. See [Start from a template](../design/templates.md). |
 | Theme | Your app's colors, text styles and widget styles, edited in the **Themes** panel. See [Create and edit themes](../design/themes.md). |
 | Thinking level | How much Nowa AI reasons before it acts: **Instant** (fastest), **Thinking** (balanced, the default) or **Deep Thinking** (extra reasoning). See [Design, Plan and Agent modes](../ai/modes.md#set-the-thinking-level). |
@@ -81,7 +81,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Fixed, Auto and Expand | How a widget's width or height is set under **Layout**: **Fixed** keeps the size you type, **Auto** takes the size of its content, and **Expand** takes the space left in a row or column. See [Lay out widgets](../design/layout.md#size-widgets). |
 | Flutter | Google's free, open-source toolkit for building apps for iPhone, Android, the web and desktop from one project. Nowa builds Flutter apps, so what you make is real Flutter code that you own. |
 | Group | Widgets held together so they move and resize as one. A group is a **Stack**, a **Row** or a **Column**. See [Lay out widgets](../design/layout.md#groups). |
-| Localization and right-to-left (RTL) | Localization means making your app work in several languages. Right-to-left languages, such as Arabic and Hebrew, also start their layout on the right: set **Text Direction** to `rtl`. See [Languages and right-to-left text](../design/localization.md). |
+| Localization and right-to-left (RTL) | Localization means making your app work in several languages. Right-to-left languages, such as Arabic and Hebrew, start their layout on the right. A translated app does this by itself; to set it yourself, use **Text Direction**. See [Languages and right-to-left text](../design/localization.md). |
 | Markdown and HTML | Two ways to write formatted text. Markdown uses simple symbols, such as `**bold**`, and HTML is the language of web pages. The **Markdown** and **Html** widgets show them. See [Widget catalog](./widgets/index.md#markdown). |
 | Material and Cupertino | Material is Google's design system and the standard look of Flutter widgets. Cupertino widgets look like iPhone apps. In the Library, click **Show packages** to find them. |
 | Overflow | Content that doesn't fit the space it's given. Text that's too long follows its **Overflow** setting, for example `ellipsis` to end it with "…". Content that's too tall for the screen needs a [Scroll View](./wrappers.md#scrollview). |
@@ -180,8 +180,8 @@ If you followed older tutorials, these names changed:
 | You may have seen | Now |
 |---|---|
 | Think Mode | Thinking levels (**Instant**, **Thinking**, **Deep Thinking**) |
-| New Session | **New chat** (the **+** at the top of the AI panel). The mobile app still says **New Session**. |
-| Chat History in the ⋮ menu | The **Chat history** icon (the clock) at the top of the AI panel |
+| New Session | **New chat** (the **+** at the top of the **Assistant** panel). The mobile app still says **New Session**. |
+| Chat History in the ⋮ menu | The **Chat history** icon (the clock) at the top of the **Assistant** panel |
 | Replay checkpoint | **Reapply Checkpoint** |
 | Instant preview, Play mode, Instant Play on the board | **Play**. **Instant play** is the **Run on** target that plays your whole app |
 | Instant Preview Share | **Share preview**, a link and QR code |
@@ -190,7 +190,7 @@ If you followed older tutorials, these names changed:
 | Widgets panel | The **Library**, with **Page** and **Component** tiles now shown as rows |
 | Open widget picker (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>P</kbd>) | **Add a widget**: <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>, which opens the Library. <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>P</kbd> runs your app. |
 | Board chip | The **Boards** chip, with a **Search boards** field |
-| Settings gear in the top bar | Your avatar at the bottom of the left side bar → **Project settings** |
+| Settings gear in the top bar | Your avatar at the bottom of the left sidebar → **Project settings** |
 | **Built-in** in the Library, Settings → **Packages** | **Show packages** in the **Library** |
 | Move Up, Move Down, Move To Top, Move To Bottom | **Move Up** is now **Send backward**, **Move Down** is **Bring forward**, **Move To Top** is **Send to back** and **Move To Bottom** is **Bring to front** |
 | Fractional Sized Box, Clip Radius, Default text style (wrappers) | **Fractionally Sized Box**, **Clip radius**, **Default Text Style** |

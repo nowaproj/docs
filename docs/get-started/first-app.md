@@ -27,13 +27,13 @@ You describe an app in plain words, Nowa AI builds it on your board, and you fin
 
 ![The dashboard prompt box under What do you want to build? with a short habit tracker prompt typed, and the mode menu open under the Design chip (highlighted): Design marked Start here, Plan and Agent. The Thinking chip, the send button and the example prompt chips (Split the Bill and part of Shared Grocery List) are around it.](/img/docs/get-started/get-started-first-app-1.png)
 
-**You should see:** a loading screen that says "Setting things up…", then "Naming your app…" and "Creating your project…". Nowa creates the project for you, names it, and opens the editor with your prompt in the **AI Assistant** panel. Nowa AI is already working on it.
+**You should see:** a loading screen that says "Setting things up…", then "Naming your app…" and "Creating your project…". Nowa creates the project for you, names it, and opens the editor with your prompt in the **Assistant** panel. Nowa AI is already working on it.
 
 If **Welcome to Nowa!** appears over the editor, click **Take the quick tour** for a short guided tour, or **Close**. The [editor tour](./editor-tour.md) covers the same ground.
 
 ## 2. Watch Nowa AI build it
 
-The **AI Assistant** panel on the left shows each step as it happens, and new screens appear on the board in the middle as they're designed. It's worth reading along: you'll see how Nowa AI turns your idea into screens.
+The **Assistant** panel on the left shows each step as it happens, and new screens appear on the board in the middle as they're designed. It's worth reading along: you'll see how Nowa AI turns your idea into screens.
 
 - If a **Questions** card appears, Nowa AI wants to check something with you before it goes on. Pick an answer for each question, then click **Send Answers**.
 - To stop, click the red stop button at the bottom right of the chat (tooltip **Abort**). Changes made before you stop stay.

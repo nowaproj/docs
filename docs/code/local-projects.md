@@ -62,7 +62,7 @@ If you change both copies, [Git](git.md#move-work-between-a-cloud-and-a-local-pr
 
 To create the copy:
 
-1. Open the project, open the account menu (your avatar at the bottom of the left side bar), click **Project settings** (or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>) and choose **Project Sync**. From the dashboard, you can instead open the project's ⋮ menu and click **Upload to cloud...** for a local project or **Download to local...** for a cloud project, and **Sync...** once they're linked.
+1. Open the project, open the account menu (your avatar at the bottom of the left sidebar), click **Project settings** (or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>) and choose **Project Sync**. From the dashboard, you can instead open the project's ⋮ menu and click **Upload to cloud...** for a local project or **Download to local...** for a cloud project, and **Sync...** once they're linked.
 2. For a local project, pick a place under **Select Workspace** and click **Clone to Cloud**. The first entry, **Cloud Projects**, means no workspace. For a cloud project, choose a folder in **Path** and click **Clone to Local**.
 3. Wait for the copy to finish. It opens when it's ready, and your original project stays as it was.
 

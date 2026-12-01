@@ -11,16 +11,16 @@ Already work with a coding agent? Connect Claude Code, Claude Desktop or Cursor 
 
 ## Before you start
 
-- Use the Nowa [desktop app](../get-started/desktop-app.md), signed in with an account whose plan includes external agent calls. It's open to a few accounts for now: to get access, email `team@nowa.dev` and the Nowa team will set you up.
+- Use the Nowa [desktop app](../get-started/desktop-app.md), signed in with an account that has access to external agents. It's open to a few accounts for now: to get access, email `team@nowa.dev` and the Nowa team will set you up.
 - Use Claude Code, Claude Desktop, Cursor or another coding agent that can add an MCP server by URL. An MCP server is the standard connection point that lets an AI agent use another app's tools, and the Nowa desktop app runs one for you.
 - For Claude Code, you'll run one command in a terminal, the command-line app on your computer (such as Terminal on macOS).
 
-Until your plan includes it, the **⋮** menu in the **AI Assistant** header doesn't show **Connect External Agent**. In the web app, the entry explains how to connect through the desktop app. Nowa rechecks your access while it runs, so access starts and stops without a restart.
+Until your account has access, the **⋮** menu at the top of the **Assistant** panel doesn't show **Connect External Agent**. In the web app, the entry explains how to connect through the desktop app. Nowa rechecks your access while it runs, so access starts and stops without a restart.
 
 ## Connect your agent
 
 1. In the desktop app, open a project.
-2. Click **⋮** in the **AI Assistant** header, then **Connect External Agent**.
+2. Click **⋮** at the top of the **Assistant** panel, then **Connect External Agent**.
 3. Copy what your agent needs. The copy button next to each field confirms with a message such as "Claude Code copied".
    - **Claude Code**: copy the **Claude Code** command. In a terminal, go to the folder you start Claude Code from, paste the command and press <kbd>Enter</kbd>. Claude Code confirms with a line that starts with "Added".
    - **Other agents**: copy the **MCP Server URL**, paste it into your agent, and ask it to add Nowa as an MCP server. For Cursor, see [Add Nowa to Cursor](#add-nowa-to-cursor).

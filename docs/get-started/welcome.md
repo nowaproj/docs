@@ -53,7 +53,7 @@ You can start on the free plan. **Deploy** is for cloud projects, and publishing
 
 | Term | What it means |
 |---|---|
-| **Nowa AI** | The AI agent that builds, edits and fixes your app when you ask. It lives in the **AI Assistant** panel (the **Assistant** icon in the sidebar). |
+| **Nowa AI** | The AI agent that builds, edits and fixes your app when you ask. It lives in the **Assistant** panel, the first icon in the sidebar. |
 | **Board** | The design surface where your screens, components and widgets sit side by side, like pages pinned to a wall. |
 | **Screen** | A page of your app, such as a home page, a product page or a checkout. The [Library](../design/library.md) lists your screens. |
 | **Component** | A piece you build once and reuse on any screen, such as a product card. Change it once and every copy updates. |

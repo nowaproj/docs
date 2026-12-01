@@ -15,7 +15,7 @@ With Firebase Authentication, people can create an account in your app and sign 
 
 Firebase only lets people sign in with methods you've switched on in your Firebase project, so start there.
 
-1. In Nowa, open **Settings** → **Integrations** → **Firebase** and click **Enable on Firebase.** under the **Authentication** switch. Your project's Authentication page opens in the Firebase console. You can also get there from the console's menu: **Security** → **Authentication**.
+1. In Nowa, open **Project settings** → **Integrations** → **Firebase** and click **Enable on Firebase.** under the **Authentication** switch. Your project's Authentication page opens in the Firebase console. You can also get there from the console's menu: **Security** → **Authentication**.
 2. Open the **Sign-in method** tab.
 3. Turn on each method your app will offer, and click **Save**:
    - **Email/Password**: people sign up with their email address and a password they choose.
@@ -34,7 +34,7 @@ Firebase's guides cover each method: [Email/Password](https://firebase.google.co
 
 Now tell Nowa which methods to set up in your app.
 
-1. Open **Settings** → **Integrations** → **Firebase**.
+1. Open **Project settings** → **Integrations** → **Firebase**.
 2. Turn on **Authentication**. **Add Provider** appears below the **Push Notifications (FCM)** section. The status bar may then show an error that starts with "Unsupported operation: Unsupported invalid type" while **Problems** says "No issues detected". You can carry on. See [Known issues](../../troubleshooting/known-issues.md#invalid-type-in-status-bar).
 3. Click **Add Provider**. Once Email/Password or Google is on, the button reads **Manage Providers**.
 4. On **Available Providers**, click the **+** on **Email/Password**, **Google** or **Phone**. A check mark means the provider is on. Click the check mark to remove it again.
@@ -114,7 +114,7 @@ Your Android app can be signed with different keys, depending on how it reaches 
 
 | How the app reaches the phone | Signed with | Add its fingerprints |
 |---|---|---|
-| A release build from Nowa (**Settings** → **Deployment**) | Your Nowa signing key | Step 3: one click each |
+| A release build from Nowa (**Project settings** → **Deployment**) | Your Nowa signing key | Step 3: one click each |
 | Downloaded from Google Play | Google's app signing key | Step 4 |
 | Run from the desktop app on an Android emulator or phone | Your computer's debug key | Step 5 (uses a terminal) |
 

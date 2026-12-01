@@ -50,7 +50,7 @@ If you connected with **Use API keys**, Nowa asks you to authorize first. Afterw
 
 **Backend ready** lists what Nowa did: how many migrations it applied, edge functions it deployed and buckets it created, or "Your backend was already up to date." It also shows the setup note that came with the backend. For a backend you saved with **Pull backend files**, the note reads: "Auth provider settings and secrets are not included; configure them manually after setup." To finish, set them up in your Supabase project: sign-in settings under **Authentication** → **Sign In / Providers** (see [Sign users in with Supabase](auth.md)), and secrets on the **Edge Function Secrets** page, where you enter each **Key** and **Value** and click **Save**.
 
-The dialog also reminds you that your app still runs on the data it shipped with. Click **Connect app with AI** to switch it to your new backend. Nowa opens the **AI Assistant**, turns on the Supabase connector and sends a ready-made prompt for you, so this uses Nowa AI.
+The dialog also reminds you that your app still runs on the data it shipped with. Click **Connect app with AI** to switch it to your new backend. Nowa opens the **Assistant** panel, turns on the Supabase connector and sends a ready-made prompt for you, so this uses Nowa AI.
 
 If a step fails, the dialog says **Setup stopped** and names the step. Click **Fix with AI** to open Nowa AI with a ready-made prompt, or **Close** to stop. After a fix, run **Set up backend** again from **More**.
 

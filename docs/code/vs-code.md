@@ -37,7 +37,7 @@ Prefer another editor? The folder is a normal Flutter project, so Android Studio
 
 Nowa starts VS Code by running the `code` command that lives in a folder you choose.
 
-1. Open settings: click **Settings** in the dashboard sidebar, or in a project open the account menu (your avatar at the bottom of the left side bar) and click **Account settings**.
+1. Open settings: click **Settings** in the dashboard sidebar, or in a project open the account menu (your avatar at the bottom of the left sidebar) and click **Account settings**.
 2. Under **Editor settings**, click **Local setup**.
 3. In **VS code Path**, enter the folder that contains the `code` command, or click **Browse**.
 

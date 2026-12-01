@@ -147,7 +147,7 @@ These are starting points. Change the names and details to fit your app. Nowa AI
 
 Custom Instructions are rules that go along with every request you send in a project, so you don't have to repeat them. Use them for preferences that don't change, and keep one-off requests in the chat.
 
-1. Click **⋮** (**Options**) in the **AI Assistant** header, then **Custom Instructions**.
+1. Click **⋮** (**Options**) at the top of the **Assistant** panel, then **Custom Instructions**.
 2. Type your rules. The empty box suggests "Always use concise language", "Prefer specific widget types" and "Follow certain coding patterns".
 3. Click **Save**. Nowa confirms with "Custom instructions saved successfully". **Reset** puts back the last saved text.
 

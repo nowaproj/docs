@@ -72,7 +72,7 @@ A **Form** groups fields so one step can check all of them, for example when som
 
 `validate` checks every field and answers true when they all pass. Fields that fail show their messages. Press **Play**, leave a field empty and tap the button to see them.
 
-![Variables and Details for a group of two Text Fields wrapped in a Form: Variables lists name, phone and formKey (highlighted). The Form section of Details (highlighted) has a name validator row, with its Message (Field is required) and a Min length rule (Too short, Min 2), and a phone validator row with its Message (Field is required), each with + Add validator.](/img/docs/reference/reference-forms-2.png)
+![Variables and Details for a group, wrapped in a Form, that holds the name and phone Text Fields of a CheckoutPage: Variables lists name, phone and formKey (highlighted). The Form section of Details (highlighted) has a name validator row, with its Message (Field is required) and a Min length rule (Too short, Min 2), and a phone validator row with its Message (Field is required), each with + Add validator.](/img/docs/reference/reference-forms-2.png)
 
 ## Add a dropdown {#dropdown-menu}
 

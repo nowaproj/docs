@@ -31,10 +31,11 @@ A collection holds all the requests for one API, so they can share its address a
 
 1. Click **Data** in the left sidebar, then the **Api** tab.
 2. Click **+** (**Add collection**), then **New collection**.
+
+   ![The Data panel open on its Api tab, next to the Firestore and Supabase tabs, with no collections yet: No API collections yet and an Add collection button. The + button next to the search field (highlighted) has opened its menu: New collection, Import from Swagger, Import from Postman and Import from Xano.](/img/docs/integrations/integrations-rest-api-3.png)
+
 3. In the **Create New Collection** dialog, type a name, such as `Weather`. It replaces the suggested one. Below the name, Nowa shows the **Class name**, which is the name you'll pick in Circuit, and the **Path**, where the collection is saved in your project.
 4. Click **Submit**. The collection appears in the tab, ready for its first request.
-
-![The Data panel open on its Api tab, next to the Firestore and Supabase tabs, with no collections yet: No API collections yet and an Add collection button. The + button next to the search field (highlighted) has opened its menu: New collection, Import from Swagger, Import from Postman and Import from Xano.](/img/docs/integrations/integrations-rest-api-3.png)
 
 You can also use **API Collection...** in the **Add** (+) menu of the [Library](../../design/library.md). Working in the code? See [What Nowa adds to your code](../../code/generated-code.md#rest-api).
 
@@ -135,7 +136,7 @@ If a test works in the desktop app but fails in the web app, see [API requests b
 An answer often holds much more than you need. A model keeps the parts you pick and gives them names, so your widgets can show `title` or `price` instead of raw JSON. It also lets the board show placeholder values shaped like your data.
 
 1. Run a successful test, then click **Generate Model** in the right panel. The answer is already in the **Content** step. Click **Next**.
-2. In **Select Data**, untick the fields you don't need. Click **Next**.
+2. In **Select Data**, untick the fields you don't need. The **Select all** checkbox ticks or clears them all, and the **Collapse all** and **Expand all** icons help with long answers. Click **Next**.
 
    ![The Select Data step of the Generate Models dialog for a sample coffee order. The Select all checkbox, partly ticked, and the Collapse all and Expand all icons above the lists are highlighted. On the left, pickupTime and the customer object with its name and points are unticked, so the preview on the right keeps id, status and items, whose itemsItem has name, size and price.](/img/docs/logic/logic-models-3.png)
 

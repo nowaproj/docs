@@ -11,8 +11,8 @@ It pays to set your theme early, before you design many screens. [Set the theme 
 
 ## Open the Themes panel
 
-1. Click **Themes** in the left sidebar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>3</kbd>. The theme your app uses opens for editing, with **Colors**, **Typography** and **Widgets** below it.
-2. To see all your themes, click the arrow next to the theme's name.
+1. Click **Themes** in the left sidebar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>3</kbd>. The panel lists your themes, and the theme your app uses opens for editing below the list, with **Colors**, **Typography** and **Widgets**.
+2. Once you pick a theme, the list folds to it, so the editor has more room. To see all your themes again, click the arrow next to the theme's name (**Show all themes**).
 
 New projects start with two themes: `lightTheme` for a light look and `darkTheme` for a dark one. The board shows your app in the **Active** one, so you see every edit as you make it.
 

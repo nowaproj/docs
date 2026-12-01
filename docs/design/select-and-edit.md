@@ -112,7 +112,7 @@ Right-click a widget to see everything you can do with it. An unselected widget 
 
 Later means lower in a **Column**, further right in a **Row**, and in front in a **Stack**, where later widgets sit on top. Each entry shows its own keys. An entry that can't run, such as **Bring forward** on the last widget, is greyed out. Right-click empty board space for **Undo**, **Redo**, **Save**, **Create a page** and **Paste**.
 
-![The right-click menu of the selected heading "What are you craving today?" (highlighted), in groups: Copy, Cut and Paste to replace; Bring to front, Send to back (greyed out) and Order; Group; Flip; Create component and Replace with...; Play and Export as image...; then Remove, with the keys beside Copy, Cut, Bring to front, Send to back, Group and Remove.](/img/docs/design/design-select-and-edit-2.png)
+![The right-click menu (highlighted) of the selected heading "What are you craving today?", in groups: Copy, Cut and Paste to replace; Bring to front, Send to back (greyed out) and Order; Group; Flip; Create component and Replace with...; Play and Export as image...; then Remove, with the keys beside Copy, Cut, Bring to front, Send to back, Group and Remove.](/img/docs/design/design-select-and-edit-2.png)
 
 ## Export as image
 

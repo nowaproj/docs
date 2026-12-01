@@ -13,7 +13,7 @@ It works in GoRouter projects, which all new projects are. Older projects use th
 
 Select any screen by clicking its title on the board. In **Details**, click the route icon (**Open Router Editor**) next to **Route Settings**. **Router Settings** opens in the workspace with your routes on the left and the selected route's settings on the right.
 
-![The HomePage screen selected on the board, and Details scrolled to the end of its Screen section: Route Settings with Path /home-page, Route Parameters and This is the home screen. The route icon (Open Router Editor) next to Route Settings is highlighted.](/img/docs/logic/logic-router-2.png)
+![The HomePage screen selected on the board, and Details scrolled down past Group, Safe Area and Screen to Route Settings: Path /home-page, Route Parameters and This is the home screen. The route icon (Open Router Editor) next to Route Settings is highlighted.](/img/docs/logic/logic-router-2.png)
 
 ## Add, nest and delete routes
 

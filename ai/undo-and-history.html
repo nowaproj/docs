@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -32,11 +32,10 @@
 <ol>
 <li class="">Find the AI reply that made the changes you want to undo. Above it is a bookmark icon and a dotted line.</li>
 <li class="">Hover the dotted line. The <strong>Restore Checkpoint</strong> button appears.</li>
-<li class="">Click <strong>Restore Checkpoint</strong>. The <strong>Undo Last Request?</strong> dialog lists the files that request changed, so you can see what will go back.</li>
+<li class="">Click <strong>Restore Checkpoint</strong>. The <strong>Undo This Request?</strong> dialog lists every file that goes back, so you can see what will change. When later requests in the chat go too, its title counts them, such as <strong>Undo 3 Requests?</strong>.</li>
 <li class="">Click <strong>Continue</strong>. Click <strong>Cancel</strong> to leave everything as it is.</li>
 </ol>
 <p><img decoding="async" loading="lazy" alt="The top of an Agent conversation in the AI Assistant panel: the user message with its HomePage and _HomePageState chips, then the checkpoint line (highlighted) with the bookmark icon, the dotted line and the Restore Checkpoint button that appears when you point at the line, above the collapsed Thinking process and the first step rows." src="/assets/images/ai-undo-1-4605fd6be2c1cb9f793be75632fe0ec5.png" width="682" height="764" class="img_ev3q"></p>
-<p><img decoding="async" loading="lazy" alt="The Undo Last Request? dialog opened with Restore Checkpoint: the line &amp;quot;This will remove your last request and undo edits to the following files:&amp;quot;, the list of the seven files that request changed (highlighted), and the Cancel and Continue buttons (highlighted)." src="/assets/images/ai-undo-2-9e86502ccd88dabf8658f0ef259fe628.png" width="932" height="792" class="img_ev3q"></p>
 <p>Your project goes back to how it was before that request, and files the request created are deleted. The messages stay in the conversation, so you can reread what you asked and try a clearer prompt.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="reapply-a-checkpoint">Reapply a checkpoint<a href="#reapply-a-checkpoint" class="hash-link" aria-label="Direct link to Reapply a checkpoint" title="Direct link to Reapply a checkpoint" translate="no">​</a></h2>
 <p>Changed your mind? After a restore, the same line shows a redo icon.</p>
@@ -47,7 +46,7 @@
 <p>Requests after the one you reapply stay undone until you reapply them too. To bring everything back, reapply the last request.</p>
 <p>A few rules apply to checkpoints:</p>
 <ul>
-<li class="">A checkpoint exists only for replies that edited code or files, generated API code or saved an image. Package changes, downloaded fonts, Figma imports and changes made in your Supabase project aren&#x27;t recorded, so a restore leaves them in place.</li>
+<li class="">A checkpoint exists only for replies that edited, moved or renamed code or files, or saved an image. Package changes, downloaded fonts, setting up your app&#x27;s languages, Git commands, Figma imports and changes made in your Supabase project aren&#x27;t recorded, so a restore leaves them in place.</li>
 <li class="">The buttons are disabled while Nowa AI is working.</li>
 <li class="">Checkpoints are saved with your project, but they&#x27;re an undo button, not a backup: they aren&#x27;t included when you save your project&#x27;s history with Git or GitHub. Working in the code? See <a class="" href="/code/generated-code#project-files">What Nowa adds to your code</a>.</li>
 <li class="">They aren&#x27;t available in the <a class="" href="/get-started/playground">playground</a> or in a public project you open as a guest.</li>
@@ -62,6 +61,7 @@
 <p>Nowa also nudges you when it&#x27;s time. When a session gets long, a note appears above the chat field: &quot;This session is getting long. For better results, start a new session and continue there.&quot; Click the <strong>Start new session</strong> icon, or the <strong>Dismiss</strong> icon to keep going.</p>
 <p>If the conversation fills up completely, the chat shows <strong>Session Limit Reached</strong>. Nowa AI can&#x27;t take more messages in that session, so click the <strong>Start new session</strong> icon to continue building. Your project and its checkpoints stay as they are.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="reopen-a-past-chat">Reopen a past chat<a href="#reopen-a-past-chat" class="hash-link" aria-label="Direct link to Reopen a past chat" title="Direct link to Reopen a past chat" translate="no">​</a></h2>
+<p>When you open a project, Nowa reopens its latest chat, so you can carry on where you left off. To go further back:</p>
 <ol>
 <li class="">Click the <strong>Chat history</strong> icon (the clock) in the panel header. The project&#x27;s chats slide in over the conversation.</li>
 <li class="">Click a session. Nowa loads it, and the chat shows &quot;Please wait a minute while we load this conversation...&quot; meanwhile.</li>

@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -30,10 +30,12 @@
 <p>The quickest way to point is to click. Click a screen or widget on the board, and a chip with its name appears at the top of the chat field. Your next message goes to Nowa AI together with that part of your app, so &quot;make this bigger&quot; means exactly that widget.</p>
 <ul>
 <li class="">If you click a component you placed on a screen, Nowa AI gets the component itself, so it can change it everywhere it&#x27;s used. A plain widget, such as a text or a button, attaches only that widget.</li>
-<li class="">If you select several widgets, Nowa AI gets the first one.</li>
+<li class="">If you select several widgets, Nowa AI gets all of them, one chip each, so one message can change them together.</li>
 <li class="">With nothing selected on the board, Nowa AI gets the screen, component or other part of your app that&#x27;s open in code mode, if there is one.</li>
+<li class="">While your app plays in <a class="" href="/test/instant-play#edit-while-it-plays">Instant play</a>, Nowa AI gets the screen on top instead, plus anything you pick there with <strong>Select</strong>.</li>
 <li class="">Hover a chip to highlight its widget on the board. Click <strong>×</strong> on the chip to remove it. A removed selection stays removed until you select something else.</li>
 </ul>
+<p>A selection goes with one message: once Nowa AI answers, its chip goes away until the selection changes.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="add-context">Add context<a href="#add-context" class="hash-link" aria-label="Direct link to Add context" title="Direct link to Add context" translate="no">​</a></h2>
 <p>Use <strong>+</strong> when what you want to point at isn&#x27;t on the board, such as a whole screen, a picture or some notes.</p>
 <ol>
@@ -47,13 +49,13 @@
 </li>
 <li class="">The attachment appears as a chip at the top of the chat field. Click <strong>×</strong> to remove one, or <strong>Remove all attachments</strong> to clear them all.</li>
 </ol>
-<p><img decoding="async" loading="lazy" alt="The Add context palette (highlighted) opened from the plus button (highlighted) in the chat field: a search box, the UPLOAD section (Attach image, Attach text file) and the FROM YOUR APP list (MyApp, AppConstants, AppState, HomePage)." src="/assets/images/ai-context-1-b4191bcc9476372bc57c2bcfadf91734.png" width="1600" height="1227" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="The Add context palette (highlighted) opened from the + button (highlighted) in the chat field: the search box, the UPLOAD section (Attach image, Attach text file) and the FROM YOUR APP list (MyApp, AppState, AppConstants, HomePage, DrinkCard), with the keys to select, navigate and close at the bottom." src="/assets/images/ai-context-1-3a77b24b13629e4c3e8f30e61101884d.png" width="1600" height="1354" class="img_ev3q"></p>
 <p>In the <strong>FROM YOUR APP</strong> list, a check mark means the item is already attached, and a lock means Nowa already sends it, for reading only. <strong>included</strong> means Nowa already sends a short summary of it, because something you attached uses it.</p>
-<p>You can also paste an image into the chat field with <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>V</kbd>, or drag an image file onto it.</p>
+<p>You can also paste an image into the chat field with <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>V</kbd>, or drop an image file anywhere on the chat.</p>
 <p>A few limits:</p>
 <ul>
 <li class="">You can attach up to 5 images to one message.</li>
-<li class="">A text file must contain readable text. Other files are skipped. You can also paste the text straight into your message.</li>
+<li class="">A text file must contain readable text. Other files are skipped. Of a very long file, Nowa AI gets only the start and the end. You can also paste the text straight into your message.</li>
 <li class="">Nowa keeps chat images only while the session is live. If you reopen a session and want Nowa AI to save an image to your project, attach it again.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mention-a-screen-with-">Mention a screen with @<a href="#mention-a-screen-with-" class="hash-link" aria-label="Direct link to Mention a screen with @" title="Direct link to Mention a screen with @" translate="no">​</a></h2>
@@ -67,11 +69,11 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-nowa-ai-receives">What Nowa AI receives<a href="#what-nowa-ai-receives" class="hash-link" aria-label="Direct link to What Nowa AI receives" title="Direct link to What Nowa AI receives" translate="no">​</a></h2>
 <p>Along with your words, each request carries:</p>
 <ul>
-<li class="">Your selection, attachments and mentions.</li>
+<li class="">Your selection, attachments and mentions. A big screen or component goes as a pointer, which Nowa AI reads only when the request needs it.</li>
 <li class="">A short summary of the other parts of your app they use.</li>
 <li class="">Your Custom Instructions. See <a class="" href="/ai/prompting#custom-instructions">Write prompts that work</a>.</li>
-<li class="">A map of your project: the name of every widget, plus a short outline of your screens, components, functions, variables and other parts. That&#x27;s how Nowa AI finds things you didn&#x27;t attach.</li>
 </ul>
+<p>The first message of a chat also carries a map of your project: the name of every widget, plus a short outline of your screens, components, functions, variables and other parts. That&#x27;s how Nowa AI finds things you didn&#x27;t attach. Later messages carry the map again only after you change your project, such as by adding a screen, so long chats don&#x27;t use more credits than they need.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-to-attach-when">What to attach when<a href="#what-to-attach-when" class="hash-link" aria-label="Direct link to What to attach when" title="Direct link to What to attach when" translate="no">​</a></h2>
 <table><thead><tr><th>You want to</th><th>Attach</th></tr></thead><tbody><tr><td>Change one widget</td><td>Nothing. Select it on the board.</td></tr><tr><td>Change a whole screen or component</td><td>Select it, or add it from <strong>FROM YOUR APP</strong> or with <code>@</code>.</td></tr><tr><td>Build something like an existing screen</td><td>That screen.</td></tr><tr><td>Match a design, sketch or screenshot</td><td>An image. Nowa AI uses it as a reference.</td></tr><tr><td>Put a logo or photo in your app</td><td>An image, and say it should appear in the app, so Nowa AI saves it to your project.</td></tr><tr><td>Use copy, data or notes you already wrote</td><td>A text file, or paste the text into your message.</td></tr></tbody></table>
 <div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>tip</div><div class="admonitionContent_BuS1"><p>Attach less, not more. Nowa AI can look around your project on its own, so one focused attachment, such as a single widget or screen, keeps its changes accurate.</p></div></div>

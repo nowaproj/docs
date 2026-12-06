@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -29,7 +29,7 @@
 <p>Constants ship inside your app, so anyone who has the app can read them. See <a class="" href="/guides/data-and-state-tips#keep-secrets-out-of-your-app">Keep secrets out of your app</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="open-the-constants-page">Open the Constants page<a href="#open-the-constants-page" class="hash-link" aria-label="Direct link to Open the Constants page" title="Direct link to Open the Constants page" translate="no">​</a></h2>
 <ol>
-<li class="">Click the gear (<strong>Settings</strong>) in the top bar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>.</li>
+<li class="">Open the account menu (your avatar at the bottom of the left sidebar) and click <strong>Project settings</strong>, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>.</li>
 <li class="">Under <strong>General</strong>, click <strong>Constants</strong>.</li>
 </ol>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-on-the-page">What&#x27;s on the page<a href="#whats-on-the-page" class="hash-link" aria-label="Direct link to What&#x27;s on the page" title="Direct link to What&#x27;s on the page" translate="no">​</a></h2>
@@ -37,7 +37,7 @@
 <li class=""><strong>Integration sections.</strong> Some integrations keep their values here, in a section named after the integration: <strong>Stripe</strong> (<strong>Publishable Key</strong>, <strong>Merchant Name</strong>, <strong>Country Code</strong>), <strong>RevenueCat</strong> (<strong>Apple API Key</strong>, <strong>Android API Key</strong>, <strong>Web API Key</strong>) and <strong>Google Sign-In</strong> (<strong>Web Client ID</strong>). A section appears once you turn the integration on. Changing a value here also changes it on the integration&#x27;s own page, and the other way round.</li>
 <li class=""><strong>Custom Constants.</strong> Your own constants, plus values Nowa adds for you. Connecting Supabase, for example, adds <code>supabaseUrl</code> and <code>supabaseAnonKey</code>.</li>
 </ul>
-<p>Every constant holds text. Keys that only your Android, iOS or web app settings need aren&#x27;t listed here: Google Maps, AdMob, Deep Links and the Google Sign-In <strong>iOS Client ID</strong> keep theirs on their own pages under <strong>Settings</strong> → <strong>Integrations</strong>. See <a class="" href="/integrations">Connect data and services</a>. Working in the code? See <a class="" href="/code/generated-code#constants">What Nowa adds to your code</a>.</p>
+<p>Constants you add here hold text. A constant that holds something else, such as a number, <code>true</code> or <code>false</code>, or a color, shows its value as code (<code>26.0</code>, for example), and you type a new value the same way. Keys that only your Android, iOS or web app settings need aren&#x27;t listed here: Google Maps, AdMob, Deep Links and the Google Sign-In <strong>iOS Client ID</strong> keep theirs on their own pages under <strong>Project settings</strong> → <strong>Integrations</strong>. See <a class="" href="/integrations">Connect data and services</a>. Working in the code? See <a class="" href="/code/generated-code#constants">What Nowa adds to your code</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="change-a-value">Change a value<a href="#change-a-value" class="hash-link" aria-label="Direct link to Change a value" title="Direct link to Change a value" translate="no">​</a></h2>
 <ol>
 <li class="">Click the field and type the new value.</li>

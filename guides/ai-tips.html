@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -31,7 +31,7 @@
 <li class=""><strong>Design</strong> is for the look and flow of a new app, or for restyling. It builds with demo data and doesn&#x27;t touch a backend, so it&#x27;s a safe place to explore ideas.</li>
 <li class=""><strong>Plan</strong> is for big or unclear work. Nowa AI reads your project, asks questions and writes a plan, and changes nothing. Click <strong>Implement this plan</strong> when you like it.</li>
 <li class=""><strong>Agent</strong> is for everything that has to work: logic, data, packages (ready-made add-ons for your app), files, Figma and Supabase.</li>
-<li class="">The thinking level sets how much Nowa AI reasons before it acts. <strong>Instant</strong> suits small edits, <strong>Thinking</strong> suits most requests, and <strong>Deep Thinking</strong> suits big features and tricky logic.</li>
+<li class="">The thinking level sets how much Nowa AI reasons before it acts. <strong>Instant</strong> suits small edits, <strong>Thinking</strong> suits most requests, and <strong>Deep Thinking</strong> suits big features and tricky logic (<strong>Thinking</strong> and <strong>Deep Thinking</strong> need a paid plan).</li>
 </ul>
 <p><strong>Fix with AI</strong> on an error sends its ready-made prompt in the active mode, and Plan never changes your project. Switch to <strong>Agent</strong> first if you want the fix applied. See <a class="" href="/ai/modes">Design, Plan and Agent modes</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="give-it-the-right-context">Give it the right context<a href="#give-it-the-right-context" class="hash-link" aria-label="Direct link to Give it the right context" title="Direct link to Give it the right context" translate="no">​</a></h2>
@@ -67,7 +67,7 @@
 </ul>
 <p>Look at a result before you edit on top of it, and if you use Git, commit before a big request. See <a class="" href="/ai/undo-and-history">Undo AI changes and reopen chats</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="save-standing-rules-with-custom-instructions">Save standing rules with Custom Instructions<a href="#save-standing-rules-with-custom-instructions" class="hash-link" aria-label="Direct link to Save standing rules with Custom Instructions" title="Direct link to Save standing rules with Custom Instructions" translate="no">​</a></h2>
-<p>Put rules for every request in <strong>Custom Instructions</strong> (up to 5,000 characters), from the <strong>⋮</strong> menu in the <strong>AI Assistant</strong> header. They apply to this project only and are saved with it, so you don&#x27;t have to repeat yourself. Good candidates:</p>
+<p>Put rules for every request in <strong>Custom Instructions</strong> (up to 5,000 characters), from the <strong>⋮</strong> menu at the top of the <strong>Assistant</strong> panel. They apply to this project only and are saved with it, so you don&#x27;t have to repeat yourself. Good candidates:</p>
 <ul>
 <li class="">&quot;Use theme colors and text styles, never fixed colors.&quot;</li>
 <li class="">&quot;Put anything used on more than one screen in a component.&quot;</li>
@@ -79,13 +79,13 @@
 <ul>
 <li class="">Turn on <strong>Supabase</strong> (the icon in the chat field), switch to <strong>Agent</strong> mode and ask for backend work: tables, Row Level Security policies (rules for who can read and change each row), functions and migrations (recorded changes to your database&#x27;s structure). For example: &quot;Create a tasks table where each person sees only their own tasks, then list them on the home screen.&quot;</li>
 <li class="">Turn on <strong>Figma</strong> to bring in images, icons, colors and text styles from your design.</li>
-<li class="">Connectors switch off when you reopen the project.</li>
-<li class="">Read each <strong>Approval Required</strong> card before you click <strong>Approve</strong>. <strong>Auto-approve tools</strong>, in the Figma icon&#x27;s menu, skips the cards for every connector, Supabase backend changes included, so use it only for requests you trust.</li>
+<li class="">A connector you turn on stays on for this project, on this device, as long as its account stays connected.</li>
+<li class="">Read each <strong>Approval Required</strong> card before you click <strong>Approve</strong>. <strong>Auto-approve tools (all connectors)</strong>, in the menu of a connector&#x27;s button once it&#x27;s on, skips the cards for every connector, Supabase backend changes included, so use it only for requests you trust.</li>
 </ul>
 <p>See <a class="" href="/ai/connectors">Connect Figma and Supabase to Nowa AI</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="review-what-the-agent-did">Review what the agent did<a href="#review-what-the-agent-did" class="hash-link" aria-label="Direct link to Review what the agent did" title="Direct link to Review what the agent did" translate="no">​</a></h2>
 <ul>
-<li class="">Read the steps in the conversation. The <strong>Writing code</strong> cards list what Nowa AI changed: hover a name to highlight it on the board, and click it to jump there. You don&#x27;t have to read any code.</li>
+<li class="">Read the steps in the conversation. Nowa AI&#x27;s work shows as short lines that sum up what it did: click one to list every step, and click <strong>Open</strong> next to a change to jump to that screen or file. You don&#x27;t have to read any code.</li>
 <li class="">Check the board, click <strong>Play</strong>, and open the logic in <strong>Circuit</strong> if the request touched behavior.</li>
 <li class="">When <strong>Constants updated</strong> appears, click <strong>Open Constants</strong> and check the values. See <a class="" href="/guides/data-and-state-tips#keep-secrets-out-of-your-app">Keep secrets out of your app</a>.</li>
 <li class="">Ask in <strong>Agent</strong> mode: &quot;Check my project for problems and fix them.&quot; For a bug in the running app, <strong>Run</strong> it first, so Nowa AI has logs (the messages your app writes as it runs) to read.</li>

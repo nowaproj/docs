@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
 <p>Good things to put in <strong>On Error</strong>:</p>
 <ul>
 <li class=""><strong>Show snackbar</strong> (<strong>GLOBALS</strong>) with a friendly message. See <a class="" href="/logic/popups#show-a-snackbar">Show a snackbar</a>.</li>
-<li class="">A dialog or a bottom sheet: <strong>MATERIAL</strong> → <code>showDialog</code> or <code>showModalBottomSheet</code> (<a class="" href="/logic/popups">Show dialogs, sheets, snackbars and pickers</a>).</li>
+<li class="">A dialog or a bottom sheet: <strong>MATERIAL_UI</strong> → <code>showDialog</code> or <code>showModalBottomSheet</code> (<a class="" href="/logic/popups">Show dialogs, sheets, snackbars and pickers</a>).</li>
 <li class="">Steps that tidy up, such as setting <code>isLoading</code> back to false, or sending people to another screen.</li>
 <li class=""><code>print</code> (<strong>DART<!-- -->:CORE</strong>) with <code>${error}</code> in its message (type <code>$</code> and pick <code>error</code>), to read the details in the logs while you test (<a class="" href="/logic/actions#write-to-the-logs">Write to the logs</a>).</li>
 </ul>
@@ -75,7 +75,7 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="loops">Loops<a href="#loops" class="hash-link" aria-label="Direct link to Loops" title="Direct link to Loops" translate="no">​</a></h2>
 <p>A loop repeats steps, for example once for every item in a cart. Circuit has no node for adding one, so the easiest way is to ask Nowa AI in <strong>Agent</strong> mode: &quot;In the checkout function, use forEach to add up the price of every item in cartItems and store it in total.&quot; Then open the function in Circuit to see what it built, and try it with <strong>Play</strong>.</p>
 <p>To go through a list without a loop, click <strong>+</strong> after the list and pick one of its functions, such as <code>forEach</code> (runs steps for each item).</p>
-<p>A <code>while</code> loop (it repeats its steps as long as a condition is true), written in code or by Nowa AI, shows as a <strong>While</strong> node with a <strong>True</strong> branch and a <strong>Condition</strong>, and you edit it like an If. Circuit can&#x27;t draw other kinds of loops, such as a <code>for</code> loop, so ask Nowa AI to use <code>forEach</code> or <code>while</code> when you want to keep editing the function in Circuit.</p>
+<p>A <code>while</code> loop (it repeats its steps as long as a condition is true), written in code or by Nowa AI, shows as a <strong>While</strong> node with a <strong>True</strong> branch and a <strong>Condition</strong>, and you edit it like an If. A <code>for</code> loop shows as one <strong>For loop</strong> node marked <strong>Edit in code mode</strong>: the rest of the function stays editable, but you change that loop in <a class="" href="/code/code-mode">code mode</a>. So ask Nowa AI to use <code>forEach</code> or <code>while</code> when you want to edit every step in Circuit.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="next-steps">Next steps<a href="#next-steps" class="hash-link" aria-label="Direct link to Next steps" title="Direct link to Next steps" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="/logic/circuit">Build logic in Circuit</a>: add, move and connect the other steps.</li>

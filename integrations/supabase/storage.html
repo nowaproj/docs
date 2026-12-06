@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -35,7 +35,7 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="create-a-bucket">Create a bucket<a href="#create-a-bucket" class="hash-link" aria-label="Direct link to Create a bucket" title="Direct link to Create a bucket" translate="no">​</a></h2>
 <p>The templates don&#x27;t create buckets, so make one in Supabase first, or ask Nowa AI to do it with the Supabase connector.</p>
 <ol>
-<li class="">In Nowa, click ⋮ in the <strong>Supabase</strong> panel, then <strong>Open Supabase</strong>.</li>
+<li class="">In Nowa, click <strong>More</strong> (⋯) in the <strong>Supabase</strong> tab of the <strong>Data</strong> panel, then <strong>Open Supabase</strong>.</li>
 <li class="">Open the <strong>Storage</strong> page and click <strong>New bucket</strong>.</li>
 <li class="">Enter a name for the bucket, such as <code>avatars</code>.</li>
 <li class="">Choose whether the bucket is public. Buckets are private unless you make them public.</li>
@@ -52,7 +52,7 @@
 <p>These policies let every signed-in user work with every file in the bucket, so you&#x27;ll need to sign in before you test. To keep each person to their own files, ask Nowa AI for that instead. Supabase&#x27;s <a href="https://supabase.com/docs/guides/storage/security/access-control" target="_blank" rel="noopener noreferrer" class="">Storage access control</a> guide has more examples.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="add-the-storage-functions">Add the storage functions<a href="#add-the-storage-functions" class="hash-link" aria-label="Direct link to Add the storage functions" title="Direct link to Add the storage functions" translate="no">​</a></h2>
 <ol>
-<li class="">In the <strong>Supabase</strong> panel, click <strong>+</strong> next to <strong>Generate a Query</strong>.</li>
+<li class="">In the <strong>Supabase</strong> tab, click <strong>+</strong> (<strong>Add query</strong>) next to the search field.</li>
 <li class="">Click <strong>Storage Templates</strong> (&quot;File operations&quot;).</li>
 <li class="">Click a template. Nowa generates the function straight away, shows <code>Function &quot;uploadFile&quot; generated successfully!</code> and closes the dialog. The function appears under <strong>Storage</strong>.</li>
 </ol>

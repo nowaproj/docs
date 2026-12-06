@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -30,15 +30,15 @@
 <ol>
 <li class="">Open a font field.<!-- -->
 <ul>
-<li class="">For the whole app, open <strong>Themes</strong> and click <strong>Default Font</strong>. Or open a text style and use <strong>Font Family</strong>.</li>
+<li class="">For the whole app, open <strong>Themes</strong> and click <strong>Default Font</strong>. Or click a text style under <strong>Typography</strong> and use <strong>Font</strong>.</li>
 <li class="">For one text, select it, click the <strong>Style</strong> label, choose <strong>CopyWith</strong> (<strong>Modify Style</strong> if it uses the default style), then use <strong>Font Family</strong>. See <a class="" href="/design/theme-styles#use-a-theme-text-style">Use theme colors and text styles</a>.</li>
 </ul>
 </li>
-<li class="">Click the font button. It shows the current font, or <strong>Default</strong>.</li>
+<li class="">Click the font button. It shows the font the text is drawn with, including one it takes from your theme, or <strong>Default</strong> when there&#x27;s none.</li>
 <li class="">Search by name or scroll the list. Each font is shown in its own typeface, so you can compare them as you go. Click a font to use it.</li>
 </ol>
-<p>When you pick a Google Font, Nowa downloads it into your project and sets it up for your app, so your app shows it on every device, whatever fonts a phone has installed. You&#x27;ll find the file in your assets, in the <code>fonts</code> folder, named after the font. The popup also suggests browsing <a href="https://fonts.google.com" target="_blank" rel="noopener noreferrer" class="">Google Fonts</a> to see a font in full before you choose.</p>
-<p><img decoding="async" loading="lazy" alt="The Themes panel with the Fonts popup opened from Default Font (the popup is highlighted): the Fonts title with the Import button, the Search box with the filter button next to it, the note We recommend checking the fonts on Google Fonts, and the list of fonts (ABeeZee, ADLaM Display, AR One Sans and more) each shown in its own typeface." src="/assets/images/design-fonts-icons-1-dc3d1bfad8587916d6234bbbe8932660.png" width="960" height="1672" class="img_ev3q"></p>
+<p>When you pick a Google Font, Nowa downloads it into your project and sets it up for your app, so your app shows it on every device, whatever fonts a phone has installed. You&#x27;ll find the file in your assets, in the <code>fonts</code> folder, named after the font. To see a font in full before you choose, click <strong>Browse Google Fonts</strong> in the popup.</p>
+<p><img decoding="async" loading="lazy" alt="The Fonts popup (highlighted) opened from Default Font in the Themes panel: the Fonts title with the Import button, the Search box with the filter button next to it, the Browse Google Fonts link, and the list of fonts with the current one, Roboto, selected and each font shown in its own typeface (Roboto Flex, Roboto Mono, Roboto Serif, Rock Salt and more)." src="/assets/images/design-fonts-icons-1-657379e4a0d3650bdd0344885fafd609.png" width="1360" height="1016" class="img_ev3q"></p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="import-your-own-font">Import your own font<a href="#import-your-own-font" class="hash-link" aria-label="Direct link to Import your own font" title="Direct link to Import your own font" translate="no">​</a></h2>
 <p>Have a brand font from your designer? Import the file.</p>
 <ol>
@@ -47,9 +47,8 @@
 </ol>
 <p>Nowa adds the file to your assets, in the <code>fonts</code> folder, and selects it. The font&#x27;s name is its file name without the extension, so <code>Brand-Regular.ttf</code> appears as <code>Brand-Regular</code>. That&#x27;s why it&#x27;s worth giving font files clear names before you import them.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="filter-the-font-list">Filter the font list<a href="#filter-the-font-list" class="hash-link" aria-label="Direct link to Filter the font list" title="Direct link to Filter the font list" translate="no">​</a></h2>
-<p>Click the filter button next to the search box.</p>
-<table><thead><tr><th>Filter</th><th>Shows</th></tr></thead><tbody><tr><td><strong>All Fonts</strong></td><td>Fonts in your project plus all Google Fonts. This is the default.</td></tr><tr><td><strong>Default Fonts</strong></td><td>Google Fonts only.</td></tr><tr><td><strong>Imported by you</strong></td><td>Fonts in your project&#x27;s assets, including Google Fonts you&#x27;ve already picked.</td></tr></tbody></table>
-<p>Can&#x27;t find a font in the web app? Search for it by name: the list starts with 100 Google Fonts, and a search shows up to 20 matches. The <a class="" href="/get-started/desktop-app">desktop app</a> lists them all.</p>
+<p>Click the filter button next to the search box (<strong>Show</strong>).</p>
+<table><thead><tr><th>Filter</th><th>Shows</th></tr></thead><tbody><tr><td><strong>All fonts</strong></td><td>Fonts in your project plus all Google Fonts. This is the default.</td></tr><tr><td><strong>Google Fonts</strong></td><td>Google Fonts only.</td></tr><tr><td><strong>Imported by you</strong></td><td>Fonts in your project&#x27;s assets, including Google Fonts you&#x27;ve already picked.</td></tr></tbody></table>
 <p>Working in the code, for example with font families made of several files? See <a class="" href="/code/generated-code#fonts-and-icons">What Nowa adds to your code</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="choose-an-icon">Choose an icon<a href="#choose-an-icon" class="hash-link" aria-label="Direct link to Choose an icon" title="Direct link to Choose an icon" translate="no">​</a></h2>
 <ol>

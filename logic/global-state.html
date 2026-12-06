@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -38,15 +38,14 @@
 <ol>
 <li class="">Open the <a class="" href="/design/library"><strong>Library</strong></a> in the sidebar and click <strong>Add</strong> (+) in its header, then <strong>New Global State...</strong>.</li>
 <li class="">Type a name, such as <code>CartState</code>. Nowa fills in the <strong>Class name</strong> and the <strong>Path</strong> (the file name) for you. Click either one to change it.</li>
-<li class="">Click <strong>Submit</strong>. Nowa creates the global state in the <code>globals</code> folder and attaches it to your app, so every screen can use it right away.</li>
+<li class="">Click <strong>Submit</strong>. Nowa creates the global state in the <code>globals</code> folder and attaches it to your app, so every screen can use it right away. The new global state opens, ready for its variables and functions.</li>
 </ol>
 <p>You can also open the <strong>Variables</strong> panel with nothing selected, find <strong>Globals</strong> and click <strong>Create global state</strong>. That one is attached right away too, but it doesn&#x27;t go in the <code>globals</code> folder: in the <strong>Library</strong>, it sits at the top level of your project, outside the folders.</p>
 <p>New projects already include a global state named <strong>AppState</strong>, in the <code>globals</code> folder. It holds the app&#x27;s theme and a <code>changeTheme</code> function that switches between your themes: see <a class="" href="/design/theme-styles#switch-themes-while-the-app-runs">Switch themes while the app runs</a>. Working in the code? See <a class="" href="/code/generated-code#global-state">What Nowa adds to your code</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="add-variables-and-functions">Add variables and functions<a href="#add-variables-and-functions" class="hash-link" aria-label="Direct link to Add variables and functions" title="Direct link to Add variables and functions" translate="no">​</a></h2>
 <p>A cart needs a list of items and a way to add to it. Here&#x27;s how to build both.</p>
 <ol>
-<li class="">In the <strong>Library</strong>, click <strong>Filter</strong> and choose <strong>Global states</strong>. The default filter, <strong>Widgets</strong>, hides them.</li>
-<li class="">Double-click the global state, such as <code>CartState</code>, in the <code>globals</code> folder, or select it and press <kbd>Enter</kbd>. A single click only shows a details card.</li>
+<li class="">If the global state isn&#x27;t open, open it from the <strong>Library</strong>: click <strong>All</strong> (the default, <strong>Widgets</strong>, hides global states), then double-click the global state, such as <code>CartState</code>, in the <code>globals</code> folder, or select it and press <kbd>Enter</kbd>. A single click only shows a details card.</li>
 <li class="">Click the class name, such as <code>CartState</code>, in the list on the left. Its <strong>Variables</strong> and <strong>Functions</strong> appear in the middle.</li>
 <li class="">Hover <strong>Variables</strong> and click <strong>+</strong>. Rename the new variable, such as <code>items</code>, then set its <strong>Type</strong> and <strong>Default Value</strong> on the right. See <a class="" href="/logic/variables">Store data in variables</a>. Keep <strong>Is Final</strong> off for a variable your functions will change, because a final variable keeps its starting value for good.</li>
 <li class="">Hover <strong>Functions</strong> and click <strong>+</strong>. Rename the new function, for example <code>addToCart</code>. Circuit opens on the right: see <a class="" href="/logic/circuit">Build logic in Circuit</a>.</li>
@@ -65,7 +64,7 @@
 <li class="">In the <strong>Variables</strong> panel with nothing selected, click <strong>Pick global state</strong> to attach one that&#x27;s in your project but not attached yet. The list says &quot;No global states found&quot; when there is nothing left to attach.</li>
 <li class="">In the same panel, hover a global state&#x27;s name and click the three-dots button. <strong>Detach global state</strong> removes it from the app, and the file stays in your project. <strong>Open in new tab</strong> opens the file.</li>
 </ul>
-<p>The <strong>Globals</strong> list shows each attached global state by name. Under a name it lists only final variables, so open the global state from the <a class="" href="/design/library">Library</a> to see all of its variables and functions.</p>
+<p>The <strong>Globals</strong> list shows each attached global state by name, with its variables under it. To see its functions too, open the global state from the <a class="" href="/design/library">Library</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="use-a-global-state">Use a global state<a href="#use-a-global-state" class="hash-link" aria-label="Direct link to Use a global state" title="Direct link to Use a global state" translate="no">​</a></h2>
 <p>To show a value in a widget:</p>
 <ol>

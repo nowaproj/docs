@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.f931991c.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.50ac4e2a.js" defer="defer"></script>
 <script src="/assets/js/main.759b7a2d.js" defer="defer"></script>
 </head>
 <body>
@@ -34,15 +34,15 @@
 <p>The <strong>Variables</strong> panel lists what the selected screen or component keeps: <strong>Params</strong> (values passed in from outside), <strong>Variables</strong> (values it remembers) and <strong>Functions</strong> (reusable logic).</p>
 <ol>
 <li class="">Select a screen or component (click its title on the board), or select any widget inside it.</li>
-<li class="">Click <strong>Variables</strong> at the top right, above <strong>Details</strong>. The panel starts collapsed, so this opens it.</li>
+<li class="">Click <strong>Variables</strong> at the top right of the board. While <strong>Details</strong> is open, it&#x27;s an icon in the <strong>Details</strong> header (point at it to see its name). The <strong>Variables</strong> panel opens above <strong>Details</strong>.</li>
 </ol>
 <p>The panel shows the screen&#x27;s name, then the three sections. Hover a section title to reveal its <strong>+</strong> button. With nothing selected, the panel shows <strong>Globals</strong> instead: see <a class="" href="/logic/global-state">Share data across your app</a>. The panel is part of the visual editor, so it isn&#x27;t shown in code mode.</p>
-<p><img decoding="async" loading="lazy" alt="The Variables tile expanded for HomePage, highlighted: the Params, Variables and Functions sections, with one variable named counter selected. Below it, Details shows its Name, Type (int) and Default Value (0), and a Remove button." src="/assets/images/logic-variables-1-404873e9d4d14d75c55a19096cc81ff9.png" width="528" height="1132" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="The Variables panel open for HomePage, highlighted: the Params, Variables and Functions sections, with one variable named quantity selected. Below it, Details shows its Name, Type (int) and Default Value (1), and a Remove button." src="/assets/images/logic-variables-1-12a08c87d8b529d6b41b3e8eb97a2cdb.png" width="520" height="940" class="img_ev3q"></p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="add-a-variable">Add a variable<a href="#add-a-variable" class="hash-link" aria-label="Direct link to Add a variable" title="Direct link to Add a variable" translate="no">​</a></h2>
 <ol>
 <li class="">Select the screen or component and expand <strong>Variables</strong>.</li>
-<li class="">Hover the <strong>Variables</strong> section title and click <strong>+</strong>. A new variable appears, selected. Nowa names the first one <code>var1</code>.</li>
-<li class="">In <strong>Details</strong>, type a name in <strong>Name</strong> and press <kbd>Enter</kbd>. Pick a name that says what it holds, such as <code>counter</code>. The list opens a name field too, but there the letters t, r, v and f can trigger board shortcuts instead of typing, so <strong>Details</strong> is the safer place.</li>
+<li class="">Hover the <strong>Variables</strong> section title and click <strong>+</strong>. A new variable appears, selected, with its name (<code>var1</code> for the first one) ready to edit.</li>
+<li class="">Type a name that says what it holds, such as <code>counter</code>, and press <kbd>Enter</kbd>.</li>
 <li class="">In <strong>Details</strong>, choose the <strong>Type</strong> and set the <strong>Default Value</strong>.</li>
 </ol>
 <p>The <strong>Default Value</strong> is what the variable holds when the screen opens. The board shows it too, so you can preview your design with real-looking data before anything runs.</p>
@@ -65,7 +65,7 @@
 </ol>
 <p>The variable&#x27;s type has to fit the property: a text property takes a <code>String</code>, a switch takes a <code>bool</code>. If you pick a value of another type, the menu shows what&#x27;s inside it so you can reach one that fits. For example, to show a number as text, click your number variable, then pick <code>toString</code> in the list that follows. The <strong>+</strong> after a linked value shows what&#x27;s inside it too (see <a class="" href="/logic/expressions#plus">Reach deeper with +</a>).</p>
 <p>To mix a variable into text, type <code>$</code> in the text field and pick the variable. A text such as <code>Hello ${name}</code> shows &quot;Hello&quot; followed by the value of <code>name</code>. The <a class="" href="/logic/expressions">expressions page</a> covers the Link menu in full.</p>
-<p>You can also start from the widget. Click the property&#x27;s label and choose <strong>Create Variable...</strong>. Nowa creates a variable of the right type, links it, and starts it with the property&#x27;s current value when that is a fixed value. If the property was never set and only shows its default, the variable&#x27;s <strong>Default Value</strong> starts empty: select the variable and type one.</p>
+<p>You can also start from the widget. Click the property&#x27;s label and choose <strong>Create Variable...</strong>. Nowa creates a variable of the right type, links it, and starts it with the value the property shows when that&#x27;s a fixed value. Otherwise its <strong>Default Value</strong> can start empty: select the variable and set one.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="change-a-variable-from-logic">Change a variable from logic<a href="#change-a-variable-from-logic" class="hash-link" aria-label="Direct link to Change a variable from logic" title="Direct link to Change a variable from logic" translate="no">​</a></h2>
 <p>A variable only changes when your logic changes it. Here&#x27;s how to make a counter go up each time a button is pressed.</p>
 <ol>
@@ -88,7 +88,7 @@
 <p>Later nodes find local variables under <strong>LOCALS</strong>. See <a class="" href="/logic/circuit">Build logic in Circuit</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="rename-retype-or-remove-a-variable">Rename, retype or remove a variable<a href="#rename-retype-or-remove-a-variable" class="hash-link" aria-label="Direct link to Rename, retype or remove a variable" title="Direct link to Rename, retype or remove a variable" translate="no">​</a></h2>
 <ul>
-<li class=""><strong>Rename</strong>: select the variable, edit <strong>Name</strong> in <strong>Details</strong> and press <kbd>Enter</kbd>. Nowa updates every place that uses it. Double-clicking the variable in the list also starts a rename, but there the letters t, r, v and f can trigger board shortcuts instead of typing.</li>
+<li class=""><strong>Rename</strong>: double-click the variable in the list, or select it and edit <strong>Name</strong> in <strong>Details</strong>, then press <kbd>Enter</kbd>. Nowa updates every place that uses it.</li>
 <li class=""><strong>Change the type</strong>: click the type icon next to the variable, or use <strong>Type</strong> in <strong>Details</strong>.</li>
 <li class=""><strong>Remove</strong>: right-click the variable and choose <strong>Remove</strong>, or select it and click <strong>Remove</strong> at the bottom of <strong>Details</strong>. If something uses the variable, Nowa lists those places in a dialog that says the variable &quot;is in use&quot;, so you can see what would be affected. Click <strong>Remove</strong> to go ahead or <strong>Cancel</strong> to keep it.</li>
 </ul>

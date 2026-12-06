@@ -16,7 +16,7 @@ Skip the blank page. A template gives you a finished screen or component, such a
 
 ![The screen template picker opened from the Screen tool: a Search for templates box, the Screens and Components chips (highlighted), the template list scrolled a little (Onboarding Screen highlighted, Premium badges on Article and Dashboard, then the start of Event Info) and the preview pane (highlighted) showing the Onboarding Screen template with a placeholder image, Welcome to Our App and Skip and Next buttons.](/img/docs/design/design-templates-1.png)
 
-Nowa places the new screen or component on the board near your pointer. A new screen doesn't become your home screen, the one your app opens on, by itself. See [Create and set up screens](screens.md).
+Nowa places the new screen or component in the middle of your view. A new screen doesn't become your home screen, the one your app opens on, by itself. See [Create and set up screens](screens.md).
 
 ## Name a single-file template
 
@@ -25,7 +25,7 @@ A template with a single file, such as **Empty Page**, **Basic Cards 1** or **Ev
 1. Type a name, such as "Profile". Nowa fills in a **Class name** and a **Path** from it, and you can leave them as they are.
 2. Click **Submit**. For a screen in a project that uses GoRouter (the way new projects move between screens), Nowa also gives the screen a route: the address other screens use to open it.
 
-An **Empty Page** is a blank screen, shown at the size of the Pixel 3a preset (393 × 808). You can change the size it shows at on the board later with **Size** in the screen's **Details**.
+An **Empty Page** is a blank screen, shown at the size of the Pixel 3a preset (393 × 808). To start at another size, highlight **Empty Page** in the picker and click a device size in the list on the right. You can change the size it shows at on the board later with **Size** in the screen's **Details**.
 
 ## Import a multi-file template
 

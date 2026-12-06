@@ -22,21 +22,21 @@ Screens and components have a title bar above them with their name. Hover it to 
 
 ## The tools you work with
 
-![The whole editor with a Button selected and the Outline panel open. The top bar shows the Back and Forward arrows and the Boards chip, and the sidebar has the Library icon and no Files icon. The toolbar at the bottom of the board and the Variables and Details panels at the top right are highlighted.](/img/docs/design/design-index-1.png)
+![The editor with the Caramel Latte card selected on the home screen: the Library panel on the left, the Outline open at the top left of the board and the Details card at the top right, with the Variables icon in its header (both highlighted). The top bar shows the Starter app chip, the Back and Forward arrows, the Boards chip (showing the board's name, first), code mode, Run and Save, and the toolbar sits at the bottom of the board.](/img/docs/design/design-index-1.png)
 
 | Where | What it does |
 |---|---|
-| **Library** panel, left sidebar | Lists your screens and components, Nowa's built-in widgets, your packages and your assets. Search it, or drag a row onto the board. See [Find and add things with the Library](library.md). |
-| **Outline** panel, left sidebar | Shows how the widgets nest inside each other, so you can jump to any widget, even one that's hidden or hard to click. |
-| Toolbar, bottom of the board | **Select tool**, **Shape**, **Screen**, **Text** and **Widget**. |
-| **Details**, top right | The settings of whatever is selected: its color, size, text and more. With nothing selected, it shows the board's color and grid. |
-| **Variables**, above **Details** | The values the selected screen or component receives and remembers, and the actions it can run (its params, variables and functions). With nothing selected, it shows **Globals**: data every screen of your app can use. |
+| **Library** panel, left sidebar | Lists your screens, components and assets, Nowa's own widgets and your packages. Search it, or drag a row onto the board. See [Find and add things with the Library](library.md). |
+| **Outline**, top left of the board | Shows how the widgets nest inside each other, so you can jump to any widget, even one that's hidden or hard to click. Click the chip to open it. |
+| Toolbar, bottom of the board | **Select tool**, **Shape**, **Screen**, **Text** and **Widget**, and the zoom level. |
+| **Details**, top right of the board | The settings of whatever is selected: its color, size, text and more. With nothing selected, it shows the board's settings, such as its color and grid. |
+| **Variables**, next to **Details** | The values the selected screen or component receives and remembers, and the actions it can run (its params, variables and functions). With nothing selected, it shows **Globals**: data every screen of your app can use. |
 
 The board is part of the desktop-width layout. On a phone-sized window Nowa shows a simpler view without a board, described in [Use Nowa on your phone](../get-started/mobile.md).
 
 ## Design with Nowa AI and by hand
 
-The **AI Assistant** panel is open next to the board when you open a project. Describe a screen and [Nowa AI](../ai/index.md) builds it. When it creates a screen, it places it on your board, so you see the result right away. Then refine by hand: select a widget and change it in **Details**.
+The **Assistant** panel is open next to the board when you open a project. Describe a screen and [Nowa AI](../ai/index.md) builds it. When it creates a screen, it places it on your board, so you see the result right away. Then refine by hand: select a widget and change it in **Details**.
 
 The two work well together. The widget you select on the board is attached to your next message automatically, so you can point at exactly what you want changed. See [Give Nowa AI context](../ai/context.md).
 

@@ -20,11 +20,11 @@ Both widgets have a **Type** switch in **Details**.
 
 1. Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd>, search for `list view`, check the highlighted result and press <kbd>Enter</kbd>. It starts as a **Builder** with three placeholder items.
 2. Click the **Item Builder** button and choose **Pick Widget**. Pick a built-in widget or one of your own [components](../../design/components.md).
-3. Select the item on the board or in the [Outline](../../design/outline.md) and design it like any widget.
+3. Select the item on the board or in the [Outline](../../design/outline.md) and design it like any widget. You can click any copy of it: the size label shows which one, like `2 of 3`.
 4. Type a number in **Item Count** to preview the list with more or fewer items. Once you connect a list, its length takes over.
 5. Choose a **Separator**: **None**, **Fixed Spacing** (then set **Spacing**, which starts at 20) or **Widget**, which adds a thin gray **Divider** between items. To restyle it, select the Divider with the brush next to **Separator** (the brush shows while the board draws a divider). Then change its **Color**, **Thickness**, **Height** (the space it takes between items) or **Indent**.
 
-![Details for a List View placed on the home screen: the Layout section (L, T, R, B, W, H and the alignment grid), then the List View settings. The Type switch (Normal, Builder), the List button reading Connect, Item Count, Item Builder and Separator are highlighted, with the scroll settings (Scroll Direction, Reverse, Shrink Wrap, Padding, Physics) below.](/img/docs/reference/reference-lists-1.png)
+![Details for a new List View: the Layout section (X, Y, W, H), then the List View settings. The Type switch (Normal, Builder) on Builder, the List button reading Connect, Item Count (3), Item Builder (Placeholder) and Separator (None) are highlighted, with the scroll settings (Scroll Direction, Reverse, Shrink Wrap, Padding, Physics) below.](/img/docs/reference/reference-lists-1.png)
 
 If the list sits in a Column, set its height to **Expand** in **Layout** so it fills the space that is left. See [Lay out widgets](../../design/layout.md).
 
@@ -70,7 +70,7 @@ Here's how the pieces fit together, using a small plant shop. You can follow it 
 
 On the board, a Builder list or grid shows the first item at full strength and fades the rest. If the connected list has no entries yet, the board shows three sample items, so the design never looks blank.
 
-Press **Play** to see every item at full strength with your real data. A list that is still empty stays empty in **Play** until your logic fills it. See [Play your app on the board](../../test/instant-play.md).
+Press **Play** to see every item at full strength with your real data. A list that is still empty stays empty in **Play** until your logic fills it. See [Play your app instantly](../../test/instant-play.md).
 
 ![The home screen on the board with a List View whose Item Count is 5 (highlighted): the first Placeholder item is drawn at full strength and the four below it are faded.](/img/docs/reference/reference-lists-2.png)
 

@@ -2,7 +2,7 @@
 title: Sign users in with Supabase
 description: Let people sign up, sign in and sign out of your app with Supabase Authentication, decide whether they confirm their email, and test it all in the editor first.
 sidebar_label: Sign-in
-keywords: [Supabase auth, Supabase authentication, login, sign in, sign up, sign out, signIn, signUp, signOut, email and password, Testing as, login screen, Supabase user, confirm email, verification email, email confirmation, Site URL, Google sign-in, Skip nonce check]
+keywords: [Supabase auth, Supabase authentication, login, sign in, sign up, sign out, signIn, signUp, signOut, email and password, Testing as, Not signed in, login screen, Supabase user, confirm email, verification email, email confirmation, Site URL, Google sign-in, Skip nonce check]
 ---
 
 Supabase Authentication lets people create an account in your app and sign in with their email and a password. Nowa sets up sign-up, sign-in and sign-out for you as soon as you connect, so you can try them in the editor right away and then put them behind your own login screen.
@@ -13,7 +13,7 @@ Supabase Authentication lets people create an account in your app and sign in wi
 
 ## Meet the auth functions
 
-The **Authentication** section of the **Supabase** panel lists three ready-made functions. They live in `SupabaseService`, the place that holds all your Supabase functions, and that's where you'll pick them in Circuit.
+The **Auth** group of the **Supabase** tab, in the **Data** panel, lists three ready-made functions. They live in `SupabaseService`, the place that holds all your Supabase functions, and that's where you'll pick them in Circuit.
 
 | Function | You give it | What it does |
 |---|---|---|
@@ -21,7 +21,7 @@ The **Authentication** section of the **Supabase** panel lists three ready-made 
 | `signIn` | **Email**, **Password** | Signs an existing user in. |
 | `signOut` | Nothing | Signs the current user out. |
 
-The section also tells you who you're testing as: **Not logged in**, or **Testing as:** followed by an email. Functions that you or Nowa AI add to `SupabaseService` to sign users in, up or out show up here too.
+The group also tells you who you're testing as: **Not signed in**, or **Testing as** followed by an email. Functions that you or Nowa AI add to `SupabaseService` to sign users in, up or out show up here too.
 
 ## Decide whether new users confirm their email {#confirm-email}
 
@@ -32,7 +32,7 @@ Supabase can ask each new user to confirm their email address before they sign i
 
 To turn email confirmation on or off:
 
-1. In Nowa, click ⋮ in the **Supabase** panel, then **Open Supabase**. Your project opens in the Supabase dashboard.
+1. In Nowa, click **More** (⋯) in the **Supabase** tab, then **Open Supabase**. Your project opens in the Supabase dashboard.
 2. Go to **Authentication** → **Sign In / Providers**.
 3. Turn **Confirm email** on or off (it's in the **User Signups** section), and save.
 
@@ -42,14 +42,12 @@ Before you launch, set up your own email sender (custom SMTP), so every new user
 
 The test runs on your real Supabase project, so what you see here is what your users will get.
 
-1. Click `signUp` under **Authentication**. The test panel opens at the bottom of the editor.
+1. Click `signUp` under **Auth**. The test panel opens at the bottom of the editor.
 2. Under **Testing values**, type an **Email** and a **Password**. The **Password** field shows what you type, so use a test password.
-3. Click **Run**. Supabase creates the user, and you'll find it in the Supabase dashboard under **Authentication** → **Users**. If your project doesn't ask new users to confirm their email, you're signed in right away and the section reads **Testing as:** and the email. If something goes wrong, the result area shows **Error:** and the message from Supabase.
-4. To test `signIn`, run `signOut` first. Then click `signIn` and repeat steps 2 and 3 with the same **Email** and **Password**. The section now reads **Testing as:** and your email.
+3. Click **Run**. Supabase creates the user, and you'll find it in the Supabase dashboard under **Authentication** → **Users**. If your project doesn't ask new users to confirm their email, you're signed in right away and the group reads **Testing as** and the email. If something goes wrong, the result area shows **Error:** and the message from Supabase.
+4. To test `signIn`, run `signOut` first. Then click `signIn` and repeat steps 2 and 3 with the same **Email** and **Password**. The group now reads **Testing as** and your email.
 5. Test your other functions. They run as this user, the way they will in your app.
-6. When you're done, run `signOut` to go back to **Not logged in**.
-
-![The editor after testing signIn: in the Supabase panel, Authentication reads Testing as: docs.tester@example.com (highlighted) and signIn is selected. The bottom panel Testing signIn shows the result on the left and, on the right, Testing values with Email and Password (blurred) and the Run button (highlighted), with Edit Code below.](/img/docs/integrations/integrations-supabase-auth-1.png)
+6. When you're done, run `signOut` to go back to **Not signed in**.
 
 Every `signUp` creates a real user. You can delete test users later under **Authentication** → **Users**. If your project asks new users to confirm their email, click the link in the confirmation email before `signIn` works (see [Decide whether new users confirm their email](#confirm-email)).
 
@@ -86,7 +84,7 @@ Or ask Nowa AI. In **Agent** mode, try: "Add a sign-in screen that uses Supabase
 
 Google sign-in with Supabase has three parts: client IDs from Google, Nowa's **Google Sign-In** settings, and Google turned on in Supabase.
 
-1. Create your Google client IDs and add them in **Settings** → **Integrations** → **Google Sign-In**, as [Google Sign-In](../google-sign-in.md) describes.
+1. Create your Google client IDs and add them in **Project settings** → **Integrations** → **Google Sign-In**, as [Google Sign-In](../google-sign-in.md) describes.
 2. In the Supabase dashboard, go to **Authentication** → **Sign In / Providers** and open **Google**.
 3. Turn Google on, then paste your client IDs into **Client IDs**, separated by commas, with the Web Client ID first.
 4. Turn on **Skip nonce check**, which Google sign-in on iOS needs, and save.
@@ -102,7 +100,7 @@ Supabase's [Login with Google guide](https://supabase.com/docs/guides/auth/socia
 
 ### Everything else
 
-For anything else Supabase Authentication offers, such as a "forgot password" email, ask Nowa AI to add a function to `SupabaseService`, or write it in [code](../../code/custom-code.md). New functions that sign users in, up or out appear under **Authentication** with an AUTH badge, ready to test. Others, such as a password reset, don't show in the panel, but you can still use them in Circuit under `SupabaseService`.
+For anything else Supabase Authentication offers, such as a "forgot password" email, ask Nowa AI to add a function to `SupabaseService`, or write it in [code](../../code/custom-code.md). New functions that sign users in, up or out appear under **Auth**, ready to test. Others, such as a password reset, don't show in the tab, but you can still use them in Circuit under `SupabaseService`.
 
 ## Next steps
 

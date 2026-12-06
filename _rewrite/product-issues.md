@@ -98,3 +98,17 @@ Found while rewriting the pages for non-developers and checking every step in th
 | P184 | 3.13.0 Firebase disconnect | Disconnecting Firebase leaves `google_sign_in` installed if the **Google** provider was on. | P14 code page verifier | code |
 | P185 | 3.13.0 Deep Links **Enabled** | Turning it on writes nothing to the Android or iOS settings files until they're next rebuilt (same pattern as P182). | P14 code page verifier | code |
 | P186 | 3.13.0 desktop sign-in | The desktop app is free on every plan (owner, D28), but after sign-in it still checks the account's `desktop` grant and, when the server doesn't confirm it, shows "Upgrade to unlock desktop version, or use on web at app.nowa.dev" with the billing page (`lib/router.dart:76-82`, `lib/upgrade_page.dart:27-31`). If the grant lookup ever fails, a free user is told to upgrade. Consider dropping the check or rewording the page. The docs no longer mention it. | Owner note, code | code |
+
+## Phase 16 findings (2026-12-01)
+
+Found while bringing the docs to 3.18.0, from reading the code (not run live). Full list with code paths: `p16/final.md`.
+
+| # | Where | Issue | Source | Verified |
+|---|---|---|---|---|
+| P187 | 3.18.0 router | A project that uses the Navigator can't switch to GoRouter: **Enable GoRouter** is only reachable through **Open Router Editor** in Route Settings, which Navigator projects don't show, since the Router left the sidebar. Hits older projects and saved **Simple app** playground projects. | `p16/verify-G05.md` | code |
+| P188 | 3.18.0 Circuit | **Packages:** in a node's Dependencies section opens nothing (the Packages settings page is gone). | `p16/verify-G05.md` | code |
+| P189 | 3.18.0 iOS deploy | A wrong certificate key's error goes to the project message bar, behind the settings popup. | `p16/verify-G12.md` | code |
+| P190 | 3.18.0 Supabase | Cancelling **Set up backend** on a Use API keys connection says "This project's backend is already set up." | `p16/verify-G06.md` | code |
+| P191 | 3.18.0 Supabase | The tab says **Use API keys**; the page **Change API keys** opens says **Use Keys**. | `p16/write-G06.md` | code |
+| P192 | 3.18.0 Instant play | The **App** entry says "Real build" but plays the app interpreted. | `p16/write-G08.md` | code |
+| P193 | 3.18.0 checkpoints | **Restore Checkpoint** doesn't undo a language setup (`set_up_languages` isn't recorded). | `p16/final.md` | code |

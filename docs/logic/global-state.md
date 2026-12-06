@@ -20,7 +20,7 @@ Start local: keep a value on its screen until a second screen needs it. From the
 
 1. Open the [**Library**](../design/library.md) in the sidebar and click **Add** (+) in its header, then **New Global State...**.
 2. Type a name, such as `CartState`. Nowa fills in the **Class name** and the **Path** (the file name) for you. Click either one to change it.
-3. Click **Submit**. Nowa creates the global state in the `globals` folder and attaches it to your app, so every screen can use it right away.
+3. Click **Submit**. Nowa creates the global state in the `globals` folder and attaches it to your app, so every screen can use it right away. The new global state opens, ready for its variables and functions.
 
 You can also open the **Variables** panel with nothing selected, find **Globals** and click **Create global state**. That one is attached right away too, but it doesn't go in the `globals` folder: in the **Library**, it sits at the top level of your project, outside the folders.
 
@@ -30,14 +30,13 @@ New projects already include a global state named **AppState**, in the `globals`
 
 A cart needs a list of items and a way to add to it. Here's how to build both.
 
-1. In the **Library**, click **Filter** and choose **Global states**. The default filter, **Widgets**, hides them.
-2. Double-click the global state, such as `CartState`, in the `globals` folder, or select it and press <kbd>Enter</kbd>. A single click only shows a details card.
-3. Click the class name, such as `CartState`, in the list on the left. Its **Variables** and **Functions** appear in the middle.
-4. Hover **Variables** and click **+**. Rename the new variable, such as `items`, then set its **Type** and **Default Value** on the right. See [Store data in variables](./variables.md). Keep **Is Final** off for a variable your functions will change, because a final variable keeps its starting value for good.
-5. Hover **Functions** and click **+**. Rename the new function, for example `addToCart`. Circuit opens on the right: see [Build logic in Circuit](./circuit.md).
-6. Click the top node, hover **Params** and click **+** to add an input such as `product`. Click the new param to set its **Name** and **Type**.
-7. Add the logic. Click the dot under a node and open **LOCALS**. Pick the variable, click **+** after it in **Details** and choose `add`. Set the input to your param.
-8. Add one more node: **LOCALS** → `notifyListeners`.
+1. If the global state isn't open, open it from the **Library**: click **All** (the default, **Widgets**, hides global states), then double-click the global state, such as `CartState`, in the `globals` folder, or select it and press <kbd>Enter</kbd>. A single click only shows a details card.
+2. Click the class name, such as `CartState`, in the list on the left. Its **Variables** and **Functions** appear in the middle.
+3. Hover **Variables** and click **+**. Rename the new variable, such as `items`, then set its **Type** and **Default Value** on the right. See [Store data in variables](./variables.md). Keep **Is Final** off for a variable your functions will change, because a final variable keeps its starting value for good.
+4. Hover **Functions** and click **+**. Rename the new function, for example `addToCart`. Circuit opens on the right: see [Build logic in Circuit](./circuit.md).
+5. Click the top node, hover **Params** and click **+** to add an input such as `product`. Click the new param to set its **Name** and **Type**.
+6. Add the logic. Click the dot under a node and open **LOCALS**. Pick the variable, click **+** after it in **Details** and choose `add`. Set the input to your param.
+7. Add one more node: **LOCALS** → `notifyListeners`.
 
 `notifyListeners` tells every widget that shows this global state's data to update. Call it at the end of each function that changes a variable.
 
@@ -54,7 +53,7 @@ Attached means Nowa has added the global state to your app, so screens can use i
 - In the **Variables** panel with nothing selected, click **Pick global state** to attach one that's in your project but not attached yet. The list says "No global states found" when there is nothing left to attach.
 - In the same panel, hover a global state's name and click the three-dots button. **Detach global state** removes it from the app, and the file stays in your project. **Open in new tab** opens the file.
 
-The **Globals** list shows each attached global state by name. Under a name it lists only final variables, so open the global state from the [Library](../design/library.md) to see all of its variables and functions.
+The **Globals** list shows each attached global state by name, with its variables under it. To see its functions too, open the global state from the [Library](../design/library.md).
 
 ## Use a global state
 

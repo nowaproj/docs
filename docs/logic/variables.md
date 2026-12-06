@@ -25,17 +25,17 @@ Each variable belongs to its screen or component, and other screens can't see it
 The **Variables** panel lists what the selected screen or component keeps: **Params** (values passed in from outside), **Variables** (values it remembers) and **Functions** (reusable logic).
 
 1. Select a screen or component (click its title on the board), or select any widget inside it.
-2. Click **Variables** at the top right, above **Details**. The panel starts collapsed, so this opens it.
+2. Click **Variables** at the top right of the board. While **Details** is open, it's an icon in the **Details** header (point at it to see its name). The **Variables** panel opens above **Details**.
 
 The panel shows the screen's name, then the three sections. Hover a section title to reveal its **+** button. With nothing selected, the panel shows **Globals** instead: see [Share data across your app](./global-state.md). The panel is part of the visual editor, so it isn't shown in code mode.
 
-![The Variables tile expanded for HomePage, highlighted: the Params, Variables and Functions sections, with one variable named counter selected. Below it, Details shows its Name, Type (int) and Default Value (0), and a Remove button.](/img/docs/logic/logic-variables-1.png)
+![The Variables panel open for HomePage, highlighted: the Params, Variables and Functions sections, with one variable named quantity selected. Below it, Details shows its Name, Type (int) and Default Value (1), and a Remove button.](/img/docs/logic/logic-variables-1.png)
 
 ## Add a variable
 
 1. Select the screen or component and expand **Variables**.
-2. Hover the **Variables** section title and click **+**. A new variable appears, selected. Nowa names the first one `var1`.
-3. In **Details**, type a name in **Name** and press <kbd>Enter</kbd>. Pick a name that says what it holds, such as `counter`. The list opens a name field too, but there the letters t, r, v and f can trigger board shortcuts instead of typing, so **Details** is the safer place.
+2. Hover the **Variables** section title and click **+**. A new variable appears, selected, with its name (`var1` for the first one) ready to edit.
+3. Type a name that says what it holds, such as `counter`, and press <kbd>Enter</kbd>.
 4. In **Details**, choose the **Type** and set the **Default Value**.
 
 The **Default Value** is what the variable holds when the screen opens. The board shows it too, so you can preview your design with real-looking data before anything runs.
@@ -74,7 +74,7 @@ The variable's type has to fit the property: a text property takes a `String`, a
 
 To mix a variable into text, type `$` in the text field and pick the variable. A text such as `Hello ${name}` shows "Hello" followed by the value of `name`. The [expressions page](./expressions.md) covers the Link menu in full.
 
-You can also start from the widget. Click the property's label and choose **Create Variable...**. Nowa creates a variable of the right type, links it, and starts it with the property's current value when that is a fixed value. If the property was never set and only shows its default, the variable's **Default Value** starts empty: select the variable and type one.
+You can also start from the widget. Click the property's label and choose **Create Variable...**. Nowa creates a variable of the right type, links it, and starts it with the value the property shows when that's a fixed value. Otherwise its **Default Value** can start empty: select the variable and set one.
 
 ## Change a variable from logic
 
@@ -105,7 +105,7 @@ Later nodes find local variables under **LOCALS**. See [Build logic in Circuit](
 
 ## Rename, retype or remove a variable
 
-- **Rename**: select the variable, edit **Name** in **Details** and press <kbd>Enter</kbd>. Nowa updates every place that uses it. Double-clicking the variable in the list also starts a rename, but there the letters t, r, v and f can trigger board shortcuts instead of typing.
+- **Rename**: double-click the variable in the list, or select it and edit **Name** in **Details**, then press <kbd>Enter</kbd>. Nowa updates every place that uses it.
 - **Change the type**: click the type icon next to the variable, or use **Type** in **Details**.
 - **Remove**: right-click the variable and choose **Remove**, or select it and click **Remove** at the bottom of **Details**. If something uses the variable, Nowa lists those places in a dialog that says the variable "is in use", so you can see what would be affected. Click **Remove** to go ahead or **Cancel** to keep it.
 

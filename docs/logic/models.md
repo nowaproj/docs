@@ -22,21 +22,20 @@ Nowa also keeps each model ready to be saved, sent or loaded as JSON (the text f
 
 1. Open the [**Library**](../design/library.md) in the sidebar and click **Add** (+) in its header, then **New Model...**.
 2. Type a name, such as `Task`. As you type, Nowa fills in the **Class name**, the name you'll pick later when you use the model as a type, and the **Path**, the model's file: "task model" becomes `TaskModel`. Click either one to change it.
-3. Click **Submit**. Your new model is ready for its fields.
+3. Click **Submit**. Your new model opens, ready for its fields.
 
 ## Add fields
 
-1. In the **Library**, click **Filter** and choose **Models**. The default filter, **Widgets**, hides them.
-2. Double-click the model in the `models` folder, or select it and press <kbd>Enter</kbd>. A single click only shows a details card.
-3. Click the class name in the list on the left. Its **Variables** (the fields) and **Functions** appear in the middle.
-4. Hover **Variables** and click **+**. Rename the new field, for example `title`, then set its **Type** and **Default Value** on the right. See [Store data in variables](./variables.md#choose-a-type) for the type picker.
-5. Repeat for each field.
+1. If the model isn't open, open it from the **Library**: click **All** (the default, **Widgets**, hides models), then double-click the model in the `models` folder, or select it and press <kbd>Enter</kbd>. A single click only shows a details card.
+2. Click the class name in the list on the left. Its **Variables** (the fields) and **Functions** appear in the middle.
+3. Hover **Variables** and click **+**. Rename the new field, for example `title`, then set its **Type** and **Default Value** on the right. See [Store data in variables](./variables.md#choose-a-type) for the type picker.
+4. Repeat for each field.
 
 | Setting | What it does |
 |---|---|
 | **Name** | The field's name. |
 | **Type** | What the field holds. It can be another model, such as an `Address` inside a `User`. |
-| **Default Value** | The value a new model gets when you don't set that field. |
+| **Default Value** | The value a new model gets when you don't set that field, or when JSON data, such as an API's answer, leaves it out. |
 | **Is Final** | If on, the field can't be changed after the model is created. Keep it on for values that never change, such as `id` or `createdAt`. New fields start with this on, so turn it off for fields you will change, such as `title` or `isDone`. |
 | **Is Static** | If on, one value is shared by every model of this kind. Leave it off for normal fields. |
 
@@ -52,9 +51,9 @@ If you have a sample of the data, such as an answer from an API, Nowa can build 
 
 1. In the **Library**, click **Add** (+), then **Generate Models From Json...**. The **Generate Models** dialog opens.
 2. In **Content**, paste your JSON. The editor's three-dots menu has **Wrap**, **Compress** and **Prettify**, to make long JSON easier to read. Click **Next**. The button stays disabled while the JSON isn't valid.
-3. In **Select Data**, tick the fields to keep. For long data, use the **Select All** checkbox or the **Collapse All** and **Expand All** icons. Click **Next**.
+3. In **Select Data**, tick the fields to keep. For long data, use the **Select all** checkbox or the **Collapse all** and **Expand all** icons. Click **Next**.
 
-   ![The Select Data step of the Generate Models dialog: Select All is unticked and only content is ticked on the left, so the preview on the right shows a DeepseekModel that keeps just choices, choicesItem and content.](/img/api2/post/model-select-data.jpg)
+   ![The Select Data step of the Generate Models dialog for a sample coffee order. The Select all checkbox, partly ticked, and the Collapse all and Expand all icons above the lists are highlighted. On the left, pickupTime and the customer object with its name and points are unticked, so the preview on the right keeps id, status and items, whose itemsItem has name, size and price.](/img/docs/logic/logic-models-3.png)
 
 4. In **Generated Models**, set the **Name** of the main model, such as `Product` (it starts as `Root`). Leave **Path** as it is: it starts as `lib/models` and must stay inside `lib`. Click **Save and Open**.
 

@@ -56,14 +56,14 @@ If Nowa says **Version out of date**, the update is required. Click **Download**
 
 Flutter does the heavy lifting when your app runs on your computer: it builds your project into an app that runs on a phone, an emulator or your desktop. The part you install is the Flutter SDK (software development kit), the set of tools that does this. You need it for local projects and for running on devices and emulators. If you only build cloud projects and run them in the editor, you can skip this section.
 
-Let Nowa install Flutter for you, or point Nowa to a copy you already have. Either way, start in **Local Setup**:
+Let Nowa install Flutter for you, or point Nowa to a copy you already have. Either way, start in **Local setup**:
 
-1. Click **Settings** in the dashboard sidebar. Inside a project, click your avatar in the top bar, then **General Settings**.
-2. Under **Editor Settings**, click **Local Setup**.
+1. Click **Settings** in the dashboard sidebar. Inside a project, click your avatar at the bottom of the left sidebar, then **Account settings**.
+2. Under **Editor settings**, click **Local setup**.
 
-![The Local Setup page, titled Environment, in the desktop app: the Automatic setup box with its Set up automatically button at the top, then the Flutter SDK Path, Default Projects Path and VS code Path fields, each with a Browse button.](/img/nowadesktop/autosetup/local-setup-panel.png)
+![The Local setup page, titled Environment, in the desktop app: the Automatic setup box with its Set up automatically button at the top, then the Flutter SDK Path, Default Projects Path and VS code Path fields, each with a Browse button.](/img/nowadesktop/autosetup/local-setup-panel.png)
 
-Nowa also sends you here when it needs Flutter: from **Setup flutter SDK** in the **New project** dialog, from **Fix** in the **Clone from GitHub** dialog, and from **Local environment settings** in the **Run** menu.
+Nowa also sends you here when it needs Flutter: from **Setup flutter SDK** in the **New project** dialog, from **Fix** in the **Clone from GitHub** dialog, and from "Flutter isn't set up" under **Devices** in the **Run on** menu.
 
 ### macOS: install Xcode first {#macos-install-xcode}
 
@@ -79,29 +79,31 @@ If the **Flutter** row shows a red error that starts with "Flutter failed to ini
 
 This is the quickest route, and Nowa handles the downloads for you.
 
-1. In **Local Setup**, under **Automatic setup**, click **Set up automatically**. The **Set up local environment** dialog opens. If Flutter is already installed and up to date, it starts on the **Verify** step: skip to step 6.
-2. On the **Flutter** step, check the **Install location**. Nowa installs about 10 GB of tools there, and the path must not contain spaces. The dialog puts the Flutter SDK download at about 1 GB. With the current Flutter release, it's bigger: about 1.6 GB on Linux, 1.9 GB on Windows and 2.3 GB on macOS.
+1. In **Local setup**, under **Automatic setup**, click **Set up automatically**. The **Set up local environment** dialog opens. If Flutter is already installed and up to date, it starts on the **Verify** step: skip to step 6.
+2. On the **Flutter** step, check the **Install location**. Nowa installs about 10 GB of tools there, and the path must not contain spaces. The dialog puts the Flutter SDK download at about 2 GB. Nowa installs the same Flutter version it runs on.
 3. Tick the box that accepts the licenses. Nowa downloads these tools from Google and the Eclipse Foundation.
-4. Click **Install** next to **Flutter**. Keep Nowa open while it downloads and unpacks Flutter. On Linux, Nowa may look frozen while it unpacks, which can take a while. If it takes too long, follow [Use a Flutter SDK you already have](#use-a-flutter-sdk-you-already-have) instead.
+4. Click **Install** next to **Flutter**. Keep Nowa open while it downloads and unpacks Flutter. If it takes too long, follow [Use a Flutter SDK you already have](#use-a-flutter-sdk-you-already-have) instead.
 
    ![The Set up local environment dialog on its Flutter step in the desktop app: the Install location field with Browse, the ticked license checkbox (highlighted) with its Android SDK Terms, Flutter license, Temurin JDK license and Privacy links, and the Flutter row marked Not installed with the Install button (highlighted).](/img/docs/get-started/get-started-desktop-app-2.png)
 
 5. When the row says **Ready**, click **Next**.
 6. On the **Verify** step, Nowa runs `flutter doctor`, Flutter's own health check, and lists the devices you can run on. Fix anything it reports, then click **Re-run checks**. If it can't find Chrome, you can leave that. You only need Chrome to run your app in Chrome, and Nowa's preview works without it.
-7. To build for Android, click **Download** next to "Android isn't set up". On the next screen, tick the license box if it's empty, then click **Install** next to **Android toolchain** (the tools that build Android apps). **Android emulator** is optional, and its **Install** unlocks once the toolchain is installed. If you want an emulator, install it in the same go: in Nowa 3.13 this screen only opens while the Android toolchain is missing (see [No emulators listed?](../test/devices.md#no-emulators-listed) for other ways to get one). Click **Skip for now** if you only target web or desktop. You can come back for the toolchain later from **Local Setup** (its page is titled **Environment**).
+7. To build for Android, click **Download** next to "Android isn't set up". On the next screen, tick the license box if it's empty, then click **Install** next to **Android toolchain** (the tools that build Android apps). **Android emulator** is optional, and its **Install** unlocks once the toolchain is installed. If you want an emulator, install it in the same go: this screen only opens while the Android toolchain is missing (see [No emulators listed?](../test/devices.md#no-emulators-listed) for other ways to get one). Click **Skip for now** if you only target web or desktop. You can come back for the toolchain later from **Local setup** (its page is titled **Environment**).
 
    ![The Android screen of the Set up local environment dialog: the ticked license checkbox, the Android toolchain row marked Not installed with its Install button, the Android emulator row with a greyed-out Install and the note Install the Android toolchain first, and Skip for now at the bottom right.](/img/nowadesktop/autosetup/android-toolchain.png)
 
 8. Click **Done**.
 
-**You should see:** each tool you installed with a **Ready** status. The **Flutter** and **Android toolchain** rows also say **Managed by Nowa** when Nowa installed them. If Nowa found a Flutter that was already installed on your computer, its row may say **Found on PATH** instead. If Flutter is installed but old, the button reads **Update Flutter SDK** next to "Flutter SDK is outdated".
+**You should see:** each tool you installed with a **Ready** status. The **Flutter** and **Android toolchain** rows also say **Managed by Nowa** when Nowa installed them. If Nowa found a Flutter that was already installed on your computer, its row may say **Found on PATH** instead.
+
+Nowa needs a Flutter at least as new as the one it runs on, and calls an older one outdated: **Local setup** shows **Update Flutter SDK** next to "Flutter SDK is outdated", and the dialog's **Flutter** row reads **Outdated** with an **Update** button. The same goes for an **Android toolchain** that Nowa installed with an older Java. In a local project, the version in the status bar turns amber too: click it to see which Flutter your computer has and which one Nowa needs, then click **Local setup**.
 
 If an install fails, the error shows in red under its row, and the button changes to **Try again**.
 
 ### Use a Flutter SDK you already have
 
-1. Install Flutter with the official [Flutter install guide](https://docs.flutter.dev/get-started/install).
-2. In **Local Setup**, click **Browse** next to **Flutter SDK Path** and pick the Flutter folder, the one that contains `bin/flutter` (`bin\flutter.bat` on Windows). You can also type the path, then click outside the field to save it. Don't press <kbd>Enter</kbd>: it adds a line break to the path. If Nowa says **Invalid Flutter SDK path**, that isn't the Flutter folder: pick another one.
+1. Install Flutter with the official [Flutter install guide](https://docs.flutter.dev/get-started/install). Pick the version Nowa runs on: in a project, point at the version in the status bar to see it.
+2. In **Local setup**, click **Browse** next to **Flutter SDK Path** and pick the Flutter folder, the one that contains `bin/flutter` (`bin\flutter.bat` on Windows). You can also type the path, then click outside the field to save it. Don't press <kbd>Enter</kbd>: it adds a line break to the path. If Nowa says **Invalid Flutter SDK path**, that isn't the Flutter folder: pick another one.
 3. Optional: set **Default Projects Path**. New local projects start with this folder, and local clones are saved in it.
 4. Optional: set **VS code Path** if **Open in VS Code** can't find VS Code. It starts with the usual install location.
 

@@ -11,9 +11,9 @@ Connectors let Nowa AI reach beyond your project. With the **Supabase** connecto
 
 Two icons sit in the chat field next to **+**: the Supabase icon and the Figma icon. Their tooltip is **Enable MCP** when a connector is off and **Manage MCP** when it's on.
 
-- Connectors work in **Agent** mode only. **Design** and **Plan** modes don't use them, even when they're on. See [Design, Plan and Agent modes](modes.md).
-- A connector switches off when you reopen the project, so turn it on again when you need it.
-- Nowa AI asks for your approval before it runs a connector action, unless you turn on **Auto-approve tools**. See [Approve what a connector does](#approve-what-a-connector-does).
+- Connectors work in **Agent** mode. **Plan** mode can also read your Supabase database, without changing anything, and **Design** mode doesn't use connectors. See [Design, Plan and Agent modes](modes.md).
+- A connector you turn on comes back on when you reopen the project on this device, as long as your account is still connected.
+- Nowa AI asks for your approval before it runs a connector action, unless you turn on **Auto-approve tools (all connectors)**. See [Approve what a connector does](#approve-what-a-connector-does).
 
 ## Connect Supabase
 
@@ -22,7 +22,7 @@ Before you start, sign in to Nowa. Nowa AI reaches your Supabase project through
 1. Click the Supabase icon in the chat field.
 2. Follow what Nowa asks for:
    - If the project isn't connected to Supabase yet, authorize Nowa in the browser window that opens. Then choose **Create New Project** to make a Supabase project for this app, or click **Select** next to one you already have. See [Connect Supabase](../integrations/supabase/connect.md) for the details.
-   - If you connected the project with **Use Keys**, Nowa first asks **OAuth Authentication Required**, because the connector needs your permission on your Supabase account, not only your app's keys. Click **Authenticate** and approve in the browser.
+   - If you connected the project with **Use API keys**, Nowa first asks **OAuth Authentication Required**, because the connector needs your permission on your Supabase account, not only your app's keys. Click **Authenticate** and approve in the browser.
    - If the project is already connected, there's nothing more to do.
 3. When the icon is highlighted and its tooltip reads **Manage MCP**, the connector is on. Switch to **Agent** mode and describe what you want.
 
@@ -32,6 +32,7 @@ Click the highlighted icon to open its menu:
 |---|---|
 | **Connected: &lt;project ref&gt;** | Shows which Supabase project Nowa AI works on, by its project ref (the short ID Supabase gives every project). |
 | **Switch project…** | Opens the project picker. The project you choose becomes the Supabase project for your app and for Nowa AI. |
+| **Auto-approve tools (all connectors)** | Lets connector actions run without asking. See [Approve what a connector does](#approve-what-a-connector-does). |
 | **Turn off MCP** | Turns the connector off. |
 
 With the connector on, Nowa AI can look at your database and change it:
@@ -49,18 +50,18 @@ It also connects your app to what it built, so your screens can show and save th
 - "Create a tasks table where each person sees only their own tasks, then list them on the home screen."
 - "Build a chat screen where signed-in people send each other messages. Store the messages in Supabase so each person sees only their own conversations."
 
-If your project isn't connected to Supabase, or the connector is off, Nowa AI tells you to connect it from the Supabase panel or the Supabase icon, then stops.
+If your project isn't connected to Supabase, or the connector is off, Nowa AI tells you to connect it, in the **Supabase** tab of the **Data** panel or with the Supabase icon, then stops.
 
 Working in the code? See [What Nowa adds to your code](../code/generated-code.md#supabase).
 
 ## Connect Figma
 
 1. Click the Figma icon in the chat field.
-2. If your Nowa account isn't linked to Figma yet, a browser window opens. Approve access there. Nowa waits with **Waiting for Authorization...** for up to 2 minutes, then shows "Authorization timed out. Please try again." Click **Cancel** to close the dialog, whether it's still waiting or timed out.
+2. If your Nowa account isn't linked to Figma yet, a browser window opens. Approve access there. Nowa waits with **Waiting for Authorization...** for up to 2 minutes. If linking fails or times out, the dialog closes and says why, such as "Authorization timed out. Please try again." Click **Cancel** to stop waiting.
 3. When the Figma icon turns on, switch to **Agent** mode and ask.
 
 :::note[Connecting Figma doesn't work right now]
-When you click the Figma icon, **Waiting for Authorization...** shows but no browser window opens, so you can't link Figma yet. Click **Cancel**. The steps above describe how connecting works once the problem is fixed. See [Known issues](../troubleshooting/known-issues.md#figma-connect).
+Linking a Figma account fails for now, so the dialog closes with an error instead of linking. You can use the Figma connector only if your account was linked before. The steps above describe how connecting works once the problem is fixed. See [Known issues](../troubleshooting/known-issues.md#figma-connect).
 :::
 
 With the connector on, Nowa AI can:
@@ -70,11 +71,11 @@ With the connector on, Nowa AI can:
 
 For example: "Bring the icons from my Figma design into the project and use its colors and text styles as the theme." Nowa reloads your app's theme when the colors and text styles come in, so open the **Themes** panel to check the result. Figma works in cloud and local projects.
 
-Click the Figma icon again to open its menu: **Connected**, **Auto-approve tools** and **Turn off MCP**.
+Click the Figma icon again to open its menu: **Connected**, **Auto-approve tools (all connectors)** and **Turn off MCP**.
 
-{/* CAPTURE: id=ai-connectors-1 | state: signed-in project with a Figma account linked, Figma icon clicked in the chat field | show: the Figma menu with Connected, Auto-approve tools and Turn off MCP above the chat field | crop: chat field + menu */}
+{/* CAPTURE: id=ai-connectors-1 | state: signed-in project with a Figma account linked, Figma icon clicked in the chat field | show: the Figma menu with Connected, Auto-approve tools (all connectors) and Turn off MCP above the chat field | crop: chat field + menu */}
 
-The Figma link belongs to your account, not to one project, so you link it once. To link or unlink Figma outside the chat, open your account settings, go to **Account Details**, and use **Connect** or **Disconnect** next to Figma under **Connected Accounts**. See [Account settings](../account/account-settings.md).
+The Figma link belongs to your account, not to one project, so you link it once. To link or unlink Figma outside the chat, click your avatar at the bottom of the left sidebar, then **Account settings**. Under **Account details**, use **Connect** or **Disconnect** next to Figma in **Connected accounts**. See [Account settings](../account/account-settings.md).
 
 ## Approve what a connector does
 
@@ -89,12 +90,12 @@ The card then reads **Tool Request**, with an **Approved** or **Denied** badge. 
 
 The Supabase connector works on your real Supabase project, and a restore in Nowa doesn't undo changes there. If real people already use your app, take a moment over each approval. Supabase advises connecting AI tools to a project with real users' data only when you need to, so a separate test project is the safest place to try bigger backend changes. See [Supabase's MCP guide](https://supabase.com/docs/guides/getting-started/mcp).
 
-To skip the cards, use **Auto-approve tools**. The switch lives in the Figma menu, so turn the Figma connector on, click its icon, then click **Auto-approve tools**. To turn it off, open the menu and click **Auto-approve tools** again.
+To skip the cards, click the icon of a connector that's on, then **Auto-approve tools (all connectors)**. To turn it off, open the menu and click it again.
 
-One switch covers every connector in the project, Supabase included. Its check mark is highlighted while it's on, and Nowa remembers the setting for the project on this device.
+One switch covers every connector in the project, whichever menu you use. Its check mark is highlighted while it's on, and Nowa remembers the setting for the project on this device.
 
 :::warning
-With **Auto-approve tools** on, connector actions run without asking, including changes to your Supabase backend such as tables, policies and functions. Turn it on only when you trust the request.
+With **Auto-approve tools (all connectors)** on, connector actions run without asking, including changes to your Supabase backend such as tables, policies and functions. Turn it on only when you trust the request.
 :::
 
 ## Turn a connector off

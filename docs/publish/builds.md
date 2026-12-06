@@ -11,15 +11,17 @@ Every Android and iOS build runs in Nowa's cloud and leaves a record. Start a bu
 
 ## Start a build
 
-1. Click **Settings** → **Deployment** and open the **Android** or **iOS** tab. On **Android**, **Debug mode** decides which build you start and which builds you see: debug and release builds are listed separately. It's off whenever you open the page from **Settings**, so turn it on to see your debug builds.
+1. Open the account menu (your avatar at the bottom of the left sidebar), click **Project settings** → **Deployment** and open the **Android** or **iOS** tab. On **Android**, **Debug mode** decides which build you start and which builds you see: debug and release builds are listed separately. It's off whenever you open the page from **Project settings**, so turn it on to see your debug builds.
 2. In **Start New Build**, pick a **Branch**. It starts on the branch you have checked out.
 3. Click **Build**. Above the button, Nowa reminds you: "Starting a build will commit all changes to the selected branch."
 
 A branch is a named line of saved versions of your project, kept with Git. The build starts from the branch you pick, and starting it saves all your changes to that branch, so the build includes everything you've done so far. Leave the default, the branch you have checked out, unless you work with several branches. To create or switch branches, see [Work with branches](../code/git.md#work-with-branches).
 
-If **Branch** shows **Init Repository** instead of a menu, your project has no Git repository yet. Click **Init Repository** once, and Nowa selects the checked-out branch for you. The **Deploy** menu points at the same gap with "Connect a repository in settings to deploy to the app stores."
+If **Branch** shows **Init Repository** instead of a menu, your project has no Git repository yet. Click **Init Repository** once, and Nowa selects the checked-out branch for you. Until then, the Android and iOS rows of the **Deploy** menu read **Needs a connected repository**.
 
 You can also click **Deploy** in the top bar, then **Deploy** on an Android or iOS row. That builds the branch you have checked out.
+
+Before an Android build of the branch you have checked out, Nowa checks that its Android build files suit the Flutter version it builds with. If they're too old, **Your Android files need updating** asks first: **Update** brings them up to date and the build goes ahead, and **Cancel** stops it without changing anything. A very old project gets new files instead, and the dialog warns that changes made to them by hand will be lost.
 
 When **Build** is off, hover over it to see why:
 
@@ -36,7 +38,7 @@ Your plan sets how many builds you can run. When the allowance is used up, **Tim
 
 While a build runs, the card is called **Active Build**. It shows the current status and a **Cancel** button. Nowa checks the status every few seconds, so you don't need to refresh.
 
-Along the way the status reads **Queued**, **Initializing**, **Preparing**, **Fetching**, **Building**, **Testing**, **Publishing** or **Finishing**. It ends as **Finished**, **Failed**, **Canceled**, **Skipped** or **Timeout**. A build can wait in **Queued** for a while before it starts. You don't have to watch it: you can close Nowa in the meantime, and the build keeps going in the cloud.
+Along the way the status reads **Queued**, **Waiting**, **Initializing**, **Preparing**, **Fetching**, **Building**, **Testing**, **Publishing** or **Finishing**. It ends as **Finished**, **Failed**, **Canceled**, **Skipped** or **Timeout**. A build can wait in **Queued** or **Waiting** for a while before it starts. You don't have to watch it: you can close Nowa in the meantime, and the build keeps going in the cloud.
 
 The **Deploy** button in the top bar reads **Deploying** while a build runs, and the build's row in the **Deploy** menu shows the same status.
 
@@ -55,7 +57,7 @@ When a build ends, the card is called **Latest Build**. Click its header to open
 A failed build doesn't break anything in your project. Find the cause, fix it and build again.
 
 1. Find the step with the red icon under **Steps** and click it to read the log.
-2. Click **Explain with AI**. Nowa AI gets the end of the log and is asked to find the cause, fix your project and tell you when to build again. On a failed **iOS code signing** step, it's asked to explain the problem and how to fix it instead. See [How Nowa AI works](../ai/index.md).
+2. Click **Explain with AI**. Nowa AI reads the build's log itself and is asked to find the cause, fix your project and tell you when to build again. On a failed **iOS code signing** step, it's asked to explain the problem and how to fix it instead. You can also ask it in the chat why your last build failed. See [How Nowa AI works](../ai/index.md).
 3. On a failed **iOS code signing** step, click **Documentation** for help with your [distribution certificate](./ios.md#apple-distribution-certificate).
 4. Fix the problem, then click **Build** again.
 
@@ -65,7 +67,7 @@ A failed build doesn't break anything in your project. Find the cause, fix it an
 
 ## What runs behind the scenes
 
-Builds run in Nowa's cloud. When you start one, Nowa commits your changes (saves them as a new version) to the branch you pick, and the build starts from that branch. The build steps themselves are written in a settings file in your project, `codemagic.yaml`. Nowa takes care of it, so you can leave it as it is.
+Builds run in Nowa's cloud. When you start one, Nowa commits your changes (saves them as a new version) to the branch you pick, and the build starts from that branch. Each build uses the Flutter, Java and Xcode versions your version of Nowa was tested with, the same Flutter that runs your app in Nowa. A newer Flutter or Xcode reaches your app with a Nowa update, never by surprise. The build steps themselves are written in a settings file in your project, `codemagic.yaml`. Nowa takes care of it, so you can leave it as it is.
 
 If that file ever gets broken, for example after an edit in code mode, Nowa shows a red error bar when you open it in code mode. Click **Reset to default** on the bar to put the default build steps back.
 

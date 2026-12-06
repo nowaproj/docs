@@ -12,17 +12,17 @@ Curious what building with Nowa feels like? The playground is the full Nowa edit
 1. Go to [app.nowa.dev/playground](https://app.nowa.dev/playground). You can also click **Build an app, no account needed** on the [sign-up page](./create-account.md).
 2. The editor opens on the **Starter app**, with a home screen on the board.
 
-**You should see:** the editor from the [editor tour](./editor-tour.md), with **Save** at the top right where **Run** and **Deploy** would be.
+**You should see:** the editor from the [editor tour](./editor-tour.md), with **Run** and **Save** at the top right (a saved project has **Deploy** in place of **Save**).
 
-You can design on the board, change widgets in **Details**, edit themes, **Play** a screen, and even edit code. Nowa AI needs an account, though: when you send your first message, Nowa asks you to sign in or create one. You don't need to save the app first.
+You can design on the board, change widgets in **Details**, edit themes, **Play** a screen, try your whole app with **Run**, which opens [Instant play](../test/instant-play.md#instant-play), and even edit code. Nowa AI needs an account, though: when you send your first message, Nowa asks you to sign in or create one. You don't need to save the app first.
 
-A few other things also wait for your account: **Run**, **Deploy**, the **Git** panel, the **Deployment**, **Permissions** and **Git** pages in **Settings**, the **Sharing** section of **Project Details**, **Restore Checkpoint** for Nowa AI, and the full code check that looks for errors across your whole app (**Run Code Check** in **Problems**, which fails with "Unauthorized" in the playground). They all come back as soon as you save the app to your account.
+A few other things also wait for your account: running the real app in the editor or on a device, sharing a link to your app, **Deploy**, the **Git** panel, the **Deployment**, **Permissions** and **Git** pages in project settings, the **Sharing** section of **Project Details**, **Restore Checkpoint** for Nowa AI, and the full code check that looks for errors across your whole app (**Problems** asks you to sign in and save first). They all come back as soon as you save the app to your account.
 
 ## Pick a starting point
 
 The chip next to the Nowa logo shows the app you're on. Click it to switch to another one.
 
-![The top bar with the starting-point chip menu open (highlighted): Playgrounds with Starter app (checked), Simple app and Empty app, then Templates and See all projects. The greyed Back and Forward arrows and the Boards chip sit to the right of the menu, and the Save button at the top right is highlighted too.](/img/docs/get-started/get-started-playground-1.png)
+![The top of the editor with the starting-point chip menu open (highlighted): Playgrounds with Starter app (checked, "Routing, theme and a home page"), Simple app and Empty app, then Templates ("No templates to show") and See all projects. The Back and Forward arrows and the Boards chip (showing the board's name, first) sit to the right of the chip, and Run and Save at the top right are highlighted too.](/img/docs/get-started/get-started-playground-1.png)
 
 | Playground | What you get |
 |---|---|
@@ -36,14 +36,14 @@ If you have work on screen, Nowa asks **Discard this app?** first, because it wa
 
 ## Keep your work
 
-Nowa keeps your playground in this browser whenever it saves, so a reload picks up where you stopped. That's handy, but it isn't permanent: very large playgrounds aren't kept, and clearing your browser data removes it. To keep your app for good, save it to your account:
+Nowa keeps your playground in this browser whenever it saves, so a reload picks up where you stopped. That's handy, but it isn't permanent: clearing your browser data removes it, and a very large playground can't be kept at all. Nowa then says "This playground is too large to keep in your browser. Save it to your account to keep your changes." To keep your app for good, save it to your account:
 
 1. Click **Save** in the top bar.
 2. If you aren't signed in, a sign-in dialog opens. Sign up or sign in, and confirm your email if the account is new. If you use Google, Nowa may leave the page and bring you back to your playground.
 3. In **Save your app**, pick a workspace (**Personal** comes first), name the app, and click **Save**. Names can use letters, numbers, spaces, underscores and hyphens.
 4. The saved app opens as a cloud project, and your Nowa AI conversation comes with it.
 
-**You should see:** the same app as a normal project, with **Run** and **Deploy** back in the top bar.
+**You should see:** the same app as a normal project, with **Deploy** next to **Run** in the top bar.
 
 ## Open a public project as a guest
 

@@ -23,20 +23,20 @@ Before you publish, restrict each key so that only your app can use it. Google s
 | Key | Restriction | What to add |
 |---|---|---|
 | Android | **Android apps** | Click **+ Add** and enter your **Bundle Identifier** (Nowa uses it as your Android package name) with the SHA-1 fingerprint of your signing key, which Nowa shows with a copy button (see [Create a signing key](../publish/android.md#create-a-signing-key)). Once your app is on Google Play, add the SHA-1 from the **App signing key** section of Play Console's app signing page too, because Google signs the app people download with its own key. |
-| iOS | **iOS apps** | Your **Bundle Identifier**, from **Settings** → **Project Details**. |
+| iOS | **iOS apps** | Your **Bundle Identifier**, from **Project settings** → **Project Details**. |
 | Web | **Websites** | Your web app's address, such as `https://myapp.com`. |
 
 Click **Save**. A restricted key only works on its platform, so you end up with one key per platform, matching Nowa's three key fields. Test runs from Nowa use a separate test certificate on Android and a different web address than your site, so a restricted key may not load the map there. That's why it's best to restrict right before you publish. Google's [API security best practices](https://developers.google.com/maps/api-security-best-practices) explain the options.
 
 ## Turn on Google Maps
 
-1. Click the gear in the top bar (**Settings**) or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Google Maps**.
+1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Google Maps**.
 2. Turn on **Enabled**. Nowa sets up what the map needs in your app. Your app then needs iOS 14 or later on iPhone and iPad.
 3. Under **Configuration**, paste your **Android API Key**, **iOS API Key** and **Web API Key** for the platforms you ship. Keys look like `AIza...`. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark confirms the save.
 
 Nowa puts each key where its platform needs it, so you don't have to touch any project files.
 
-![The Google Maps page in Settings with its description. The Enabled switch (on) and, under Configuration, the Android API Key, iOS API Key and Web API Key fields showing the AIza placeholder are highlighted.](/img/docs/integrations/integrations-google-maps-1.png)
+![The Google Maps page in Settings with its description, and Enabled on. Under Configuration, the Android API Key, iOS API Key and Web API Key fields, showing the AIza placeholder, are highlighted.](/img/docs/integrations/integrations-google-maps-1.png)
 
 ## Add the map
 

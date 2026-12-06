@@ -2,7 +2,7 @@
 title: Manage project files
 description: Add, rename, move and delete your project's files in the Library, browse every file in code mode's Files tree, and find code with the Search panel or the file picker.
 sidebar_label: Files
-keywords: [files, Files panel, file tree, Library, Add, Upload Assets, Add to library, Add board, Import asset, New Folder, rename file, move file, delete file, cut, paste, lib/main.dart, search, replace all, symbols, search for a file, find in files, project search]
+keywords: [files, Files panel, file tree, Library, Add, Upload Assets, Add to library, Add board, Import asset, New File, New Folder, rename file, move file, delete file, cut, paste, lib/main.dart, search, replace all, symbols, search for a file, find in files, project search]
 ---
 
 Two panels look after your project's files. In the designer, the [Library](../design/library.md) adds, renames, moves and deletes your screens, widgets, models and assets. In [code mode](code-mode.md), **Files** shows every file in the project as a tree, including the ones Flutter itself needs. Most days the Library is all you need; **Files** is there when you want to see everything. The **Search** panel finds any line of code.
@@ -11,8 +11,8 @@ Two panels look after your project's files. In the designer, the [Library](../de
 
 The Library and **Files** share one place in the left sidebar, second from the top. Click the icon to open the panel, and again to close it.
 
-- **Library**: outside code mode, click **Library** or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. It lists what your `lib/` folder (where your app's code lives) declares, in folders, and its chips add your packages, Nowa's built-in widgets and your assets. Click a row for a details card with a preview. Double-click it, or press <kbd>Enter</kbd>, to open it.
-- **Files**: in code mode, the folder icon (**Files**) takes the Library's place and opens by itself. <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd> opens it too. It lists the whole project, including `pubspec.yaml` (the project's settings file) and the platform folders Flutter builds each platform from, with folders closed. It has no add buttons, so leave code mode and use the Library. Click a file to open it in a tab, and the tree follows the tab you have open.
+- **Library**: outside code mode, click **Library** or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd>. It lists your screens and components in the folders of `lib/` (where your app's code lives), then your assets. **All** adds every other kind, such as models, and **Show packages** switches to your [packages](packages.md) and Nowa's own widgets. Click a row for a details card with a preview. Double-click it, or press <kbd>Enter</kbd>, to open it.
+- **Files**: in code mode, the folder icon (**Files**) takes the Library's place and opens by itself. <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>2</kbd> opens it too. It lists the whole project, including `pubspec.yaml` (the project's settings file) and the platform folders Flutter builds each platform from, with folders closed. It has no add buttons: right-click a folder to add a file or folder inside it, or leave code mode and use the Library. Click a file to open it in a tab, and the tree follows the tab you have open.
 
 Names in the **Files** tree carry markers:
 
@@ -22,7 +22,7 @@ Names in the **Files** tree carry markers:
 
 The Library shows the red problem count too, on rows and on their folders, but no `*` and no Git letters.
 
-Nowa doesn't load `.git/`, `build/` or `.DS_Store`, and the **Files** tree doesn't list top-level items whose names start with a dot, such as `.nowa`.
+Nowa doesn't load `.git/`, `build/` or `.DS_Store`. The **Files** tree also hides `.dart_tool` and `.idea` at the top of the project, but lists other folders whose names start with a dot, such as `.nowa` and `.vscode`.
 
 A `.board` file stores one board, and the Library doesn't list boards. In code mode, clicking a `.board` file shows "Code view is not available for boards" in the editor and adds no tab. Leave code mode and pick the board in the **Boards** chip in the top bar instead. See [Work with boards](../design/boards.md).
 
@@ -30,7 +30,7 @@ A `.board` file stores one board, and the Library doesn't list boards. In code m
 
 In the Library, click **Add** (+) in the header and choose what to make.
 
-![The Library with its Add menu open from the + button in the header (highlighted): New Widget..., New Folder..., New Model..., New Global State..., Generate Models From Json..., API Collection..., Import Dart code... and Upload Assets.... Only the Project chip is on, and the pages folder with HomePage is listed beside the menu.](/img/docs/code/code-files-1.png)
+![The Library with its Add menu open from the + button in the header (highlighted): New Widget..., New Folder..., New Model..., New Global State..., Generate Models From Json..., API Collection..., Import Dart code... and Upload Assets.... Beside the menu, the Widgets chip is on, and the Project group lists the pages folder with HomePage, above the Assets group.](/img/docs/code/code-files-1.png)
 
 | Item | What it creates |
 |---|---|
@@ -45,7 +45,7 @@ In the Library, click **Add** (+) in the header and choose what to make.
 
 A model or global state asks for a name: a valid Dart name that nothing else in your project uses and that isn't a Dart keyword.
 
-The Library's **Filter** starts on **Widgets**, so a new model or global state stays hidden until you choose **Everything**, **Models** or **Global states**. A folder shows in the Library only when something is in it. In the [playground](../get-started/playground.md), a new empty folder isn't in the **Files** tree in code mode either.
+A new model or global state opens right away, and the Library widens its list to show it. To find it again later, click **All**: **Widgets** shows only screens, components and widgets. A folder shows in the Library only when something is in it. In the [playground](../get-started/playground.md), a new empty folder isn't in the **Files** tree in code mode either.
 
 To add a board, click **Create new board** in the **Boards** chip in the top bar, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> (see [Work with boards](../design/boards.md)). In code mode, a blank tab (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>T</kbd>) offers **New Widget** and **Upload a File** too.
 
@@ -61,6 +61,8 @@ In code mode, right-click a file or folder in **Files**. Nowa selects the row fi
 
 | Menu item | What it does |
 |---|---|
+| **New File...** | On a folder: creates an empty Dart file in it. In `boards` it reads **New Board...**, and in `assets` **Import asset...**. |
+| **New Folder...** | On a folder: creates a folder in it. |
 | **Remove file** | Deletes the file after you confirm. With several files selected it reads **Remove N files**. |
 | **Rename** | Edits the name in place, for one file at a time. Type the name without the extension and press <kbd>Enter</kbd>. Nowa updates the imports in files that use it. Key: <kbd>F2</kbd>. |
 | **Cut** | Cuts the selected files. Key: <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>X</kbd>. |
@@ -92,7 +94,7 @@ Click **Search** (the magnifier) in the left sidebar, or press <kbd>Ctrl</kbd>/<
 
 The search covers the whole project, including edits you haven't saved. It reads lines one at a time, so a pattern can't span two lines.
 
-It skips images, fonts and other binary files, `.g.dart` files and folders such as `build`. It stops at 2,000 matches, and a count with a `+` means there are more.
+It skips images, fonts and other binary files, `.g.dart` files, folders such as `build` and, in a local project, whatever your `.gitignore` ignores. It stops at 2,000 matches, and a count with a `+` means there are more.
 
 ### Replace in many files
 
@@ -101,15 +103,15 @@ It skips images, fonts and other binary files, `.g.dart` files and folders such 
 3. Click **Replace all** (the double check mark). A dialog asks "Replace N matches in M files?".
 4. Click **Replace**.
 
-If a file changed after the search, Nowa skips it and says "Skipped N files that changed since the search". Click **Replace all** again to include it.
+To replace the matches of one file only, point at its row and click **Replace in file** (the check mark). If a file changed after the search, Nowa skips it and says "Skipped N files that changed since the search". Click **Replace all** again to include it.
 
 :::warning
-**Replace all** writes straight to your files, and **Undo** doesn't cover those writes. A file open in a code mode tab is the exception: the change lands in the editor, where you can undo it, and is saved with your next save. Check the matches first, or commit with [Git](git.md) so you can review the result.
+Replacing writes straight to your files, and **Undo** doesn't cover those writes. A file open in a code mode tab is the exception: the change lands in the editor, where you can undo it, and is saved with your next save. Check the matches first, or commit with [Git](git.md) so you can review the result.
 :::
 
 ### Search symbols
 
-Switch to **Symbols**, then type a name. Nowa lists classes, functions, variables, parameters, uses of the name and literal values that contain it. Each row says what it is, for example "Class: HomePage", or "Reference: HomePage" for a place that uses the name. Most rows also show their file.
+Switch to **Symbols**, then type a name. Nowa lists classes, functions, variables, parameters, uses of the name and literal values that contain it. Each row says what it is, for example "Class: HomePage", or "Reference: HomePage" for a place that uses the name. Each row also shows its file.
 
 Click a row to open it. A screen or component opens on the board, a function opens in [Circuit](../logic/circuit.md), and anything else opens its file. Hover a use of a name and click **Go to Declaration of** to jump to where it's defined.
 

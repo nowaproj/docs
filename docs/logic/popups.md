@@ -45,7 +45,7 @@ If the person closes the popup without choosing, there's no answer, so the varia
 
 A dialog is a box in the middle of the screen that asks for attention. Use it to confirm an action ("Delete this recipe?"), show a warning or an error, ask for a quick choice, or show something like your terms.
 
-1. In Circuit, click a **+** and choose **MATERIAL** → `showDialog`. Its content starts as an **AlertDialog**, a ready-made dialog with room for a title, a message and buttons. At first it has only the title "Hello World".
+1. In Circuit, click a **+** and choose **MATERIAL_UI** → `showDialog`. Its content starts as an **AlertDialog**, a ready-made dialog with room for a title, a message and buttons. At first it has only the title "Hello World".
 2. Click the brush next to it (tooltip **Edit AlertDialog**) to change the title, the content and the buttons. For example, click the brush next to **Title** and type your own title.
 3. Click **Play** and tap the button to try it.
 
@@ -90,14 +90,14 @@ If the person taps **Cancel** or outside the dialog, `confirmed` isn't true, so 
 
 A bottom sheet slides up from the bottom edge and holds content you design. There are two kinds:
 
-- `showModalBottomSheet` (**MATERIAL**) sits over the screen and blocks it until the sheet is closed: tapping outside or dragging it down closes it. Use it for a short list of choices or a small form, such as "Edit, Share, Delete" or a set of filters. It starts with a centered text, "Bottom Sheet Opened", and a minimum height of 400. Edit it like a dialog. Extra options include **Background Color**, **Is Scroll Controlled**, **Is Dismissible**, **Enable Drag**, **Show Drag Handle** and **Constraints**. It can send an answer back, like a dialog.
-- `showBottomSheet` (**MATERIAL**) stays at the bottom while people keep using the screen. Use it for extra information that sits next to your content. Choose its content in the **Builder** row. Start it from the logic of a component placed on a screen: when your app runs, a screen's own logic can't open it and stops with an error, so use `showModalBottomSheet` there.
+- `showModalBottomSheet` (**MATERIAL_UI**) sits over the screen and blocks it until the sheet is closed: tapping outside or dragging it down closes it. Use it for a short list of choices or a small form, such as "Edit, Share, Delete" or a set of filters. It starts with a centered text, "Bottom Sheet Opened", and a minimum height of 400. Edit it like a dialog. Extra options include **Background Color**, **Is Scroll Controlled**, **Is Dismissible**, **Enable Drag**, **Show Drag Handle** and **Constraints**. It can send an answer back, like a dialog.
+- `showBottomSheet` (**MATERIAL_UI**) stays at the bottom while people keep using the screen. Use it for extra information that sits next to your content. Choose its content in the **Builder** row. Start it from the logic of a component placed on a screen: when your app runs, a screen's own logic can't open it and stops with an error, so use `showModalBottomSheet` there.
 
 ## Pick a date or time
 
 A date picker shows a calendar so people can choose a day, and a time picker lets them choose a time. Think of booking a table, a task's due date, a birthday or a delivery slot.
 
-1. In Circuit, click a **+** and choose **MATERIAL** → `showDatePicker`.
+1. In Circuit, click a **+** and choose **MATERIAL_UI** → `showDatePicker`.
 2. Set the range people can choose from with **First Date** and **Last Date**. **Initial Date** is the day the calendar opens on. All three start as today, so until you change them, people can only pick today. To set a fixed day, click the date's label, choose **Custom Expression...** and type the year, month and day, such as `DateTime(2030, 12, 31)`.
 3. Turn on **await** and set **Store result** to **New Variable**. The variable holds the chosen date, or nothing if the picker was closed.
 

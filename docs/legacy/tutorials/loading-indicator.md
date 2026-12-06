@@ -14,6 +14,6 @@ We will be using:
 
 - Creating a [variable](../../logic/variables.md) called `isLoggingIn` to hold the state of logging in
 
-If you have any questions let us know in our official [Community](https://community.nowa.dev)
+If you have any questions let us know in our official [Reddit community](https://www.reddit.com/r/nowa/)
 
 <iframe width="767" height="431" src="https://www.youtube.com/embed/YdMtODwGURw?list=PLVhnHv8Cdhz-ymSW3mSG1ciO1HQeIfAEo" title="Display a Loading Indicator while User is Logging in | Using Firebase and Nowa on a Flutter App" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

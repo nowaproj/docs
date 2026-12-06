@@ -114,6 +114,7 @@ Not sure what a word means? See the [glossary](./reference/glossary.md). Looking
   <p className={styles.helpText}>Stuck? In the editor, click <strong>?</strong> at the bottom of the left sidebar, then <strong>Support</strong>, to chat with support or report an issue.</p>
   <ul className={styles.helpLinks}>
     <li><a href="https://discord.gg/ByKfn3H7gX">Discord</a></li>
+    <li><a href="https://www.reddit.com/r/nowa/">Reddit</a></li>
     <li><a href="https://www.youtube.com/@nowadev">YouTube</a></li>
     <li><a href="mailto:team@nowa.dev">team@nowa.dev</a></li>
     <li><Link to="/account/help">All ways to get help</Link></li>

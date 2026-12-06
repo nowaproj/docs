@@ -2,7 +2,7 @@
 title: Get help
 description: Chat with the Nowa team, report an issue with a snapshot of your project, follow your tickets, and find docs, videos and the community.
 sidebar_label: Get help
-keywords: [support, help, Help menu, report an issue, chat with support, tickets, feedback, bug report, Discord, community, YouTube, hire an expert, contact, notifications, announcements, release notes, Learning Resources]
+keywords: [support, help, Help menu, report an issue, chat with support, tickets, feedback, bug report, Discord, Reddit, community, YouTube, hire an expert, contact, notifications, announcements, release notes, Learning Resources]
 ---
 
 Stuck, or something looks broken? The **?** button puts the Nowa team one click away, and the other ways to get help sit right behind it.
@@ -71,6 +71,7 @@ When a new version is out, **Read more** on its banner, or its entry under the b
 Want to swap ideas and tips with other builders, or write to the team directly?
 
 - [Discord](https://discord.gg/ByKfn3H7gX) to chat with other builders and the team.
+- [r/nowa on Reddit](https://www.reddit.com/r/nowa/) for questions and answers.
 - Email [team@nowa.dev](mailto:team@nowa.dev).
 
 ## Share feedback {#share-feedback}

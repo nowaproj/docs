@@ -43,7 +43,7 @@ report's `README.md`; the rows below are the notes added with the local and clou
 
 | issue | pages and note to change |
 |---|---|
-| P117 (Figma connection) | `docs/ai/connectors.md` note "Connecting Figma doesn't work right now", `docs/account/account-settings.md` note under "Connect Figma", `docs/troubleshooting/known-issues.md#figma-connect`; then add `ai-connectors-1` |
+| P117 (Figma connection) | Done 2026-12-06: the owner confirmed Figma connects, so the notes and the known issue are removed (D31). Still to do: capture `ai-connectors-1` (needs a signed-in account with Figma linked). |
 | P48, P49 (Firestore in the designer, lists after a reload) | `docs/integrations/firebase/firestore.md`: the section "Add collections and queries in Nowa 3.13" and the Refresh notes in "Build a query" and "Use a query in your app"; `docs/integrations/firebase/connect.md` (file table); `docs/troubleshooting/known-issues.md#firebase-on-windows` (last sentence); `docs/guides/data-and-state-tips.md` (Firestore tip); then re-take `integrations-firebase-firestore-1` and `-2` |
 | P156 (Firestore `add` and `doc` steps) | `docs/integrations/firebase/firestore.md`: the "In Nowa 3.13, `add` and `doc` can't be built" sentences |
 | P158 (whole numbers dropped in a `double` test parameter) | `docs/integrations/firebase/firestore.md`, "Test a query" step 1 |

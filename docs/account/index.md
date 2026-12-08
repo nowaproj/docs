@@ -11,7 +11,7 @@ Everything outside the editor lives here: the dashboard where your projects wait
 
 After you sign in at [app.nowa.dev](https://app.nowa.dev), you land on the dashboard. The sidebar on the left gets you around, and the main area is where you start new apps and open the ones you have. In a narrow browser window, such as on a phone, the sidebar becomes a drawer.
 
-![The Nowa dashboard after sign-in: the sidebar (highlighted) with the Personal workspace switcher, RECENTS, Upgrade your plan, Invite a Friend, Download Desktop App, Hire an Expert, Learning Resources, Settings and the account name with its plan badge (email blurred). The main area has the What do you want to build? prompt box with the Design and Thinking chips and example prompts, and the Projects header (highlighted) with Search, the sort button, the grid and list switch, New project and three project cards. The ? support button is at the bottom right.](/img/docs/account/account-index-1.png)
+![The Nowa dashboard after sign-in, with Docs demo typed in the project search so only two demo projects show. The sidebar (highlighted) has the version number and the Notifications bell, the Personal workspace switcher, RECENTS with the two projects, Invite a Friend, Download Desktop App, Hire an Expert, Learning Resources, Settings, and at the bottom the avatar, name and email (covered here) with the Scale plan badge and the logout icon. The main area has the What do you want to build? prompt box with the Design · Thinking chip and example prompts, and the Projects header with Search, the sort button, the grid and list switch, New project and the two project cards. The ? support button is at the bottom right.](/img/docs/account/account-index-1.png)
 
 The sidebar, from top to bottom:
 

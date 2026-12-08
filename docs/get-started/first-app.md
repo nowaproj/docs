@@ -77,6 +77,8 @@ Design mode builds every screen with demo data, so your app doesn't save anythin
 2. No suggestion fits? Click the mode chip at the bottom left of the chat field, choose **Agent**, and type the feature you want, for example: "Make the add habit screen work: save the new habit and show it on the home screen." Want to change the design first? Ask for that in **Design** mode instead.
 3. Click send, then watch the steps in the chat.
 
+![The editor after a Design run of a coffee shop app: the board shows HomePage, DrinkDetailsPage and OrderConfirmationPage side by side, the Assistant panel ends with Nowa AI's summary and the Created Widgets card, and the mode menu is open from the Design · Thinking chip at the bottom left of the chat field. Agent (For everything, from design to functionality) is highlighted under Design and Plan, above the thinking slider set to Thinking.](/img/docs/get-started/get-started-first-app-2.png)
+
 **You should see:** **Agent** on the mode chip, then new steps as Nowa AI makes the feature work.
 
 If you picked **Agent** on the dashboard, skip this step: Agent mode builds features as it goes.

@@ -20,7 +20,9 @@ Restoring a checkpoint also undoes every later request in the same session. It p
 3. Click **Restore Checkpoint**. The **Undo This Request?** dialog lists every file that goes back, so you can see what will change. When later requests in the chat go too, its title counts them, such as **Undo 3 Requests?**.
 4. Click **Continue**. Click **Cancel** to leave everything as it is.
 
-![The top of an Agent conversation in the AI Assistant panel: the user message with its HomePage and _HomePageState chips, then the checkpoint line (highlighted) with the bookmark icon, the dotted line and the Restore Checkpoint button that appears when you point at the line, above the collapsed Thinking process and the first step rows.](/img/docs/ai/ai-undo-1.png)
+![A conversation in the Assistant panel: the user message (answers to Nowa AI's questions about a coffee shop app), then the checkpoint line (highlighted) with the bookmark icon, the dotted line and the Restore Checkpoint button that appears when you point at the line, above the reply's activity lines: Thought it through, Explored your project and made 2 changes, Updated your app's code.](/img/docs/ai/ai-undo-1.png)
+
+![The Undo This Request? dialog opened with Restore Checkpoint: a line saying the request is undone and the files go back, edits you made to them since are lost, your messages stay and Reapply Checkpoint brings the AI's changes back; the list of the files that request changed (highlighted), starting with README.md and lib/components/category_chips.dart; and the Cancel and Continue buttons (highlighted).](/img/docs/ai/ai-undo-2.png)
 
 Your project goes back to how it was before that request, and files the request created are deleted. The messages stay in the conversation, so you can reread what you asked and try a clearer prompt.
 

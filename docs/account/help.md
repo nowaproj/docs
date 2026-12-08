@@ -12,7 +12,7 @@ Stuck, or something looks broken? The **?** button puts the Nowa team one click 
 - In a project, click **?** (tooltip **Help**) at the bottom of the left sidebar, then **Support**.
 - On the dashboard, click the round **?** button at the bottom right.
 
-![The Help menu open at the bottom of the left sidebar: Docs, Talk to an expert, Support and Shortcuts, above the Notifications bell and the Settings gear, which your avatar replaces once you're signed in.](/img/whats_new/3.16.1-sidebar-help.png)
+![The Help menu open at the bottom of the left sidebar in a project, beside the ? button (highlighted): Docs and Talk to an expert, then Support and Shortcuts. Below ? are the Notifications bell and your avatar (covered here), which opens the account menu.](/img/docs/account/account-help-2.png)
 
 A red badge on **?** counts your unread replies. In the editor in a narrow browser window, such as on a phone, open **More** (⋮) and click **Support** instead.
 

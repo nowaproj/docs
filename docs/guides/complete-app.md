@@ -25,6 +25,8 @@ Click the send button (tooltip **Build it**). Nowa AI designs the screens on you
 
 Design mode builds the look and flow only, so nothing works yet: no one can sign in and the recipes are made up. You'll make it work from step 3 on, one feature at a time, so you can check each piece. (A **Suggested next steps** entry marked **Agent** is a shortcut: it fills in the prompt and switches to **Agent** mode for you.) Unsure what to ask at any point? Switch to **Plan** mode: Nowa AI writes a plan you can review and changes nothing until you click **Implement this plan**.
 
+![The editor after a Design run, shown here for a coffee shop app: the three screens Nowa AI designed on the board (HomePage, DrinkDetailsPage and OrderConfirmationPage) are highlighted, and the Assistant panel ends with its summary of what it built, including an Honest state note that the app is a design preview with demo data, and the Created Widgets card.](/img/docs/guides/guides-complete-app-1.png)
+
 Details: [Build your first app](../get-started/first-app.md), [Design, Plan and Agent modes](../ai/modes.md).
 
 ## 2. Make it look like yours

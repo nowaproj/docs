@@ -28,7 +28,7 @@ Running on devices and local projects use Flutter, Google's free toolkit that tu
 3. In the **Download Nowa** dialog, click **MacOS**, **Windows** or **Linux**. The dialog also shows the version you're getting. A button is greyed out when there is no download for that system.
 4. On macOS and Windows, open the downloaded installer and follow the steps for your system. On Linux, follow [Install on Linux](#install-on-linux).
 
-![The Download Nowa dialog opened with Download Desktop App in the dashboard sidebar: three buttons (highlighted), MacOS, Windows and Linux, and the line Download Nowa version: 3.13.0 below them.](/img/docs/get-started/get-started-desktop-app-1.png)
+![The Download Nowa dialog opened with Download Desktop App in the dashboard sidebar: the MacOS, Windows and Linux buttons and the line Download Nowa version: 3.18.0 below them (highlighted together).](/img/docs/get-started/get-started-desktop-app-1.png)
 
 ## Install on Linux {#install-on-linux}
 

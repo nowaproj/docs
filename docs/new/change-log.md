@@ -7,6 +7,41 @@ sidebar_position: 2
 
 ---
 
+## **3.18.1 (9 December 2026)**
+
+📰 See the highlights of this release in [What's new](/new/whats-new/3-18-1).
+
+#### **Added 🌟**
+- **Nowa MCP**: connect your own AI agent to Nowa with one URL, `https://mcp.nowa.dev/mcp`, and sign in with your Nowa account, by email and password or with Google. If you signed up with Apple, set a password first with **Forgot Password?** in Nowa. It works with Claude Code, the Claude app on desktop and web, ChatGPT, Codex, Cursor, VS Code with Copilot, and any app that adds a remote MCP server over HTTP, like Gemini CLI, Windsurf or Zed. Your agent can list your projects and open one, and it builds in the project open in your Nowa window, on the web or in the desktop app, while your board updates. Local projects work through the desktop app. With no Nowa window open, your agent can still list your projects and read your cloud projects' files, and it asks you to open Nowa, signed in to the same account, for anything else. Every plan includes agent calls each day: 40 on Starter, 400 on Launch and 1,000 on Scale. A call that can't run, like one made while Nowa is closed, doesn't count.
+- **Connect your AI agent**: a button above the chat field of a new chat, on the web and in the desktop app, replaces **Connect External Agent** in the **⋮** menu. Pick **Claude**, **ChatGPT**, **Cursor**, **VS Code** or **Other** to see the steps for each app: a command to copy for Claude Code or Codex, **Add to Cursor** and **Install in VS Code** for a one-click install, and **Open Claude** and **Open ChatGPT** for their connector settings. The bottom of the dialog says whether this window is connected ("Agents work on the project open in this window") and how many calls you have left today. Click that to open **Usage**. In the desktop app, accounts with Local MCP switch between the **Nowa MCP** and **Local MCP** tabs.
+
+#### **Improved ⚙️**
+- **Your Android and iOS files keep your changes**: turning Firebase (connecting, disconnecting or Auth), push notifications, Google Maps, Deep Links, Google Sign-In or AdMob on or off now adds or removes only the lines they need in `Info.plist`, `AppDelegate.swift` and your Gradle files, instead of rewriting those files. Your own edits stay, like a `compileSdk` raised for `permission_handler`, your signing setup, extra libraries and your own plist keys. Lists like background modes are merged with yours, Groovy Gradle files work too, and a line you already have isn't added twice. Removing a package also removes its desugaring lines.
+- **Platform files match Flutter 3.50.1**: files Nowa writes for a new project, or in place of a missing one, are now the ones `flutter create` makes on Flutter 3.50.1, with iOS 15.0 as the minimum, Dart `^3.14.0` and `flutter_lints` `^6.0.0`.
+- **Live updates**: your credits, plan, support replies, announcements and comments update as soon as they change, instead of every few seconds or minutes. A credit top-up shows in the chat's credit meter and on **Usage** once it's saved, and when your credits reset, the meter picks it up right after.
+- **Opening a project starts a new chat**: the project's last chat no longer opens with it. Your past chats are under **Chat history** (the clock icon at the top of the chat).
+- **Instant** and **Thinking** now run on Tencent's Hy4 Flash and DeepSeek V4.1 Flash, instead of Google's Gemini 3.5 Flash Lite and Gemini 3.8 Flash. **Deep Thinking** stays on Gemini 4 Neon.
+- **Open in VS Code** (desktop app): Nowa finds VS Code even when its `code` command isn't on your PATH, including inside the macOS app, after looking in the folder **Local setup** names. Without VS Code, **Set up VS Code** offers **Download VS Code**, **Set its folder in Local Setup** and **Open in Nowa instead**. The buttons show VS Code's logo.
+
+#### **Fixed 🩹**
+- Fixed **release Android apps that include WorkManager**, which `google_mobile_ads` brings in, closing at launch since 3.18.0 with "Failed to create an instance of androidx.work.impl.WorkDatabase". Each Android build now sets `android.r8.strictFullModeForKeepRules=false` in `gradle.properties`, unless your project sets it itself.
+- Fixed **unsaved edits to `gradle.properties` and your Gradle scripts** being overwritten when Nowa checked your Android files before a build.
+- Fixed **translated apps on `material_ui`** stopping with "No MaterialLocalizations found" in any language but English once they were run or built.
+- Fixed **every save of a project failing** when one canvas on the board couldn't be saved, for example after a move that failed. Nowa AI's code edits and project checks failed with it, with "Null check operator used on a null value", until you reopened the project.
+- Fixed **"Null check operator used on a null value" on the board** for a list filled with placeholders whose rows use a key like `ValueKey(task.id)`. Each placeholder row now gets its own id, like `[id 0]` and `[id 1]`.
+- Fixed **`num` fields in a model** being empty on the board, which threw "Null check operator used on a null value" when a screen compared them.
+- Fixed **`Provider.of(context, listen: false)`** in `initState`, or in another provider's `create`, not finding the provider on the board and in Instant play, as it does in your app.
+- Fixed **the Windows app** rewriting a package's import into a temporary path, like `package:file:///tmp/pkg_analysis_.../lib/share_plus.dart`, every time you saved.
+- Fixed **the Flutter 3.50.1 update on cloud projects** listing about 1,200 errors, like "Target of URI doesn't exist: package:material_ui/material_ui.dart", because Nowa checked the project before saving its new `pubspec.yaml`. **Check again** saves first too.
+- Fixed **the Git panel** not loading in a project whose branch has no commits yet, like after a `git init` outside Nowa, an empty clone or a renamed branch. It now lists your files and makes the first commit.
+- Fixed **iOS runs from the desktop app** reloading the project about 5 seconds into the build, which cut the running app off from Nowa, so hot reload and restart stopped working.
+- Fixed **a run on a device** carrying on after you closed or reopened its project, so runs piled up, and **each line of its output** showing twice in **Logs**.
+- Fixed **edits you made outside Nowa** in a local project sometimes not reaching Nowa.
+- Fixed **Nowa AI with the Supabase connector** failing with "403 (Forbidden) … You don't have permission to access the project" when you'd connected Supabase in more than one project. It now uses the Supabase login of the project you're in.
+- Fixed **web versions published on lifetime plans, like AppSumo's,** showing the preview banner and expiring after 12 hours, though the plan removes both.
+
+---
+
 ## **3.18.0 (23 November 2026)**
 
 📰 See the highlights of this release in [What's new](/new/whats-new/3-18).

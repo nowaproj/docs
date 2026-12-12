@@ -60,9 +60,6 @@ Working in the code? See [What Nowa adds to your code](../code/generated-code.md
 2. If your Nowa account isn't linked to Figma yet, a browser window opens. Approve access there. Nowa waits with **Waiting for Authorization...** for up to 2 minutes. If linking fails or times out, the dialog closes and says why, such as "Authorization timed out. Please try again." Click **Cancel** to stop waiting.
 3. When the Figma icon turns on, switch to **Agent** mode and ask.
 
-:::note[Connecting Figma doesn't work right now]
-Linking a Figma account fails for now, so the dialog closes with an error instead of linking. You can use the Figma connector only if your account was linked before. The steps above describe how connecting works once the problem is fixed. See [Known issues](../troubleshooting/known-issues.md#figma-connect).
-:::
 
 With the connector on, Nowa AI can:
 

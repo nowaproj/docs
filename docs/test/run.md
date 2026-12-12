@@ -50,6 +50,8 @@ While the preview is open, its size menu sits at the left of the top bar, after 
 | **Open on mobile** (cloud projects) | Drops down a "Scan the QR" code. Scan it with your phone's camera to open the running app on your phone. **Open In Browser** in the popup opens it on your computer instead. |
 | **Run target** (the arrow) | Opens the **Run on** menu. |
 
+![The top of the editor while the embedded preview runs a coffee shop app. Highlighted at the left of the top bar: Back, Forward and the size menu (Phone). Highlighted at the right: Hot restart, Stop, Open on mobile and the Run target arrow. The Scan the QR drop-down from Open on mobile shows its QR code (blurred here) and Open In Browser.](/img/docs/test/test-run-1.png)
+
 ## Fix a preview that won't start
 
 The preview runs your app as a web app, so your project needs its main file (where your app starts) and its web files. If something is missing, Nowa tells you when you click **Run**:

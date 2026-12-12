@@ -27,7 +27,7 @@ The **General** group has these pages:
 
 The **Integrations** group lists **Google Maps**, **AdMob**, **RevenueCat**, **Deep Links**, **Google Sign-In**, **Stripe** and **Firebase**. Each page holds that service's keys and setup. To pick the right one for your app, start at [Connect data and services](../integrations/index.md). Looking for packages? They live in the **Library**: see [Add packages](../code/packages.md).
 
-{/* CAPTURE: id=account-project-settings-1 | state: signed-in cloud project, settings opened from the account menu | show: the Settings popup on Project Details, with the General and Integrations groups in the list on the left | crop: the popup */}
+![The Settings popup on Project Details. The list on the left is highlighted: the General group (Project Details, Deployment, Permissions, Git, Constants) and the Integrations group (Google Maps, AdMob, RevenueCat, Deep Links, Google Sign-In, Stripe, Firebase). On the right are Project Name, Package Name, App Name, Bundle Identifier, Build info (Build version, Build number), App Icon with Change all and the Android, iOS, Web and macOS icons, and Shared Preferences with Clear.](/img/docs/account/account-project-settings-1.png)
 
 In the playground or a guest session, **Deployment**, **Permissions**, **Git** and **Project Sync** don't show yet, because they need a saved project. **Project Sync** only shows in the desktop app.
 

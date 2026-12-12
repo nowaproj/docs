@@ -66,7 +66,7 @@ You can still add other services. Ask Nowa AI in **Agent** mode, for example: "A
 
 Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations** you find **Firebase**, **Stripe**, **RevenueCat**, **AdMob**, **Google Maps**, **Google Sign-In** and **Deep Links**. Supabase and REST APIs have their own tabs in the **Data** panel.
 
-![The Settings list on the left of App Settings. The General group shows Project Details (selected), Packages and Constants. The Integrations group is highlighted: Google Maps, AdMob, RevenueCat, Deep Links, Google Sign-In, Stripe and Firebase.](/img/docs/integrations/integrations-index-1.png)
+![The Settings list on the left of the project settings window. The General group shows Project Details (selected), Deployment, Permissions, Git and Constants. The Integrations group is highlighted: Google Maps, AdMob, RevenueCat, Deep Links, Google Sign-In, Stripe and Firebase.](/img/docs/integrations/integrations-index-1.png)
 
 **Constants**, under **General**, holds your own values and the keys some integrations use, such as Stripe and RevenueCat. Everything there ships inside your app, so keep server secrets out of it. See [Keys and constants](./constants.md).
 

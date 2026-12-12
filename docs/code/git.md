@@ -35,7 +35,7 @@ Click **Git** in the left sidebar, or the branch name in the status bar, where a
 
 New projects start with a repository and an **Initial commit**, so there's nothing to set up. In a project that has no repository yet, for example a cloud [import](import.md), click **Create Git Repository...**. The new repository starts empty, so every file shows under **Changes** until you make a first commit, with a message such as "First version".
 
-![The Git panel opened from the Git icon in the left sidebar (highlighted), on the main branch: Staged Changes with one file (README.md), Changes with two files (home_page.dart and index.html), a commit message in the box above the Commit Staged button, and the collapsed Commit History bar at the bottom.](/img/docs/code/code-git-1.png)
+![The Git panel opened from the Git icon in the left sidebar (highlighted), on the order-screen branch: the 1 file not saved row, Staged Changes with home_page.dart, Changes with README.md and home_page.dart, a commit message in the box, and the Save & Commit Staged button, which saves the unsaved edit before it commits.](/img/docs/code/code-git-1.png)
 
 ## Commit your changes
 
@@ -90,7 +90,7 @@ If a **Pull** brings in changes that clash with yours, **Resolve Conflicts** ope
 
 A branch keeps one piece of work apart from the rest. Create one for each feature or fix, such as `booking-screen`, and your main branch keeps the working version of your app while you experiment. When the feature is ready, merge it back. Switching branches updates your files, so the board shows that branch's version of your app. When a switch, pull or merge changes more than 50 Dart files or Nowa's project settings, Nowa reloads the whole project instead ("Switched to booking-screen, reloading project").
 
-Click the branch name at the top of the panel. The menu opens below it, with a **Search branches** field. It lists your branches under **Local** and the remote branches you don't have locally yet under **Remote**, the most recently committed to first, with how long ago (such as `2d`). A check mark marks the current branch.
+Click the branch name at the top of the panel. The menu opens below it, with a **Search branches** field and your branches. A check mark marks the current branch. When the remote has branches you don't have locally yet, they're listed too, and the menu splits into **Local** and **Remote**. In a local project, the most recently committed to come first, and every branch but the current one shows how long ago (such as `2d`). In a cloud project, they're in alphabetical order, with no ages.
 
 | To | Do this |
 |---|---|
@@ -100,7 +100,7 @@ Click the branch name at the top of the panel. The menu opens below it, with a *
 | Merge | Hover another branch, click **Merge into current branch**, then **Merge**. Commit or discard your changes first. |
 | Delete | Hover a local branch you're not on, click **Delete branch**, then **Delete Branch**. The remote branch stays. |
 
-![Two steps side by side: the branch menu open below the main branch row, with the Search branches field (highlighted), the feature-title branch, a star on the current branch main and New Branch; then the Switch branch? dialog shown after clicking feature-title with uncommitted changes, reading Your local changes conflict with feature-title., with Cancel and Bring my changes.](/img/docs/code/code-git-2.png)
+![Two steps side by side: the branch menu open below the order-screen branch row, with the Search branches field, main with its Merge into current branch and Delete branch icons, the current branch order-screen with a check mark (highlighted) and New branch; then the Switch branch? dialog shown after clicking main with uncommitted changes, reading Your local changes conflict with main., with Cancel and Bring my changes. This is a cloud project with no remote yet, so the menu has no Local and Remote groups and no branch ages.](/img/docs/code/code-git-2.png)
 
 A branch you delete in Nowa stays on GitHub. To delete it there too, open the repository on GitHub, choose **View all branches** in its branch menu and click the trash icon next to the branch.
 

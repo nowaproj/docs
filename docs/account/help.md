@@ -2,7 +2,7 @@
 title: Get help
 description: Chat with the Nowa team, report an issue with a snapshot of your project, follow your tickets, and find docs, videos and the community.
 sidebar_label: Get help
-keywords: [support, help, Help menu, report an issue, chat with support, tickets, feedback, bug report, Discord, community, YouTube, hire an expert, contact, notifications, announcements, release notes, Learning Resources]
+keywords: [support, help, Help menu, report an issue, chat with support, tickets, feedback, bug report, Discord, Reddit, community, YouTube, hire an expert, contact, notifications, announcements, release notes, Learning Resources]
 ---
 
 Stuck, or something looks broken? The **?** button puts the Nowa team one click away, and the other ways to get help sit right behind it.
@@ -12,7 +12,7 @@ Stuck, or something looks broken? The **?** button puts the Nowa team one click 
 - In a project, click **?** (tooltip **Help**) at the bottom of the left sidebar, then **Support**.
 - On the dashboard, click the round **?** button at the bottom right.
 
-![The Help menu open at the bottom of the left sidebar: Docs, Talk to an expert, Support and Shortcuts, above the Notifications bell and the Settings gear, which your avatar replaces once you're signed in.](/img/whats_new/3.16.1-sidebar-help.png)
+![The Help menu open at the bottom of the left sidebar in a project, beside the ? button (highlighted): Docs and Talk to an expert, then Support and Shortcuts. Below ? are the Notifications bell and your avatar (covered here), which opens the account menu.](/img/docs/account/account-help-2.png)
 
 A red badge on **?** counts your unread replies. In the editor in a narrow browser window, such as on a phone, open **More** (⋮) and click **Support** instead.
 
@@ -71,6 +71,7 @@ When a new version is out, **Read more** on its banner, or its entry under the b
 Want to swap ideas and tips with other builders, or write to the team directly?
 
 - [Discord](https://discord.gg/ByKfn3H7gX) to chat with other builders and the team.
+- [r/nowa on Reddit](https://www.reddit.com/r/nowa/) for questions and answers.
 - Email [team@nowa.dev](mailto:team@nowa.dev).
 
 ## Share feedback {#share-feedback}

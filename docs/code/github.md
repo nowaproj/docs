@@ -20,7 +20,7 @@ GitHub is a website that keeps Git repositories online. A repository is your pro
 3. Approve Nowa on GitHub. If GitHub asks which repositories Nowa can use, choose **All repositories**, or **Only select repositories** and pick the ones that hold your apps. You can change this later.
 4. Back in Nowa, once the approval comes through, the account shows with its avatar, its username and how many repositories Nowa can use, such as "Personal · 3 repositories".
 
-![The Git Settings page of the settings window, opened from Git under Editor Settings: GitHub Integration is connected (highlighted), with the GitHub avatar and username (blurred), 1 repositories connected and a Manage button. Below it, Legacy Remote Credentials with a Documentation link reads When GitHub Integration is enabled, legacy remote credentials are not used.](/img/docs/code/code-github-1.png)
+![The Git Settings page of the account settings, opened from Git under Editor settings. Under GitHub Integration (highlighted), the connected account's row: its avatar and username (covered here), Personal · 19 repositories and Manage, then Add account. Below it, Legacy Remote Credentials with a Documentation link reads When GitHub Integration is enabled, legacy remote credentials are not used.](/img/docs/code/code-github-1.png)
 
 Your apps live in more than one account, such as your own and your organization's? Click **Add account** and approve Nowa for the other one on GitHub. Each account gets its own row, such as "Organization · 12 repositories", and you can use the repositories of each.
 

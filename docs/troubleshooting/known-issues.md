@@ -2,7 +2,7 @@
 title: Known issues
 description: Platform limits and editor quirks you may run into when you use Nowa, why they happen, and the quickest way around each one.
 sidebar_label: Known issues
-keywords: [known issues, limitations, Windows, Firebase, Firestore, test query, Firebase console query builder, Apple sign-in, Google Maps, AdMob, CORS, Play, Instant play, not 100% accurate, desktop app, Linux, Connect Apps, firebase_options, InvalidType, Supabase tables, Use API keys, Use Keys, Access to schema is forbidden, Figma, Waiting for Authorization, Failed to start Figma OAuth flow, InitState Function, await, initState returned a Future]
+keywords: [known issues, limitations, Windows, Firebase, Firestore, test query, Firebase console query builder, Apple sign-in, Google Maps, AdMob, CORS, Play, Instant play, not 100% accurate, desktop app, Linux, Connect Apps, firebase_options, InvalidType, Supabase tables, Use API keys, Use Keys, Access to schema is forbidden, InitState Function, await, initState returned a Future]
 ---
 
 A few things work differently depending on where you run Nowa or your app, and a few editor actions need a workaround
@@ -87,10 +87,6 @@ After you turn on Firebase **Authentication**, the status bar can show a cut-off
 ## Supabase tables don't show up after connecting with keys {#supabase-tables-use-keys}
 
 If you connected Supabase with your API keys (**Use API keys**), the **Tables** page can show "Error fetching tables: … Access to schema is forbidden", and **Query Templates** can stay on **No Tables Found**. Nowa asks for your list of tables with your anon key (the public key you pasted), and Supabase announced that from April 2026 it only shares that list with a full-access key. Authorize Nowa once: in the **Supabase** tab of the **Data** panel, click **More** (⋯) → **Change API keys** → **Connect**, then **Select** the same project. Your functions stay. See [Connect with keys](../integrations/supabase/connect.md#connect-with-keys).
-
-## Connecting Figma doesn't work right now {#figma-connect}
-
-When you click the Figma icon in the chat field, or **Connect** next to Figma in your account settings, **Waiting for Authorization...** appears but no browser window opens. The dialog then closes with an error, such as "Failed to start Figma OAuth flow: …", so Figma can't be linked. Linking fails for every account, so until it's fixed you can't turn on the Figma connector unless your account was already linked to Figma. See [Connect Figma and Supabase to Nowa AI](../ai/connectors.md#connect-figma).
 
 ## The app shows an error when a screen loads data at start {#await-in-initstate}
 

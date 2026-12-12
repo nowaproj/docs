@@ -22,7 +22,7 @@ A local project is an ordinary Flutter folder, so you can open it in Nowa and in
 
 VS Code opens your project folder at the file you were viewing. If the open tab isn't a Dart file, it opens `lib/main.dart`.
 
-![Nowa and VS Code side by side: on the left Nowa in code mode with lib/main.dart open and the Open in VS Code icon (highlighted) at the right end of the tab bar next to the preview toggle, on the right VS Code showing the same project folder with main.dart open (its tab highlighted).](/img/docs/code/code-vs-code-1.png)
+![Nowa and VS Code side by side: on the left the desktop app in code mode on a local project, with lib/pages/home_page.dart open and the Open in VS Code icon (highlighted) at the right end of the tab bar, next to the preview toggle; on the right VS Code, opened by that icon, with the same project folder in its Explorer and home_page.dart open at the same code.](/img/docs/code/code-vs-code-1.png)
 
 Two more shortcuts:
 

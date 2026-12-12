@@ -122,7 +122,7 @@ Back in Nowa, add the key you created.
 3. Next to **Private Key File**, click **Browse** and pick your `.p8` file. You can also paste the key text into the field.
 4. Click **Save**. The icon turns into a check mark (hover to read **App Store Connect credentials saved**).
 
-![The iOS tab of the Deployment page for a project with no Apple credentials: the Distribution Certificate card with its warning icon, Generate, the Certificate Private Key field with Browse and Save, and the App Store Connect section (highlighted) with Key ID, Issuer ID, the Private Key File box, Browse and Save.](/img/docs/publish/publish-ios-1.png)
+![The iOS tab of the Deployment page for a project with no Apple credentials: the Distribution Certificate card with its warning icon, Generate, the Certificate Private Key (PEM) field with Browse and Save, and the App Store Connect section (highlighted) with its warning icon, Key ID, Issuer ID, the Private Key File box, Browse and Save.](/img/docs/publish/publish-ios-1.png)
 
 To swap in a new API key later, click the pencil (**Change credentials**), enter the new details and click **Save**. The X (**Discard changes**) closes the form without saving.
 

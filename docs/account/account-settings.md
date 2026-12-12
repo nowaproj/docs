@@ -23,7 +23,7 @@ The window has two groups. In a narrow browser window, such as on a phone, it op
 | **Editor settings** | **Local setup** | Desktop app only: where Nowa finds Flutter (the free toolkit that builds and runs your app on your computer), your default projects folder and VS Code. See [Install the desktop app](../get-started/desktop-app.md). |
 | | **Git** | Your GitHub connection and Git sign-in details, used to keep your projects' history on GitHub. It needs a plan that includes GitHub. See [Connect GitHub](../code/github.md). |
 
-![The account settings window opened with Settings in the dashboard sidebar. The list on the left (highlighted) has the Account Settings group (Account Details, Billing, Usage) and the Editor Settings group (Local Setup, Git). Account Details shows First Name, Last Name, Email with the Change Email button, Password with Change Password, the red Delete Account button, and Connected Accounts with Figma and Connect. The last name and the email are blurred.](/img/docs/account/account-account-settings-1.png)
+![The account settings window. The list on the left (highlighted) has the Account settings group (Account details, Billing, Usage) and the Editor settings group (Local setup, Git). Account details shows First name, Last name, Email and the profile picture (all covered here), Signed in with Google in place of Change email, because this account signs in with Google, Plan with the Scale badge and View plans, Password with Change password, Log out, the red Delete account button, and Connected accounts with Figma and Connect.](/img/docs/account/account-account-settings-1.png)
 
 Nowa's editor has a single dark look. There's no light/dark switch and no interface-language setting. Your app's own light and dark themes are separate: see [Create and edit themes](../design/themes.md).
 
@@ -60,9 +60,6 @@ Already designed something in Figma? Under **Connected accounts**, the **Figma**
 1. Click **Connect**. A **Waiting for Authorization...** dialog appears while you approve Nowa in your browser.
 2. When it finishes, the row shows your Figma name and email, and the button reads **Disconnect**.
 
-:::note
-Connecting Figma doesn't work right now: no browser window opens, and the dialog closes with an error message. See [Known issues](../troubleshooting/known-issues.md#figma-connect).
-:::
 
 To disconnect, click **Disconnect**, then **Yes** under "Are you sure?". Nowa warns "You will need to reconnect to Figma if you want to use Figma features again." Using Figma from the chat is covered in [Connect Figma and Supabase to Nowa AI](../ai/connectors.md).
 

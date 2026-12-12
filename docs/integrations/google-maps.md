@@ -31,7 +31,7 @@ Click **Save**. A restricted key only works on its platform, so you end up with 
 ## Turn on Google Maps
 
 1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **Google Maps**.
-2. Turn on **Enabled**. Nowa sets up what the map needs in your app. Your app then needs iOS 14 or later on iPhone and iPad.
+2. Turn on **Enabled**. Nowa sets up what the map needs in your app. Your app then needs iOS 15 or later on iPhone and iPad.
 3. Under **Configuration**, paste your **Android API Key**, **iOS API Key** and **Web API Key** for the platforms you ship. Keys look like `AIza...`. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark confirms the save.
 
 Nowa puts each key where its platform needs it, so you don't have to touch any project files.

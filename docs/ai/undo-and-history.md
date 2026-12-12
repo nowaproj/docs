@@ -57,7 +57,7 @@ If the conversation fills up completely, the chat shows **Session Limit Reached*
 
 ## Reopen a past chat
 
-When you open a project, Nowa reopens its latest chat, so you can carry on where you left off. To go further back:
+When you open a project, Nowa starts a new chat, and your earlier ones wait in **Chat history**. To carry on with one:
 
 1. Click the **Chat history** icon (the clock) in the panel header. The project's chats slide in over the conversation.
 2. Click a session. Nowa loads it, and the chat shows "Please wait a minute while we load this conversation..." meanwhile.

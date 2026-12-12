@@ -39,6 +39,8 @@ Your collections and queries live in the **Firestore** tab of the **Data** panel
 3. Type a name, such as `orders` or `pendingOrders`, and click **Add** (for a collection) or **Create** (for a query).
 4. Click a collection or a query in the list to open it in its editor, described below.
 
+{/* CAPTURE: id=integrations-firebase-firestore-3 what=the Data panel on the Firestore tab (Data icon in the sidebar highlighted) with the search field, a collection under Collections and a query under Queries, and the + (Add) menu open with New collection and New query needs=Firebase project */}
+
 To put a collection inside another one, such as each order's `items`, hover the parent and click its **+** (**Add sub-collection**). To delete a collection or query, right-click it and choose **Remove**. If the tab says "Firebase isn't connected", click **Open Firebase settings** and [connect Firebase](connect.md) first. If it says "Couldn't load Firestore", click the same button, then **Refresh/Update apps and config files**.
 
 ## Define your collections
@@ -50,6 +52,8 @@ Click a collection in the **Firestore** tab to open the **Collections** editor. 
 1. Click **+ Field**. A new field named `var1` appears as text (**String**), with its name selected. Type the field's name.
 2. Click the field's type to pick another one, such as whole number (**int**), decimal number (**double**) or yes/no (**bool**).
 3. Click a field to edit it on the right. The panel, headed **Edit** and the field's name, has **Name**, **Type**, **Default Value**, **Is Final**, **Is Static** and **Remove**.
+
+{/* CAPTURE: id=integrations-firebase-firestore-2 what=the Collections editor for a collection such as orders with three or four fields of different types, one field selected with its Edit panel on the right (Name, Type, Default Value, Is Final, Is Static, Remove), and the Firestore tab of the Data panel on the left needs=Firebase project */}
 
 Double-click a field name to rename it later. The name you give a collection is its name in Firestore, so it must match your database, and field names must match the fields in your documents the same way. Collection names must be unique.
 
@@ -91,7 +95,7 @@ The **Test** section sits below the builder in the **Queries** editor. It runs y
 
 Your Firestore security rules apply to the test, the same way they do in your app. With rules that don't allow the read, such as the locked rules of a database created in production mode, the preview shows "No Data was found." with an **Error:** line such as `[cloud_firestore/permission-denied] Missing or insufficient permissions.`
 
-![The Queries editor for a query named productsByPrice: the builder rows FirebaseFirestore.instance, collection('products'), where price >= minPrice, orderBy price descending and snapshots, with the green check mark at the lower right (rows and check mark highlighted); below it the Test section with the Min Price parameter set to 20.5, the Restart button and a Preview that lists two documents as JSON, Running Shoes at 120 and Wireless Headphones at 79.99 (highlighted); and on the right the Params list with minPrice (highlighted).](/img/docs/integrations/integrations-firebase-firestore-1.png)
+{/* CAPTURE: id=integrations-firebase-firestore-1 what=the Queries editor for a query such as productsByPrice (collection products, where price >= minPrice, orderBy price descending, snapshots) with the check mark at the lower right, the Test section with Min Price set to a value with a fraction, Restart and a Preview of two documents as JSON, the Params list on the right, and the Firestore tab of the Data panel on the left needs=Firebase project with a Firestore database and a few documents */}
 
 The preview shows your documents as JSON (a plain-text list of fields and values), "Data was added successfully" after an `add`, or "No Data was found." for an empty result. If the query fails, an **Error:** line with the message appears under "No Data was found."
 

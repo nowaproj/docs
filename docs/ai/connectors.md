@@ -70,7 +70,7 @@ For example: "Bring the icons from my Figma design into the project and use its 
 
 Click the Figma icon again to open its menu: **Connected**, **Auto-approve tools (all connectors)** and **Turn off MCP**.
 
-{/* CAPTURE: id=ai-connectors-1 | state: signed-in project with a Figma account linked, Figma icon clicked in the chat field | show: the Figma menu with Connected, Auto-approve tools (all connectors) and Turn off MCP above the chat field | crop: chat field + menu */}
+{/* CAPTURE: id=ai-connectors-1 what=the Figma menu open above the chat field after clicking the Figma icon again: Connected, Auto-approve tools (all connectors) and Turn off MCP (crop to the chat field and the menu) needs=linked Figma account */}
 
 The Figma link belongs to your account, not to one project, so you link it once. To link or unlink Figma outside the chat, click your avatar at the bottom of the left sidebar, then **Account settings**. Under **Account details**, use **Connect** or **Disconnect** next to Figma in **Connected accounts**. See [Account settings](../account/account-settings.md).
 

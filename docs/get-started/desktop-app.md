@@ -105,7 +105,7 @@ If an install fails, the error shows in red under its row, and the button change
 1. Install Flutter with the official [Flutter install guide](https://docs.flutter.dev/get-started/install). Pick the version Nowa runs on: in a project, point at the version in the status bar to see it.
 2. In **Local setup**, click **Browse** next to **Flutter SDK Path** and pick the Flutter folder, the one that contains `bin/flutter` (`bin\flutter.bat` on Windows). You can also type the path, then click outside the field to save it. Don't press <kbd>Enter</kbd>: it adds a line break to the path. If Nowa says **Invalid Flutter SDK path**, that isn't the Flutter folder: pick another one.
 3. Optional: set **Default Projects Path**. New local projects start with this folder, and local clones are saved in it.
-4. Optional: set **VS code Path** if **Open in VS Code** can't find VS Code. It starts with the usual install location.
+4. Optional: set **VS Code Path** if VS Code is installed somewhere unusual and **Open in VS Code** can't find it.
 
 ## Next steps
 

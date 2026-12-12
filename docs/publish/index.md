@@ -45,7 +45,7 @@ Before you publish, work through the [publish checklist](../guides/ship-tips.md#
 2. Click **Deploy**. The menu lists **Web**, **Android Debug**, **Android Release** and **iOS**, each with its status.
 3. Click **Deploy** on the row you want. The top-bar button reads **Deploying** while anything is building, and you can keep working in the meantime.
 
-![The Deploy menu open from the Deploy button in the top bar (highlighted), next to the code icon and Run: the Web row (Not published yet) and the Android Debug row (Not deployed yet), each with a Deploy button, the Android Release and iOS rows (Not deployed yet) with Set up because the Android signing key and the Apple credentials aren't added yet, then Claim your Nowa Launch Benefits and Advanced build settings at the bottom.](/img/docs/publish/publish-index-1.png)
+![The Deploy menu open from the Deploy button in the top bar (highlighted), next to the code icon and Run: the Web row (Not published yet) and the Android Debug row (Not deployed yet), each with a Deploy button, the Android Release and iOS rows (Not deployed yet) with Set up because the Android signing key and the Apple credentials aren't added yet, then Advanced build settings at the bottom.](/img/docs/publish/publish-index-1.png)
 
 Each row keeps you posted:
 

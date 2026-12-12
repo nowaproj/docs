@@ -44,6 +44,9 @@ The test runs on your real Supabase project, so what you see here is what your u
 
 1. Click `signUp` under **Auth**. The test panel opens at the bottom of the editor.
 2. Under **Testing values**, type an **Email** and a **Password**. The **Password** field shows what you type, so use a test password.
+
+   ![The Supabase tab with signUp selected under Auth (highlighted), which still reads Not signed in, and the Testing signUp panel open at the bottom of the editor: Run test to see result on the left, and on the right Testing values with an Email ending in @example.com and the Password demo1234 typed in, above the Run button (highlighted).](/img/docs/integrations/integrations-supabase-auth-1.png)
+
 3. Click **Run**. Supabase creates the user, and you'll find it in the Supabase dashboard under **Authentication** → **Users**. If your project doesn't ask new users to confirm their email, you're signed in right away and the group reads **Testing as** and the email. If something goes wrong, the result area shows **Error:** and the message from Supabase.
 4. To test `signIn`, run `signOut` first. Then click `signIn` and repeat steps 2 and 3 with the same **Email** and **Password**. The group now reads **Testing as** and your email.
 5. Test your other functions. They run as this user, the way they will in your app.

@@ -2,7 +2,7 @@
 title: Use Nowa with VS Code (Hybrid approach)
 description: Open the same local Flutter project in Nowa and VS Code at once, design visually in one and write code in the other, and see every save in both.
 sidebar_label: VS Code
-keywords: [Hybrid approach, hybrid, VS Code, Visual Studio Code, IDE, Android Studio, IntelliJ, Open in VS Code, VS code Path, View in folder, custom code, local project, code command, hot reload, sync]
+keywords: [Hybrid approach, hybrid, VS Code, Visual Studio Code, IDE, Android Studio, IntelliJ, Open in VS Code, VS Code Path, VS code Path, Set up VS Code, View in folder, custom code, local project, code command, hot reload, sync]
 ---
 
 A local project is an ordinary Flutter folder, so you can open it in Nowa and in VS Code at the same time. Design screens and wire up logic visually in Nowa, write your own widgets and functions in VS Code, and watch every save show up in the other. You never copy files between the two, and you can switch between visual building and coding at any stage of your app. Earlier docs and release notes call this the **Hybrid approach**.
@@ -12,7 +12,7 @@ A local project is an ordinary Flutter folder, so you can open it in Nowa and in
 ## Before you start
 
 - A [local project](local-projects.md) open in the [desktop app](../get-started/desktop-app.md).
-- VS Code installed, with its `code` command available. That's the command that opens VS Code from a terminal, and Nowa uses it too.
+- VS Code installed. Nowa finds it in the usual install places by itself.
 - A cloud project instead? Link a local copy with [Project Sync](local-projects.md#link-a-cloud-copy-with-project-sync). Cloud projects get [Code download](../publish/download-code.md) where local projects get **Open in VS Code**.
 
 ## Open the project in VS Code
@@ -29,19 +29,19 @@ Two more shortcuts:
 - In code mode, right-click a file or folder in **Files** and choose **View in folder** to show its folder in your file manager.
 - Outside code mode, on a plain text file tab, click **Open in VS Code** in the details panel.
 
-If Nowa can't start VS Code, it opens the file in its own editor tab instead. Check the path in the next section.
+If Nowa can't find VS Code, **Set up VS Code** says so and offers **Download VS Code**, **Set its folder in Local Setup** for a copy installed somewhere else, and **Open in Nowa instead**, which opens the file in Nowa's own editor tab.
 
 Prefer another editor? The folder is a normal Flutter project, so Android Studio, IntelliJ or any other editor can open it too. Everything on this page about syncing works the same way; **Open in VS Code** is only the shortcut Nowa builds in for VS Code.
 
 ## Set the VS Code path
 
-Nowa starts VS Code by running the `code` command that lives in a folder you choose.
+Nowa opens VS Code with its `code` command (the one that opens VS Code from a terminal). It looks in the folder set here first, then where VS Code usually installs it, on a Mac inside the VS Code app itself. Set the folder only if VS Code lives somewhere else.
 
 1. Open settings: click **Settings** in the dashboard sidebar, or in a project open the account menu (your avatar at the bottom of the left sidebar) and click **Account settings**.
 2. Under **Editor settings**, click **Local setup**.
-3. In **VS code Path**, enter the folder that contains the `code` command, or click **Browse**.
+3. In **VS Code Path**, enter the folder that contains the `code` command, or click **Browse**.
 
-The default is `/usr/local/bin` on macOS, `/usr/bin` on Linux and `C:\Program Files\Microsoft VS Code\bin` on Windows. If your computer has no `code` command, [install it from VS Code](https://code.visualstudio.com/docs/editor/command-line) first.
+The default is `/usr/local/bin` on macOS, `/usr/bin` on Linux and `C:\Program Files\Microsoft VS Code\bin` on Windows. See [VS Code's command line guide](https://code.visualstudio.com/docs/editor/command-line) for where the `code` command lives.
 
 ## What syncs and when
 

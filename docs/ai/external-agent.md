@@ -1,73 +1,69 @@
 ---
 title: Connect your own AI agent
-description: Let Claude Code, Claude Desktop or Cursor open your Nowa projects, see your board and build with Nowa's own tools while the board updates live.
+description: Let Claude, ChatGPT, Cursor, VS Code or another AI agent open your Nowa projects, see your board and build with Nowa's own tools while the board updates live.
 sidebar_label: Connect your own agent
-keywords: [external agent, connect external agent, MCP server, Claude Code, Claude Desktop, Cursor, bring your own agent, coding agent, MCP, mcp.json, add_image_assets, monorepo]
+keywords: [external agent, connect external agent, Connect your AI agent, Nowa MCP, Local MCP, MCP server, Claude Code, Claude, Claude Desktop, ChatGPT, Codex, Cursor, VS Code, Copilot, Gemini CLI, Windsurf, Zed, bring your own agent, coding agent, MCP, mcp.json, add_image_assets, monorepo]
 ---
 
-Already work with a coding agent? Connect Claude Code, Claude Desktop or Cursor to the Nowa desktop app, and it can open your projects, see your board and build with Nowa's own tools. Your board updates while it works, so you can watch every change land and keep editing visually as you go.
-
-<Badge type="desktop" />
+Already work with an AI agent? Connect Claude, ChatGPT, Cursor, VS Code or another agent to Nowa, and it can open your projects, see your board and build with Nowa's own tools. Your board updates while it works, so you can watch every change land and keep editing visually as you go.
 
 ## Before you start
 
-- Use the Nowa [desktop app](../get-started/desktop-app.md), signed in with an account that has access to external agents. It's open to a few accounts for now: to get access, email `team@nowa.dev` and the Nowa team will set you up.
-- Use Claude Code, Claude Desktop, Cursor or another coding agent that can add an MCP server by URL. An MCP server is the standard connection point that lets an AI agent use another app's tools, and the Nowa desktop app runs one for you.
-- For Claude Code, you'll run one command in a terminal, the command-line app on your computer (such as Terminal on macOS).
+- Sign in to Nowa, in the web app or the [desktop app](../get-started/desktop-app.md), with an account that can connect agents. It's open to a few accounts for now: to get access, email `team@nowa.dev` and the Nowa team will set you up.
+- Use an agent that can add an MCP server by URL: Claude Code or the Claude app, Codex or ChatGPT, Cursor, VS Code with Copilot, or another one such as Gemini CLI, Windsurf or Zed. An MCP server is the standard connection point that lets an AI agent use another app's tools, and Nowa runs one for you.
 
-Until your account has access, the **⋮** menu at the top of the **Assistant** panel doesn't show **Connect External Agent**. In the web app, the entry explains how to connect through the desktop app. Nowa rechecks your access while it runs, so access starts and stops without a restart.
+Nowa has two servers for your agent. When your account has both, tabs at the top of the dialog switch between them:
+
+- **Nowa MCP** works with all of these agents, wherever they run. Your agent signs in with your Nowa account and works on the project open in your Nowa window, in the web app or the desktop app.
+- **Local MCP** runs inside the desktop app, for coding agents on the same computer, such as Claude Code, Codex and Cursor. Its URL holds a secret key instead of a sign-in, and stays the same, so you set up your agent once.
 
 ## Connect your agent
 
-1. In the desktop app, open a project.
-2. Click **⋮** at the top of the **Assistant** panel, then **Connect External Agent**.
-3. Copy what your agent needs. The copy button next to each field confirms with a message such as "Claude Code copied".
-   - **Claude Code**: copy the **Claude Code** command. In a terminal, go to the folder you start Claude Code from, paste the command and press <kbd>Enter</kbd>. Claude Code confirms with a line that starts with "Added".
-   - **Other agents**: copy the **MCP Server URL**, paste it into your agent, and ask it to add Nowa as an MCP server. For Cursor, see [Add Nowa to Cursor](#add-nowa-to-cursor).
-4. Click **Done**. Keep Nowa open while your agent works, because the connection lives in the desktop app.
+1. Open a project. Nowa starts a new chat in the **Assistant** panel; if you're already chatting, click **+** (**New chat**).
+2. Click **Connect your AI agent** above the message field. The dialog shows the server's URL at the top, with a copy button.
+3. On the left, pick who makes your agent: **Claude**, **ChatGPT**, **Cursor**, **VS Code** or **Other**, and follow its steps on the right. The table below sums them up.
+4. Keep Nowa open while your agent works. The bottom of the dialog reads "Agents work on the project open in this window" once your window is connected, or says why it can't connect.
 5. In your agent, ask it to list and open a Nowa project, then tell it what to build. For example: "List my Nowa projects and open Recipe Box. Then add a Favorites screen that shows saved recipes."
 
-![The Connect External Agent dialog in the desktop app: the MCP Server URL field with its token blurred and the Claude Code field, each with a copy button (both highlighted), the help text about running the command or pasting the URL into another coding agent, and the highlighted Done button.](/img/docs/ai/ai-external-agent-1.png)
+![The Connect your AI agent dialog in the web app: the Nowa MCP server URL (https://mcp.nowa.dev/mcp) with its copy button and "Agents sign in with your Nowa account. No API keys." Below, the agent list on the left (Claude, ChatGPT, Cursor, VS Code, Other; highlighted), with Claude picked, and on the right the Claude Code command with its copy button and the Claude app steps with Open Claude. At the bottom, "Agents work on the project open in this window" and, on a plan without a limit, Unlimited calls.](/img/docs/ai/ai-external-agent-1.png)
 
-The Claude Code command has this form. It adds a server named `nowa` that Claude Code reaches at your URL:
+| Your app | What to do |
+|---|---|
+| Claude Code | Run the command in a terminal (such as Terminal on macOS) to add Nowa for every folder. Then run `/mcp` in Claude Code, pick **nowa** and sign in. |
+| Claude app (desktop and web) | Click **Open Claude** to go to **Settings › Connectors**, choose **Add custom connector**, name it Nowa and paste the URL. Click **Connect** and sign in. |
+| Codex | Run the command in a terminal and sign in. |
+| ChatGPT (web and desktop) | Click **Open ChatGPT** to go to **Plugins** and choose **Add custom MCP server**. Name it Nowa, paste the URL and pick **OAuth**. Create it, sign in, then type **@Nowa** in a chat. |
+| Cursor | Click **Add to Cursor** and confirm. Then click **Connect** beside Nowa in Cursor's **Settings › Tools & MCP** and sign in. |
+| VS Code (Copilot agent mode) | Click **Install in VS Code**, confirm, and sign in when VS Code asks. |
+| Other (any MCP client) | Add a remote MCP server over **HTTP** with the URL, and sign in when it asks. |
 
-```bash
-claude mcp add --transport http nowa "<MCP Server URL>"
-```
+With **Local MCP**, only the coding agents have steps, and there's no sign-in: the key in the URL lets your agent in.
 
-By default, Claude Code makes a server available only in the folder where you ran the command. To use Nowa from any folder, add `--scope user`:
-
-```bash
-claude mcp add --transport http nowa --scope user "<MCP Server URL>"
-```
+If **Add to Cursor** or **Install in VS Code** doesn't open the app ("The link didn't open"), install the app, or add the URL in its MCP settings, as in [Add Nowa to Cursor](#add-nowa-to-cursor).
 
 Your agent may ask your permission before it uses a Nowa tool, as it does for any MCP server. Approve it to let your agent work.
 
-The URL stays the same on this computer, so you only set up your agent once.
-
-The dialog also shows how many calls your plan has left, such as "25 of 30 calls left today": click it to open **Usage**. When they run out, Nowa refuses your agent's calls until the period resets.
+The bottom of the dialog also shows how many calls your plan has left, such as "25 of 30 calls left today": click it to open **Usage**. When they run out, Nowa refuses your agent's calls until the period resets.
 
 :::warning
-The URL contains a secret token and gives access to your projects. Keep it out of shared configs.
+The **Local MCP** URL holds a secret key to your projects. Keep it out of shared configs.
 :::
-
-Nowa listens only on your own computer, so your agent has to run on the same machine. The connection works only while the desktop app is open.
 
 ### Add Nowa to Cursor
 
-Cursor reads MCP servers from a settings file: `~/.cursor/mcp.json` in your home folder for every project, or `.cursor/mcp.json` inside one project. Add Nowa under `mcpServers`, with your **MCP Server URL**:
+If the one-click link doesn't work, add Nowa by hand. Cursor reads MCP servers from a settings file: `~/.cursor/mcp.json` in your home folder for every project, or `.cursor/mcp.json` inside one project. Add Nowa under `mcpServers`, with the URL from the dialog:
 
 ```json
 {
   "mcpServers": {
     "nowa": {
-      "url": "<MCP Server URL>"
+      "url": "<URL>"
     }
   }
 }
 ```
 
-If the file already lists other servers, add the `nowa` entry next to them. Prefer the file in your home folder when the project folder is shared, for example through Git, because the URL contains your secret token. Cursor asks for your approval before it uses an MCP tool, unless you change that in Cursor. See [Cursor's MCP docs](https://cursor.com/docs/mcp).
+If the file already lists other servers, add the `nowa` entry next to them. With **Nowa MCP**, then click **Connect** beside Nowa in **Settings › Tools & MCP** and sign in. A **Local MCP** URL holds your secret key, so prefer the file in your home folder when the project folder is shared, for example through Git. See [Cursor's MCP docs](https://cursor.com/docs/mcp).
 
 ## What your agent can do
 
@@ -101,7 +97,7 @@ Some parts of Nowa AI's chat aren't available to a connected agent: tasks, clari
 
 ## If the dialog says the server isn't running
 
-The full message is "The server is not running. Port 4680 may be in use; free it and restart Nowa." A port is a numbered connection point on your computer, and Nowa needs port 4680 for your agent. To fix it, close the program that uses port 4680, then restart Nowa.
+With **Local MCP**, the full message is "The server is not running. Port 4680 may be in use; free it and restart Nowa." A port is a numbered connection point on your computer, and Nowa needs port 4680 for your agent. To fix it, close the program that uses port 4680, then restart Nowa.
 
 ## Next steps
 

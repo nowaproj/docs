@@ -35,7 +35,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Details panel | The panel on the right of the board that shows the selected item's properties. See [Change widget properties](../design/properties.md). |
 | Embedded preview | Where **Run** shows your real, compiled app, right inside Nowa. See [Run your app](../test/run.md). |
 | Event | A property like **On Pressed** or **On Tap** that starts your logic when something happens. See [Respond to taps and other events](../logic/events.md). |
-| External agent | Claude Code, Claude Desktop or Cursor connected to build in Nowa, from **Connect External Agent** in the **⋮** menu of the **Assistant** panel. Desktop app, open to a few accounts for now (email `team@nowa.dev`). See [Connect your own AI agent](../ai/external-agent.md). |
+| External agent | Claude, ChatGPT, Cursor or another AI agent connected to build in Nowa through **Nowa MCP** or the desktop app's **Local MCP**, from **Connect your AI agent** above the field of a new chat. Open to a few accounts for now (email `team@nowa.dev`). See [Connect your own AI agent](../ai/external-agent.md). |
 | Files panel | The sidebar panel labeled **Files**, shown in code mode. It lists the whole project tree. In the designer, the Library takes its place. See [Manage project files](../code/files.md). |
 | Global state | App-wide data and functions that every screen can use, such as a shopping cart. See [Share data across your app](../logic/global-state.md). |
 | Instance | One use of a component. Every instance follows the component's design, and params give each one its own content, such as a different recipe on each card. See [Build reusable components](../design/components.md). |
@@ -127,7 +127,7 @@ Labels in **bold** are exactly what the app shows. To find a word fast, use your
 | Entitlement and offering | RevenueCat words. An entitlement is what a purchase unlocks, such as `premium` access. An offering is the set of products your paywall shows. See [In-app purchases with RevenueCat](../integrations/revenuecat.md). |
 | Firebase | Google's backend service, which Nowa uses for sign-in, the Cloud Firestore database and push notifications. Connect it from **Project settings** → **Integrations** → **Firebase**. See [Connect Firebase](../integrations/firebase/connect.md). |
 | In-app purchase and subscription | An in-app purchase is something people buy inside your app. A subscription charges again on a schedule, such as every month, until it's cancelled. See [Connect data and services](../integrations/index.md#stripe-or-revenuecat). |
-| MCP | Model Context Protocol, an open standard for connecting AI tools to other apps and services. Nowa's connectors and **Connect External Agent** use it. See [Connect Figma and Supabase to Nowa AI](../ai/connectors.md). |
+| MCP | Model Context Protocol, an open standard for connecting AI tools to other apps and services. Nowa's connectors and **Nowa MCP**, which your own agent connects to, use it. See [Connect Figma and Supabase to Nowa AI](../ai/connectors.md). |
 | Migration | A saved change to your database's structure, such as a new table, kept in order so the same changes can be applied again elsewhere. See [Manage your Supabase backend](../integrations/supabase/backend.md). |
 | OAuth and client ID | OAuth is the standard behind buttons like "Sign in with Google": people use an account they already have, without giving your app their password. A client ID tells that sign-in service which app is asking. See [Google Sign-In](../integrations/google-sign-in.md). |
 | Package, pub.dev and dependency | A package is a ready-made add-on for Flutter apps, such as charts or maps, and pub.dev is the public site that hosts them. A dependency is a package your app relies on: when a widget needs one, Nowa offers **Add Missing Dependencies**. See [Add packages](../code/packages.md). |
@@ -182,6 +182,7 @@ If you followed older tutorials, these names changed:
 | Think Mode | Thinking levels (**Instant**, **Thinking**, **Deep Thinking**) |
 | New Session | **New chat** (the **+** at the top of the **Assistant** panel). The mobile app still says **New Session**. |
 | Chat History in the ⋮ menu | The **Chat history** icon (the clock) at the top of the **Assistant** panel |
+| **Connect External Agent** in the ⋮ menu | **Connect your AI agent**, above the field of a new chat |
 | Replay checkpoint | **Reapply Checkpoint** |
 | Instant preview, Play mode, Instant Play on the board | **Play**. **Instant play** is the **Run on** target that plays your whole app |
 | Instant Preview Share | **Share preview**, a link and QR code |

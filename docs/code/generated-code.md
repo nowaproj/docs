@@ -2,7 +2,7 @@
 title: What Nowa adds to your code
 description: The files, classes, functions, packages and platform settings Nowa adds to your Flutter project for each feature, for when you read or edit the code yourself.
 sidebar_label: What Nowa adds
-keywords: [generated code, files, classes, services, lib folder, main.dart, packages, pubspec, platform files, Info.plist, AndroidManifest, integrations code, hybrid approach, .nowa, settings.json, router.dart, GoRouter, AppConstants, SupabaseService, FirebaseService, FirestoreService, NotificationService, StripePaymentService, RevenuecatService, codemagic.yaml, Podfile, MainActivity, material_ui, cupertino_ui, nowa_runtime, Flutter 3.50.1, ARB, l10n.yaml, AppLocalizations, NowaWebView, VideoPlayerView]
+keywords: [generated code, files, classes, services, lib folder, main.dart, packages, pubspec, platform files, Info.plist, AppDelegate.swift, build.gradle, gradle.properties, R8, AndroidManifest, integrations code, hybrid approach, .nowa, settings.json, router.dart, GoRouter, AppConstants, SupabaseService, FirebaseService, FirestoreService, NotificationService, StripePaymentService, RevenuecatService, codemagic.yaml, Podfile, MainActivity, material_ui, cupertino_ui, nowa_runtime, Flutter 3.50.1, ARB, l10n.yaml, AppLocalizations, NowaWebView, VideoPlayerView]
 ---
 
 Everything you build in Nowa ends up as ordinary Flutter code in your project, and this page shows you where it lives. Look up a feature to see the files, classes, packages and platform settings Nowa added when you turned it on, and what goes away when you turn it off. You never need any of this to build your app with Nowa AI and the board: it's here for the moments you open the code yourself, in [code mode](code-mode.md) or [VS Code](vs-code.md).
@@ -63,24 +63,30 @@ Nowa edits `pubspec.yaml` in place, so the comments, quoting and layout of every
 
 ### Platform files {#platform-files-nowa-rebuilds}
 
-For the **App Name**, the **Bundle Identifier**, permissions and a package's background modes, Nowa edits only its own lines and keeps the rest of each file: `android:label`, `CFBundleDisplayName` and `CFBundleName`, one `uses-permission` line or `Info.plist` key, `namespace` and `applicationId` in `android/app/build.gradle.kts`, and the entries it adds to `UIBackgroundModes`.
+For the **App Name**, the **Bundle Identifier**, permissions and most integration settings, Nowa edits only its own lines and keeps the rest of each file:
+
+| File | What Nowa adds, changes or removes |
+|---|---|
+| `ios/Runner/Info.plist` | `CFBundleDisplayName` and `CFBundleName`, one key per iOS permission, and its integrations' keys: `GADApplicationIdentifier` and `SKAdNetworkItems` (the AdMob **iOS App ID**), `GIDClientID` (the Google Sign-In **iOS Client ID**), `FlutterDeepLinkingEnabled` (Deep Links) and `CFBundleURLTypes` (URL schemes). A list of strings, such as `UIBackgroundModes`, gets Nowa's entries added to yours. |
+| `ios/Runner/AppDelegate.swift` | `import GoogleMaps` and the `GMSServices.provideAPIKey("...")` line for the Google Maps **iOS API Key**. How your app starts and registers its plugins stays as it is. |
+| `android/app/build.gradle.kts` | `namespace` and `applicationId`, the `com.google.gms.google-services` plugin while Firebase is connected, and the core library desugaring lines a package such as push notifications needs. |
+| `android/settings.gradle.kts` | The `com.google.gms.google-services` plugin while Firebase is connected. |
+| `android/app/src/main/AndroidManifest.xml` | `android:label` and one `uses-permission` line per Android permission. |
+
+Turning an integration off takes its lines out again, except background modes, which stay in `UIBackgroundModes`. A Gradle line your app already has, in its own spelling, isn't added twice, and an app with Groovy files (`build.gradle`, `settings.gradle`) gets the lines there. If one of these files is missing, Nowa writes Flutter 3.50.1's own version of it first.
 
 For the settings below, Nowa writes the whole file again, from its own template plus your settings:
 
 | File | Written whole when you change |
 |---|---|
 | `android/app/src/main/AndroidManifest.xml` | The AdMob **Android App ID**, the Google Maps **Android API Key**, or the Deep Links **URL Scheme** or **Host** |
-| `android/app/build.gradle.kts` | The Firebase connection, or a package that needs core library desugaring, such as push notifications |
-| `android/settings.gradle.kts` | The Firebase connection |
-| `ios/Runner/Info.plist` | The AdMob **iOS App ID**, the Google Sign-In **iOS Client ID**, the Firebase **Google** or **Phone** sign-in provider, or the Deep Links **URL Scheme** |
-| `ios/Podfile` | An integration that needs a newer iOS version: `platform :ios, '...'` is set to the highest one |
-| `ios/Runner/AppDelegate.swift` | The Google Maps **iOS API Key** |
+| `ios/Podfile` | An integration that needs a newer iOS version: `platform :ios, '...'` is set to the highest one, never below `15.0`, Flutter's own minimum |
 | `web/index.html` | The Google Maps **Web API Key**. The **App Name** changes only its `<title>` line. |
 
-Turning one of those integrations off writes its files again too. And when you open a project whose `web/index.html` still uses Flutter's older web loader (it doesn't load `flutter_bootstrap.js`), Nowa replaces that file with its own template.
+Turning one of those integrations off writes its file again too. And when you open a project whose `web/index.html` still uses Flutter's older web loader (it doesn't load `flutter_bootstrap.js`), Nowa replaces that file with its own template.
 
 :::warning
-A file Nowa writes whole keeps only what Nowa's template and your settings put in it. Anything else, added by hand, by Nowa AI or already in an imported project, is gone the next time one of those settings changes. Permissions are the exception: the first time Nowa opens a project, it records the Android permissions in the manifest, and the iOS ones on its own list, and keeps writing those. Commit your project with [Git](git.md) before you change an integration's settings, so you can compare and put back what you need.
+A file Nowa writes whole keeps only what Nowa's template and your settings put in it. Anything else, added by hand, by Nowa AI or already in an imported project, is gone the next time one of those settings changes. Permissions are the exception: the first time Nowa opens a project, it records the Android permissions in the manifest and keeps writing those. In `Info.plist`, Nowa owns `CFBundleURLTypes`, so a URL scheme you add there by hand is lost the next time an integration updates the file. Commit your project with [Git](git.md) before you change an integration's settings, so you can compare and put back what you need.
 :::
 
 A few more changes happen outside those files:
@@ -89,7 +95,7 @@ A few more changes happen outside those files:
 - **App Name** also updates the app name in the macOS, Linux and Windows runner files.
 - **Permissions** are stored under `permissions` in `.nowa/settings.json`. See [Set permissions](../account/project-settings.md#set-permissions).
 - Integrations edit a few more files, such as `MainActivity.kt` and `ios/Runner/Runner.entitlements`. Their sections below list them.
-- **Android files for Flutter 3.50.1.** Flutter 3.50.1 needs Gradle 9.3.1, the Android Gradle Plugin 9.1.1 and Kotlin 2.4.10 or later. When yours are older, Nowa asks before an Android cloud build or device run (**Your Android files need updating**), and **Update** raises them to 9.5.0, 9.3.1 and 2.4.20 in `android/gradle/wrapper/gradle-wrapper.properties`, `android/settings.gradle.kts` and `android/build.gradle.kts` (or `.gradle`), keeping every other line. With Git, it commits that alone as "Update Android files for Flutter 3.50.1", unless something is staged or those files had other changes. Files that predate Flutter's Gradle plugin loader are replaced with Nowa's templates, the manifest included, so hand changes to them are lost. Opening a project never changes these files.
+- **Android files for Flutter 3.50.1.** Flutter 3.50.1 needs Gradle 9.3.1, the Android Gradle Plugin 9.1.1 and Kotlin 2.4.10 or later. When yours are older, Nowa asks before an Android cloud build or device run (**Your Android files need updating**), and **Update** raises them to 9.5.0, 9.3.1 and 2.4.20 in `android/gradle/wrapper/gradle-wrapper.properties`, `android/settings.gradle.kts` and `android/build.gradle.kts` (or `.gradle`), keeping every other line. With Git, it commits that alone as "Update Android files for Flutter 3.50.1", unless something is staged or those files had other changes. Files that predate Flutter's Gradle plugin loader are replaced with Nowa's templates, the manifest included, so hand changes to them are lost. Opening a project never changes these files. Before each Android build or run, Nowa also adds `android.r8.strictFullModeForKeepRules=false` to `android/gradle.properties` when the file doesn't set it, so release apps whose libraries rely on the keep rules from before the Android Gradle Plugin 9, such as WorkManager, still launch; with Git, it commits that alone, on the same terms, as "Keep R8 keep rules as before AGP 9".
 - Nowa AI and a [connected external agent](../ai/external-agent.md) can edit any project file, `Info.plist` and the Android manifest included, for things like a background mode or a service. Permissions go through their `set_permissions` tool, and Nowa refuses their edits to `.nowa/`. In a UI package (one with no `lib/main.dart` of its own, in a monorepo or with a `design/` folder), their previews, mock data and prototypes go in `design/<feature>.dart`, and Nowa refuses an edit that would make `lib/` export them.
 
 ### The `.nowa` folder
@@ -171,7 +177,7 @@ To add and use files, see [Images, videos and other files](../design/assets.md).
 
 To make your app speak several languages, see [Languages and right-to-left text](../design/localization.md).
 
-- **The setup.** Your app translates the way Flutter recommends, with ARB files. When Nowa AI sets up your languages, it adds `flutter_localizations`, `intl` and `generate: true` to `pubspec.yaml`, an `l10n.yaml` that reads the ARB files from `lib/l10n/` (one per language, such as `app_en.arb` and `app_ar.arb`, with your app's first language as the template that declares every message), and `AppLocalizations`' delegates and locales on your `MaterialApp`. Widgets read a message as `AppLocalizations.of(context).greeting`.
+- **The setup.** Your app translates the way Flutter recommends, with ARB files. When Nowa AI sets up your languages, it adds `flutter_localizations`, `intl` and `generate: true` to `pubspec.yaml`, an `l10n.yaml` that reads the ARB files from `lib/l10n/` (one per language, such as `app_en.arb` and `app_ar.arb`, with your app's first language as the template that declares every message), and the delegates and locales on your `MaterialApp`. On `material_ui` the delegates are `[AppLocalizations.delegate, ...GlobalMaterialLocalizations.delegates]`, not `AppLocalizations.localizationsDelegates`: each Flutter build writes `app_localizations.dart` again from Flutter's own template, whose Material delegates `material_ui` widgets can't read. A project Nowa wired the older way gets the list when it opens. Widgets read a message as `AppLocalizations.of(context).greeting`.
 - **Generated code.** Whenever an ARB file changes, from the board, Nowa AI, the code editor or Git, Nowa writes `lib/l10n/app_localizations.dart` and one file per language right away, as `flutter gen-l10n` would, without running Flutter, so it works in cloud projects too. On `material_ui`, they bring Material's, Cupertino's and the widgets' translations through `GlobalMaterialLocalizations.delegates`. Change the ARB files, not these: Nowa AI's edits to them are refused.
 - **From Details.** Adding a language under **All boards** → **Language** writes `app_<language>.arb` next to the template with only its `@@locale`, and removing one deletes that file and its generated file, with no undo. **Translate** adds the text to the template under a key made from its words, such as `welcomeBack` for "Welcome back!", and writes `AppLocalizations.of(context).welcomeBack` in its place; undo takes the message out of every ARB file. Emptying a translation removes its key, so the template's text shows. The language the boards show is saved as `preview_locale`, never in your app's code.
 - **A broken ARB file** shows in **Problems**, under **Languages**: `The translations could not be generated, so the app still shows the last ones that were: <error>`.
@@ -351,7 +357,7 @@ Nowa puts the sign-in functions in `FirebaseService`, in `lib/firebase/firebase.
 | **Google** | `signInWithGoogle()`, which opens a popup on the web (`signInWithPopup`) and uses the `google_sign_in` package everywhere else | `google_sign_in` |
 | **Phone** | `verifyPhoneNumber(phoneNumber)`, `signInWithPhoneNumber(verificationId, smsCode)` | |
 
-- **iOS URL schemes.** **Google** adds a `CFBundleURLTypes` entry to `Info.plist` with your reversed client ID. **Phone** needs its own scheme, `app-` plus your iOS app ID with dashes, but it's only added while **Google** is on too: both come from the `google_sign_in` package's settings, and **Phone** doesn't add that package. A scheme you add by hand is lost when Nowa next writes `Info.plist` whole. See [Functions Nowa adds](../integrations/firebase/auth.md#functions-nowa-adds).
+- **iOS URL schemes.** **Google** adds a `CFBundleURLTypes` entry to `Info.plist` with your reversed client ID. **Phone** needs its own scheme, `app-` plus your iOS app ID with dashes, but it's only added while **Google** is on too: both come from the `google_sign_in` package's settings, and **Phone** doesn't add that package. Nowa owns `CFBundleURLTypes`, so a scheme you add there by hand is lost the next time an integration updates `Info.plist`. See [Functions Nowa adds](../integrations/firebase/auth.md#functions-nowa-adds).
 - **`deleteAccount()`** deletes the signed-in user's account and returns `true`, or `false` when nobody is signed in or Firebase wants a recent sign-in (`requires-recent-login`): sign the person in again, then call it again. A project whose **Authentication** was on before Nowa had this function gets it when you turn **Authentication** off and on.
 - **Turning Authentication off** removes every function in the table, switches the providers off and removes `firebase_auth`, and `google_sign_in` if **Google** was on.
 
@@ -375,11 +381,11 @@ Nowa puts the sign-in functions in `FirebaseService`, in `lib/firebase/firebase.
 - `initialize()` asks for permission to show notifications, shows messages that arrive while the app is open as local notifications (Android channel `high_importance_channel`), keeps the device's token in `fcmToken` and subscribes to the topic `all`, which Nowa's test notifications go to.
 - When someone taps a notification that arrived while your app was open, `onNotificationTap` gets the message data as JSON, so set it to react. A tap that opens the app from the background, or starts it, calls `_handleBackgroundMessage`, which Nowa leaves empty for your code.
 - Nowa writes no `aps-environment` entitlement. Add the Push Notifications capability in Xcode, under **Signing & Capabilities**. In the macOS desktop app, the **Open Xcode Workspace** link under the switch opens `ios/Runner.xcworkspace` from the project's folder, so it works for [local projects](local-projects.md). See [Set up notifications for iPhone](../integrations/firebase/notifications.md#set-up-notifications-for-iphone).
-- Turning off **Push Notifications (FCM)** removes `lib/firebase/notification_service.dart`, the two packages and the start-up line. The background modes leave `Info.plist` only the next time Nowa writes it whole.
+- Turning off **Push Notifications (FCM)** removes `lib/firebase/notification_service.dart`, the two packages, the desugaring lines (unless another package needs them) and the start-up line. The background modes stay in `Info.plist`.
 
 ### Disconnect Firebase
 
-Nowa removes `FirebaseService`, the config files, `lib/firebase_options.dart`, the sign-in functions and notification code, the Firebase packages (and `google_sign_in` with its iOS settings, if the **Google** provider was on) and the start-up line, and writes the Gradle files again. **Keep Files** keeps `collections.dart` and `queries.dart` so you can reuse them with another project. Your queries show errors until you connect again.
+Nowa removes `FirebaseService`, the config files, `lib/firebase_options.dart`, the sign-in functions and notification code, the Firebase packages (and `google_sign_in` with its iOS settings, if the **Google** provider was on) and the start-up line, and takes the `google-services` plugin out of the Gradle files. **Keep Files** keeps `collections.dart` and `queries.dart` so you can reuse them with another project. Your queries show errors until you connect again.
 
 ## Stripe {#stripe}
 
@@ -445,7 +451,7 @@ To set it up, see [In-app purchases with RevenueCat](../integrations/revenuecat.
 | `RevenuecatService` | `lib/integrations/revenuecat_service.dart`, a singleton class. |
 | Start-up line | `await RevenuecatService().configureRevenuecat();` in `main()`. |
 | Your keys | `revenueCatAppleApiKey`, `revenueCatAndroidApiKey` and `revenueCatWebApiKey` in `AppConstants`. They're public keys, so shipping them inside your app is expected. |
-| iOS | `platform :ios, '14.0'` at least in `ios/Podfile`. |
+| iOS | `platform :ios, '15.0'` at least in `ios/Podfile`. |
 | Android | `MainActivity` made a `FlutterFragmentActivity`, which new Nowa projects already use. Only its base class changes. |
 
 | Method | What it does |
@@ -479,7 +485,7 @@ To set it up, see [Show ads with AdMob](../integrations/admob.md).
 
 To set it up, see [Add Google Maps](../integrations/google-maps.md).
 
-Turning on **Enabled** adds the `google_maps_flutter` package and sets `platform :ios, '14.0'` at least in `ios/Podfile`. Nowa puts each key where its platform needs it:
+Turning on **Enabled** adds the `google_maps_flutter` package and sets `platform :ios, '15.0'` at least in `ios/Podfile`. Nowa puts each key where its platform needs it:
 
 | Key | Where Nowa writes it |
 |---|---|
@@ -509,7 +515,7 @@ Turning on **Enabled** adds the `google_sign_in` package. Nowa doesn't generate 
 
 To set them up, see [Deep links](../integrations/deep-links.md).
 
-Turning on **Enabled** adds the `app_links` package. From then on, each time Nowa writes `Info.plist` or the Android manifest whole, it switches off Flutter's built-in deep link handling there: `FlutterDeepLinkingEnabled` is `false` in `Info.plist`, and the manifest's activity gets `flutter_deeplinking_enabled` set to `false`. Turning on **Enabled** doesn't write either file by itself; saving the fields below does. Your settings take effect in a built app.
+Turning on **Enabled** adds the `app_links` package. From then on, each time Nowa updates `Info.plist` or writes the Android manifest, it switches off Flutter's built-in deep link handling there: `FlutterDeepLinkingEnabled` is `false` in `Info.plist`, and the manifest's activity gets `flutter_deeplinking_enabled` set to `false`. Turning on **Enabled** doesn't write either file by itself; saving the fields below does. Your settings take effect in a built app.
 
 | Field | Opens your app from | Where Nowa writes it |
 |---|---|---|
@@ -563,7 +569,7 @@ Cloud builds run the workflows in your project's `codemagic.yaml`:
 
 ### Before you upload to the App Store
 
-- **Export compliance.** Nowa's `Info.plist` template doesn't set `ITSAppUsesNonExemptEncryption`, so App Store Connect asks the encryption questions for each build ([Apple: export compliance](https://developer.apple.com/help/app-store-connect/test-a-beta-version/provide-export-compliance-information-for-beta-builds/)). You can add the key yourself, but Nowa writes `Info.plist` whole when some integration settings change ([Platform files](#platform-files-nowa-rebuilds)), so check that it's still there before each upload.
+- **Export compliance.** Nowa's `Info.plist` template doesn't set `ITSAppUsesNonExemptEncryption`, so App Store Connect asks the encryption questions for each build ([Apple: export compliance](https://developer.apple.com/help/app-store-connect/test-a-beta-version/provide-export-compliance-information-for-beta-builds/)). You can add the key yourself, and Nowa keeps it when integration settings change ([Platform files](#platform-files-nowa-rebuilds)).
 - **App icon transparency.** The App Store rejects icons with transparency, so Nowa fills the transparent parts of your image with white in the iOS icons it makes.
 - **Version numbers.** **Build version** and **Build number** come from `version:` in `pubspec.yaml`. See [Project files](#project-files).
 

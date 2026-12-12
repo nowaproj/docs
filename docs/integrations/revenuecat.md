@@ -46,7 +46,7 @@ The real stores each need a little setup of their own before you can sell. Apple
 
 Your app picks the key for the platform it's running on, so add one for every platform you test or ship. The same keys show on the **Constants** page in a **RevenueCat** section, and a change in one place updates the other. They're public keys, made to ship inside an app, so that's expected (see [Keys and constants](./constants.md)).
 
-Once RevenueCat is on, your app needs iOS 14 or later on iPhone and iPad.
+Once RevenueCat is on, your app needs iOS 15 or later on iPhone and iPad.
 
 ## Add the paywall
 

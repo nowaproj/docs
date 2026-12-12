@@ -45,6 +45,8 @@ Why step 8 matters: reloading the page or closing Nowa soon after **Connect Apps
 
 ![The Firebase page in Settings after picking a Firebase project: under Apps, the lines Android App, iOS App and Web App will be automatically created and the Connect Apps button, all highlighted.](/img/docs/integrations/integrations-firebase-connect-1.png)
 
+{/* CAPTURE: id=integrations-firebase-connect-1 what=re-take in 3.18.0 of the image above (a 3.13.0 capture, content still right): the Firebase page after picking a project, the Apps list with Android App, iOS App and Web App will be automatically created, and Connect Apps; overwrite the file and delete this comment needs=Firebase project and a Google account that can manage it */}
+
 :::note
 Nowa AI can't connect Firebase for you. If you ask, it points you to **Project settings** → **Integrations** → **Firebase**, so that Nowa sets everything up the right way.
 :::
@@ -83,6 +85,8 @@ Once you're connected, **Project settings** → **Integrations** → **Firebase*
 | **Disconnect Project** | Removes Firebase from your Nowa project. |
 
 ![The whole connected Firebase page, top to bottom: Project ID with Refresh/Update apps and config files (highlighted), Authentication and Push Notifications (FCM) both on with the Xcode note and the Test Push Notifications box, the Providers row with Manage Providers, SHA Certificate Fingerprints with Setup, Go to your Firebase Dashboard, and Disconnect Project (highlighted).](/img/docs/integrations/integrations-firebase-connect-2.png)
+
+{/* CAPTURE: id=integrations-firebase-connect-2 what=re-take in 3.18.0 of the image above (a 3.13.0 capture, content still right): the whole connected Firebase page from Project ID and Refresh/Update apps and config files down to Disconnect Project, with Authentication and Push Notifications (FCM) on; overwrite the file and delete this comment needs=Firebase project connected to the demo project */}
 
 Nowa's visual tools cover Authentication, Cloud Firestore and push notifications. Other Firebase products, such as Storage and Realtime Database, have no visual tools in Nowa.
 

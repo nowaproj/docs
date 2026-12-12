@@ -70,6 +70,8 @@ If a package can't run from source, its icon turns red and the tooltip says why.
 
 Flutter 3.50.1 moves Material and Cupertino into their own packages, `material_ui` and `cupertino_ui`. New projects start on them. An older project keeps building as it is, and each time you open it, the **Update for Flutter 3.50.1** card at the bottom right offers the move.
 
+![The Update for Flutter 3.50.1 card at the bottom right of the editor: Flutter 3.50.1 moves Material and Cupertino into their own packages, your app keeps building as it is, and Problems lists anything that needs the update first. Below that, a note that your changes are committed first as "Before the Flutter 3.50.1 update", so Discard all in the Git panel undoes only the update, then Review local changes and the Update button (highlighted). The close button (Later) at the top right is highlighted too.](/img/docs/code/code-packages-2.png)
+
 1. Click **Update**. In a project without Git, the button reads **Set up Git & update**: Nowa sets up Git first, so the update can be undone.
 2. Nowa commits your pending changes as "Before the Flutter 3.50.1 update", adds the two packages, rewrites your imports, moves packages such as `nowa_runtime` and `go_router` to their releases for Flutter 3.50.1 and, if Android builds need it, updates your Android files.
 3. Nowa checks your project and says what's left to fix. **Problems** lists it, and **Fix with AI** hands it to Nowa AI.

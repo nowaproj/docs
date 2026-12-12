@@ -54,6 +54,8 @@ This runs your app as a web app in the phone's browser, which is great for a qui
 5. Change something in Nowa and save. The app on the device reloads with your change and keeps its place. If a change doesn't show up, such as a new theme color, click **Hot restart** to start the app again.
 6. Click **Stop** when you're done.
 
+{/* CAPTURE: id=test-devices-1 what=the Run on menu in the desktop app for a cloud project running on a phone or emulator: Instant play and Embedded preview, Devices with the running device and its Stop, Start an emulator, the Local cache row hovered with its two buttons (Clear the local cache, Re-download everything and run again), and above it the top bar's Stop, Hot reload, Hot restart and Run target needs=phone or emulator (desktop app with Flutter set up) */}
+
 If a reload fails, the **Hot restart** button turns red. Hover it to read why.
 
 Is a device missing? Close the **Run on** menu and open it again: Nowa looks for devices each time it opens. If it can't list your emulators, it says "Couldn't list emulators. Reopen this menu to try again."

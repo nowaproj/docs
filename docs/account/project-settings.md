@@ -84,7 +84,7 @@ Before an app can use the camera, the microphone or someone's location, the phon
 Under each name, a grey line shows the permission's technical name, such as `NSCameraUsageDescription` or `android.permission.CAMERA`. You don't need to do anything with it. Permissions that an imported project already had show as on.
 
 :::warning
-Turning a permission on or off changes only that permission's entry in your app's Android or iOS settings file. A change on an **Integrations** page, such as a Google Maps key, an AdMob App ID or a Deep Links setting, rebuilds the whole file from your project settings instead, so anything added to it another way, by hand in code mode, by Nowa AI or in a project you imported, can be lost.
+Turning a permission on or off changes only that permission's entry in your app's Android or iOS settings file, and most changes on an **Integrations** page change only that integration's lines. The AdMob **Android App ID**, the Google Maps **Android API Key** and the Deep Links **URL Scheme** and **Host** rebuild your app's Android settings file (the manifest) from your project settings instead, so anything added to it another way, by hand in code mode, by Nowa AI or in a project you imported, can be lost. Working in the code? See [Platform files](../code/generated-code.md#platform-files-nowa-rebuilds).
 :::
 
 | Permission | Platform | What it lets your app do |

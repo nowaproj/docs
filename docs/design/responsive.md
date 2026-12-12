@@ -76,7 +76,7 @@ On the board, Nowa fills in values that are still empty, such as a list your app
 | Empty value | What the board shows |
 |---|---|
 | Text | The name of the variable or param, in square brackets, such as `[title]` |
-| List | Three sample items |
+| List | Three sample items with numbered text, such as `[title 0]`, `[title 1]` and `[title 2]` |
 | Image | A stand-in picture, 48 × 48 pixels when the image sets no size |
 | Color | Gray. A color that may be empty stays empty, so the widget's own default shows |
 | Icon | An info icon |

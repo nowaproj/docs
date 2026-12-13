@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.9f878a9a.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.3c3ecb1c.js" defer="defer"></script>
 <script src="/assets/js/main.076c095a.js" defer="defer"></script>
 </head>
 <body>
@@ -50,12 +50,25 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="test-sign-up-and-sign-in">Test sign-up and sign-in<a href="#test-sign-up-and-sign-in" class="hash-link" aria-label="Direct link to Test sign-up and sign-in" title="Direct link to Test sign-up and sign-in" translate="no">​</a></h2>
 <p>The test runs on your real Supabase project, so what you see here is what your users will get.</p>
 <ol>
-<li class="">Click <code>signUp</code> under <strong>Auth</strong>. The test panel opens at the bottom of the editor.</li>
-<li class="">Under <strong>Testing values</strong>, type an <strong>Email</strong> and a <strong>Password</strong>. The <strong>Password</strong> field shows what you type, so use a test password.</li>
-<li class="">Click <strong>Run</strong>. Supabase creates the user, and you&#x27;ll find it in the Supabase dashboard under <strong>Authentication</strong> → <strong>Users</strong>. If your project doesn&#x27;t ask new users to confirm their email, you&#x27;re signed in right away and the group reads <strong>Testing as</strong> and the email. If something goes wrong, the result area shows <strong>Error:</strong> and the message from Supabase.</li>
-<li class="">To test <code>signIn</code>, run <code>signOut</code> first. Then click <code>signIn</code> and repeat steps 2 and 3 with the same <strong>Email</strong> and <strong>Password</strong>. The group now reads <strong>Testing as</strong> and your email.</li>
-<li class="">Test your other functions. They run as this user, the way they will in your app.</li>
-<li class="">When you&#x27;re done, run <code>signOut</code> to go back to <strong>Not signed in</strong>.</li>
+<li class="">
+<p>Click <code>signUp</code> under <strong>Auth</strong>. The test panel opens at the bottom of the editor.</p>
+</li>
+<li class="">
+<p>Under <strong>Testing values</strong>, type an <strong>Email</strong> and a <strong>Password</strong>. The <strong>Password</strong> field shows what you type, so use a test password.</p>
+<p><img decoding="async" loading="lazy" alt="The Supabase tab with signUp selected under Auth (highlighted), which still reads Not signed in, and the Testing signUp panel open at the bottom of the editor: Run test to see result on the left, and on the right Testing values (highlighted) with an Email ending in @example.com and the Password demo1234 typed in, above the Run button." src="/assets/images/integrations-supabase-auth-1-2b3f85f2f1511ab0c6e8c619969a86d8.png" width="1600" height="937" class="img_ev3q"></p>
+</li>
+<li class="">
+<p>Click <strong>Run</strong>. Supabase creates the user, and you&#x27;ll find it in the Supabase dashboard under <strong>Authentication</strong> → <strong>Users</strong>. If your project doesn&#x27;t ask new users to confirm their email, you&#x27;re signed in right away and the group reads <strong>Testing as</strong> and the email. If something goes wrong, the result area shows <strong>Error:</strong> and the message from Supabase.</p>
+</li>
+<li class="">
+<p>To test <code>signIn</code>, run <code>signOut</code> first. Then click <code>signIn</code> and repeat steps 2 and 3 with the same <strong>Email</strong> and <strong>Password</strong>. The group now reads <strong>Testing as</strong> and your email.</p>
+</li>
+<li class="">
+<p>Test your other functions. They run as this user, the way they will in your app.</p>
+</li>
+<li class="">
+<p>When you&#x27;re done, run <code>signOut</code> to go back to <strong>Not signed in</strong>.</p>
+</li>
 </ol>
 <p>Every <code>signUp</code> creates a real user. You can delete test users later under <strong>Authentication</strong> → <strong>Users</strong>. If your project asks new users to confirm their email, click the link in the confirmation email before <code>signIn</code> works (see <a href="#confirm-email" class="">Decide whether new users confirm their email</a>).</p>
 <p>Sign in before you test queries on tables that use Row Level Security (RLS), the rules that decide which rows each user can see. Signed out, such a query can come back empty or with an <strong>RLS Policy Error</strong>. See <a class="" href="/integrations/supabase/database#test-a-function">Read and write Supabase data</a>.</p>

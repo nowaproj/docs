@@ -87,16 +87,16 @@ A few things to know:
 
 ## Calls and your plan
 
-Every plan includes Nowa MCP calls each day, the free Starter plan too: 40 calls a day on Starter, 400 on Launch and 1,000 on Scale. Each request your agent makes to Nowa counts as one call. A call that couldn't run, like one made while Nowa is closed, doesn't count.
+Every plan includes Nowa MCP calls each day, the free Starter plan too: 40 calls a day on Starter, 400 on Launch and 1,000 on Scale. Each step your agent takes in Nowa, such as reading a screen or making one edit, counts as one call, so one task uses several. A call that couldn't run, like one made while Nowa is closed, doesn't count.
 
 The bottom of the dialog shows how many calls you have left, such as "25 of 40 calls left today". Click it to open **Usage**. When your calls run out, Nowa refuses your agent's calls until they reset, and your agent tells you when that is. A higher plan includes more calls. For more about your plan, see [Plans, billing and AI usage](../account/plans-and-usage.md).
 
 ## What your agent can do
 
-Your agent builds with the same tools as Nowa AI and follows Nowa's building rules, so its changes fit the visual editor. It can:
+Your agent builds with Nowa AI's own building tools and follows Nowa's building rules, so its changes fit the visual editor. It can:
 
 - **Open your projects.** List your projects, open one in your Nowa window, and save.
-- **See your app.** Read your screens, components and theme, see what you selected, and take screenshots of your board, which also show build errors and content that doesn't fit.
+- **See your app.** Read your screens, components and theme, see what you selected, and take screenshots of your screens, components and board, which also report build errors and content that doesn't fit.
 - **Build and change it.** Create and change screens, components, models and functions, edit your code, check problems and logs, use Git, manage packages, set up languages and add Google fonts.
 - **Set it up.** Add or remove app permissions, and add images from links or files, such as the ones it gets from Figma's own MCP.
 

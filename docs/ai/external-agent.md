@@ -108,6 +108,8 @@ Give `add_image_assets` image links, such as the ones your agent gets from Figma
 
 Nowa's building rules also have your agent place each new screen or component on your board in a row of its own, with its states, such as Loading, Empty and Error, beside it. Previews and sample data go in a `design` folder, so your app ships only the real widgets.
 
+In this video, one prompt in Claude Code adds a heart button to the drink tile, a component, so every screen that uses it changes right away. Then the new Favorites screen lands on the board with its Full and Empty states beside it.
+
 <video controls playsInline preload="metadata" width="100%" poster="/videos/whats-new/3.18.1-nowa-mcp.jpg">
   <source src="/videos/whats-new/3.18.1-nowa-mcp.mp4" type="video/mp4" />
 </video>

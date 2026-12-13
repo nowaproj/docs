@@ -486,7 +486,7 @@ Turning on **Enabled** adds the `google_maps_flutter` package and sets `platform
 | **iOS API Key** | `ios/Runner/AppDelegate.swift`, as `GMSServices.provideAPIKey("...")` at app launch, with `import GoogleMaps`. |
 | **Web API Key** | A Google Maps `<script>` tag in the head of `web/index.html`. |
 
-- Turning **Enabled** off removes the package, your keys and their platform entries.
+Turning **Enabled** off removes the package, your keys and their platform entries.
 
 ## Google sign-in {#google-sign-in}
 
@@ -573,7 +573,7 @@ New projects start with seven packages: `material_ui`, `cupertino_ui`, `nowa_run
 
 That setup runs however the package arrives, from an integration, the Library or Nowa AI: it adds the package's start-up line, files, constants and permissions. Adding `geolocator`, for example, asks first in **Add Missing Dependencies**, then turns on the **Fine Location** and **Coarse Location** permissions on Android and **Location When In Use** on iOS, and writes them into the manifest and `Info.plist`. A package added outside Nowa, by editing `pubspec.yaml`, running `flutter pub add` or pulling with Git, loads right away but without that setup.
 
-**Material and Cupertino.** Flutter 3.50.1, which Nowa runs on, moves Material and Cupertino into the `material_ui` and `cupertino_ui` packages, so Nowa's code imports `package:material_ui/material_ui.dart` instead of `package:flutter/material.dart`, and yours should too. A project made with an earlier Nowa keeps Flutter's own Material until you accept the **Update for Flutter 3.50.1** card. Until then, Nowa won't add package releases built on `material_ui`, so turning on Stripe or adding a **YouTube Player** or **Pin Code Field** offers the update first. The update rewrites your imports and localization delegates and moves your packages to those releases, and leaves its changes uncommitted for you to review: see [Update for Flutter 3.50.1](packages.md#flutter-update).
+**Material and Cupertino.** Flutter 3.50.1, which Nowa runs on, moves Material and Cupertino into the `material_ui` and `cupertino_ui` packages, so Nowa's code imports `package:material_ui/material_ui.dart` instead of `package:flutter/material.dart`, and yours should too. A project made with an earlier Nowa keeps Flutter's own Material until you accept the **Update for Flutter 3.50.1** card. Until then, Nowa won't add package releases built on `material_ui`, so turning on Stripe or adding a **YouTube Player** or **Pin Code Field** offers the update first. The update rewrites your imports and localization delegates and moves packages such as `nowa_runtime` and `go_router` to those releases, and leaves its changes uncommitted for you to review: see [Update for Flutter 3.50.1](packages.md#flutter-update).
 
 **`nowa_runtime`** is Nowa's helper package. It holds `@NowaGenerated`, `NPlatform`, `openUrl`, `showMediaPicker` and widgets such as **CustomButton**. Version 0.4.0 has no web view, video player, `Markdown` or `NFlex`: the table below shows what replaces the first three, and Flutter's **Row**, **Column** and **Flex** have `spacing`. **Problems** flags leftover `NFlex`, `NowaVideoPlayer` and `Markdown` code: **Fix** turns an `NFlex` into a **Row**, **Column** or **Flex**, and offers the update for the others. When Nowa opens a project, it raises `nowa_mobile_ads` (with AdMob) and, on `material_ui`, `nowa_runtime` to the versions it needs, but only when your constraint rules them out.
 

@@ -82,13 +82,13 @@ Once synced, your commits show on GitHub with the name and email of your [Git id
 
 With no remote yet, **Publish Branch** and **Sync** open **Manage Remotes** so you can [create or connect a repository](github.md#connect-a-repository), while **Push** and **Pull** report "No remote repository found".
 
-Nowa checks the remote for new commits at most every five minutes, when you pull or push, and when you click **Fetch** on the branch row. If you see "You need to provide authentication for this action" or "You need to add your credentials to access the remote repository", Nowa can't sign in to GitHub yet: connect your account, or add an access token (a password-like code you create on GitHub), as [Connect GitHub](github.md) explains.
+Nowa checks the remote for new commits only every few minutes. To check right away, click **Fetch** on the branch row; pulling and pushing check too. If you see "You need to provide authentication for this action" or "You need to add your credentials to access the remote repository", Nowa can't sign in to GitHub yet: connect your account, or add an access token (a password-like code you create on GitHub), as [Connect GitHub](github.md) explains.
 
 If a **Pull** brings in changes that clash with yours, **Resolve Conflicts** opens. After a clash during **Sync**, the files appear under **Conflicts** instead; see [Resolve conflicts](#resolve-conflicts). In a local project, a pull that would overwrite uncommitted changes stops and asks you to commit first.
 
 ## Work with branches
 
-A branch keeps one piece of work apart from the rest. Create one for each feature or fix, such as `booking-screen`, and your main branch keeps the working version of your app while you experiment. When the feature is ready, merge it back. Switching branches updates your files, so the board shows that branch's version of your app. When a switch, pull or merge changes more than 50 Dart files or Nowa's project settings, Nowa reloads the whole project instead ("Switched to booking-screen, reloading project").
+A branch keeps one piece of work apart from the rest. Create one for each feature or fix, such as `booking-screen`, and your main branch keeps the working version of your app while you experiment. When the feature is ready, merge it back. Switching branches updates your files, so the board shows that branch's version of your app. When a switch, pull or merge changes many Dart files or Nowa's project settings, Nowa reloads the whole project instead ("Switched to booking-screen, reloading project").
 
 Click the branch name at the top of the panel. The menu opens below it, with a **Search branches** field and your branches. A check mark marks the current branch. When the remote has branches you don't have locally yet, they're listed too, and the menu splits into **Local** and **Remote**. In a local project, the most recently committed to come first, and every branch but the current one shows how long ago (such as `2d`). In a cloud project, they're in alphabetical order, with no ages.
 

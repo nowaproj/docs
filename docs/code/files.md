@@ -117,7 +117,7 @@ Click a row to open it. A screen or component opens on the board, a function ope
 
 ## Search for a file by name
 
-In code mode, press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>O</kbd>, type part of a file name, and press <kbd>Enter</kbd>. The picker lists the files in `lib/` with their paths, and <kbd>Esc</kbd> closes it. It skips folders that tools generate: `.dart_tool`, `.git`, `.gradle`, `.idea`, `.symlinks`, `build`, `ephemeral`, `node_modules` and `Pods`.
+In code mode, press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>O</kbd>, type part of a file name, and press <kbd>Enter</kbd>. The picker lists the files in `lib/` with their paths, and <kbd>Esc</kbd> closes it.
 
 On the board, the same keys open the Library's search with the hint **Go to...**, and <kbd>Enter</kbd> opens the first result. See [Find and add things with the Library](../design/library.md).
 

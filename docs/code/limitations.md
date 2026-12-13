@@ -29,7 +29,7 @@ Functions that Nowa doesn't run return a stand-in value, such as `[...]` for tex
 
 Where a value is empty, the board fills in a stand-in so the design isn't blank. See [Design with realistic content](../design/responsive.md#design-with-realistic-content). A value that may be empty, such as an optional number, true/false value, color or enum, stays empty instead, so the widget's own default shows.
 
-A package widget that wraps a child shows that child instead of a placeholder, and so does a method you call on a widget that gives back a widget, such as an effect. A widget that can't be drawn where a scroll view needs a sliver (a piece of a scrolling area, in a `sliver:` or `slivers:` slot) is drawn as a sliver, so the scroll view keeps working.
+A package widget that wraps a child shows that child instead of a placeholder, and so does a method you call on a widget that gives back a widget, such as an effect.
 
 ## What Nowa skips
 
@@ -43,21 +43,21 @@ When your code uses Dart that Nowa can't read yet, Nowa skips only that part and
 | A `switch` case with a list or map pattern | An `if` inside the case |
 | A `State` class with a Flutter mixin other than `TickerProviderStateMixin`, `SingleTickerProviderStateMixin`, `WidgetsBindingObserver`, `RestorationMixin` or `AutomaticKeepAliveClientMixin`, such as `RouteAware` | Remove the mixin to see the widget on the board, or check it with **Run** |
 
-These do work: `sync*` and `async*` generators with `yield`, record and object destructuring at any depth (`final (a, (b, c)) = pair;`, `for (final MapEntry(:key, :value) in map.entries)`), a `switch` that matches constants, `||`, `&&`, relational (`> 5`), record or object patterns, with or without a `when` guard, records that compare by their values, enhanced enums, your own mixins and redirecting constructors. An `is` check narrows the value inside the same `&&`, `? :` or `if`, as in `other is Trip && other.id == id`.
+These do work: `sync*` and `async*` generators, record and object destructuring (`final (a, (b, c)) = pair;`), a `switch` that matches constants, `||`, `&&`, relational (`> 5`), record or object patterns, with or without a `when` guard, enhanced enums, your own mixins and redirecting constructors.
 
 ### Classes that extend Flutter classes
 
-Widgets, `State` and `ChangeNotifier` classes work as you'd expect. You can also extend many Flutter classes, such as `CustomPainter`, `CustomClipper`, `Color`, `ShapeBorder`, `TextInputFormatter`, `NavigatorObserver`, `PopupRoute`, `SliverPersistentHeaderDelegate`, `SingleChildLayoutDelegate`, `ScrollController`, `ScrollBehavior`, `Tween`, `Curve`, `RenderBox`, `FocusNode`, `PreferredSizeWidget`, `InheritedWidget` and `Equatable`. A Flutter class Nowa can't take over, such as `TextStyle` in `class BrandStyle extends TextStyle`, loads, but its objects aren't real ones. Where Flutter needs the real class, the board uses what the object wraps, for example an inner `ImageProvider`, or a placeholder of that class, so the screen keeps drawing. **Problems** warns about it.
+Widgets, `State` and `ChangeNotifier` classes work as you'd expect. You can also extend many Flutter classes, such as `CustomPainter`, `CustomClipper`, `Color`, `ScrollController` and `InheritedWidget`. A Flutter class Nowa can't take over, such as `TextStyle` in `class BrandStyle extends TextStyle`, loads, but its objects aren't real ones: where Flutter needs the real class, the board uses a placeholder of it, so the screen keeps drawing. **Problems** warns about it.
 
 ### Imports and packages
 
-- `package:` imports are the best supported form. `part` isn't followed, but a `part of` file uses its library's imports. When Nowa rewrites a file you changed visually, it keeps the `library;`, `part '...';` and `part of '...';` lines and adds no generated imports to a part file.
+- `package:` imports are the best supported form. `part` isn't followed, but a `part of` file uses its library's imports.
 - `show` is ignored, so a `show` import brings in the whole file. A conditional import, such as `if (dart.library.io)`, uses its default file.
 - Nowa loads the packages you list under `dependencies`, but not `dev_dependencies`, packages from another host or the packages your packages depend on. See [How Nowa loads your packages](packages.md#how-nowa-loads-your-packages).
 
 ### What runs differently
 
-- In a constructor's initializer list, `assert(...)` doesn't run. `super(...)` runs the parent constructor when the parent is a plain class of your own. To a widget, a `State` or most Flutter classes, it passes on only its named arguments, read like `super.name`: set other fields directly, or use `super.name` parameters.
+- In a constructor's initializer list, `super(...)` runs the parent constructor when the parent is a plain class of your own. To a widget, a `State` or most Flutter classes, it passes on only its named arguments, read like `super.name`: set other fields directly, or use `super.name` parameters.
 - When a `catch` catches an object of a class you wrote, reading its fields gives `null`.
 
 ## How Nowa tells you

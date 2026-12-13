@@ -83,7 +83,7 @@ You stay in control of everything a connector does. Before a connector action ru
 
 The card then reads **Tool Request**, with an **Approved** or **Denied** badge. If you stop the request, pending approvals are dropped.
 
-![The AI Assistant panel with an Approval Required card for the Supabase connector: Tool apply_migration and the open Arguments, a JSON object with a query that adds a priority column to the todos table and the name add_priority_to_todos (both highlighted), and the Deny and Approve buttons (highlighted). Above the card, the Thinking process rows and "Getting Supabase integration instructions...".](/img/docs/ai/ai-connectors-2.png)
+{/* CAPTURE: id=ai-connectors-2 what=Approval Required card for a Supabase connector tool (apply_migration with its Arguments, Deny and Approve highlighted) under the 3.18 activity line needs=an Agent request with the Supabase connector on a test Supabase project */}
 
 The Supabase connector works on your real Supabase project, and a restore in Nowa doesn't undo changes there. If real people already use your app, take a moment over each approval. Supabase advises connecting AI tools to a project with real users' data only when you need to, so a separate test project is the safest place to try bigger backend changes. See [Supabase's MCP guide](https://supabase.com/docs/guides/getting-started/mcp).
 

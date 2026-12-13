@@ -23,6 +23,8 @@ On the dashboard, keep the **Design** chip and describe the whole app in the box
 
 Click the send button (tooltip **Build it**). Nowa AI designs the screens on your board with demo data. Answer any **Questions** card, then wait until the chat sums up what it built.
 
+![The editor after the Recipe Box Design run. On the board (highlighted), four screens: HomePage with The recipe box and its list of recipes (Lemon Herb Roast Chicken, Miso Butter Mushrooms on Toast, Slow-Braised Short Rib Ragù, Cacio e Pepe), SignInPage (the home screen, with the house icon) reading Welcome back., CreateAccountPage, and RecipeDetailPage with placeholder ingredients and steps. In the Assistant panel, the chat's summary: the app is called Basil, what each of its four screens holds, the look, and that it's all a design preview with made-up recipes and a sign-in that doesn't check anything yet.](/img/docs/guides/guides-complete-app-1.png)
+
 Design mode builds the look and flow only, so nothing works yet: no one can sign in and the recipes are made up. You'll make it work from step 3 on, one feature at a time, so you can check each piece. (A **Suggested next steps** entry marked **Agent** is a shortcut: it fills in the prompt and switches to **Agent** mode for you.) Unsure what to ask at any point? Switch to **Plan** mode: Nowa AI writes a plan you can review and changes nothing until you click **Implement this plan**.
 
 Details: [Build your first app](../get-started/first-app.md), [Design, Plan and Agent modes](../ai/modes.md).

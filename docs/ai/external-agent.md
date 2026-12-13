@@ -43,7 +43,7 @@ If **Add to Cursor** or **Install in VS Code** doesn't open the app ("The link d
 
 Your agent may ask your permission before it uses a Nowa tool, as it does for any MCP server. Approve it to let your agent work.
 
-The bottom of the dialog also shows how many calls your plan has left, such as "25 of 30 calls left today": click it to open **Usage**. When they run out, Nowa refuses your agent's calls until the period resets.
+The bottom of the dialog also shows how many calls your plan has left, such as "25 of 30 calls left today" (or **Unlimited calls**): click it to open **Usage**. When they run out, Nowa refuses your agent's calls until the period resets.
 
 :::warning
 The **Local MCP** URL holds a secret key to your projects. Keep it out of shared configs.

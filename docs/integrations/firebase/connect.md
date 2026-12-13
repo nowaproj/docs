@@ -62,8 +62,7 @@ Nowa AI can't connect Firebase for you. If you ask, it points you to **Project s
 Connecting does the setup that Firebase's own guides walk developers through by hand:
 
 - **Your apps in Firebase.** Nowa registers your Android, iOS and web apps in your Firebase project, or reuses the matching ones.
-- **Firebase's settings files.** Nowa downloads each app's Firebase settings into your project, so your app knows which Firebase project to talk to. Android, iOS and the web each get their own settings. The macOS version of your app uses the iOS settings, and Windows and Linux versions get none.
-- **Firebase starts with your app.** As soon as your app opens, it's connected to Firebase.
+- **Firebase's settings files.** Nowa downloads each app's Firebase settings into your project, so your app knows which Firebase project to talk to. Android, iOS and the web each get their own settings. When you run your app as a desktop app, Firebase works on macOS but not on Windows or Linux, which get no settings.
 - **A home for your Firebase functions.** The sign-in functions Nowa adds later show up in Circuit under **FIREBASE**.
 - **A place for your Cloud Firestore collections and queries.** Both start empty. You add them in the **Firestore** tab of the **Data** panel: see [Use Cloud Firestore](firestore.md#add-collections-and-queries).
 - **iOS 15 or later.** From now on, the iOS version of your app needs iOS 15 or later, because Cloud Firestore requires it.
@@ -105,7 +104,7 @@ Refresh reuses the apps Nowa already connected. It doesn't register new ones. To
    - **Keep Files** keeps them, so you can reuse them with another Firebase project. Your queries show errors until you connect again.
    - **Clear All Files** deletes them too.
 
-Either way, Nowa removes the rest of the Firebase setup from your project: the settings files, the sign-in and notification code, and the step that starts Firebase when your app opens. It also forgets your Google sign-in on this device. Nothing is deleted in Firebase itself, so your Firebase project and its data stay as they are.
+Either way, Nowa removes the rest of the Firebase setup from your project, including your sign-in functions and push notifications. It also forgets your Google sign-in on this device. Nothing is deleted in Firebase itself, so your Firebase project and its data stay as they are.
 
 :::warning
 **Clear All Files** is permanent. Nowa can't restore the files once they're deleted.

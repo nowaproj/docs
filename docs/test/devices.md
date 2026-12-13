@@ -115,7 +115,7 @@ For details, see Apple's [Running your app on simulated or physical devices](htt
 Cloud projects run the same way. Behind the scenes, Nowa keeps a temporary copy of your project on your computer and runs that copy, so there's nothing for you to download or manage.
 
 - The first run downloads the project, so it takes longer. The top bar shows each step, from "Saving project…" to "Syncing files…", with a **Cancel** button. A first build for the iOS Simulator can take a couple of minutes.
-- After that, Nowa skips the download and only syncs your project's files, so later runs start faster.
+- After that, Nowa skips the download, so later runs start faster.
 - The **Local cache** row in the **Run on** menu shows where the copy stands: "Created on the first device run" or "Cached on disk · re-synced on save".
 
 When a copy exists, click the **Local cache** row to open its folder on your computer. Point at the row to show two icon buttons:
@@ -125,7 +125,7 @@ When a copy exists, click the **Local cache** row to open its folder on your com
 | **Clear the local cache** | Deletes the copy and its build files. Stop the app first. The next device run downloads everything again. |
 | **Re-download everything and run again** | Replaces the copy with a fresh download, then runs again. Use it after big changes, such as adding a package that needs extra setup on the phone. |
 
-Nowa removes copies you haven't used for 14 days, so they don't pile up on your disk. Local projects need no copy: they run straight from your project folder.
+Nowa removes copies you haven't used for a while, so they don't pile up on your disk. Local projects need no copy: they run straight from your project folder.
 
 To change your Flutter setup later, open **Local setup** in your account settings.
 

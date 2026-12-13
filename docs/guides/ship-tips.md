@@ -46,9 +46,9 @@ See [Find and fix problems](../test/problems.md).
 
 ## Keep big boards fast
 
-Big boards need no setup. Items in view build first, and only the item you hover, select or play animates. To help:
+Big boards need no setup. Only the item you hover, select or play animates. To help:
 
-- **Zoom in on your work.** When more than 8 items are in or near view, the rest show as still pictures until you hover, select or play them. Select an item and press <kbd>F</kbd> to zoom to it.
+- **Zoom in on your work.** When many items are in view, the rest show as still pictures until you hover, select or play them. Select an item and press <kbd>F</kbd> to zoom to it.
 - **Use several boards.** One board per flow, such as sign-up or checkout, keeps each one small.
 - **Remove what you don't need.** **Remove** takes a screen off the board and keeps it in your project.
 - If one item fails to draw, only it shows **This screen failed to render**. Fix the cause and click **Reload screen**. If a project freezes when it opens, choose **Open in safe mode** from its ⋮ menu on the dashboard. It skips the tabs from your last session.

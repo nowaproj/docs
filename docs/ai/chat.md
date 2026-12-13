@@ -14,7 +14,7 @@ Type what you want, press <kbd>Enter</kbd> and watch Nowa AI work. Every step it
 
 To add a new line instead of sending, press <kbd>Shift</kbd>, <kbd>Ctrl</kbd> or <kbd>Cmd</kbd> + <kbd>Enter</kbd>. <kbd>Alt</kbd>/<kbd>Option</kbd> + <kbd>Backspace</kbd> deletes the previous word.
 
-If you've been editing in code mode, Nowa applies those edits before it sends your message, so Nowa AI works from your latest version. When the request finishes, Nowa saves your project automatically.
+Nowa AI always works from your latest version, including code-mode edits you haven't saved yet. When the request finishes, Nowa saves your project automatically.
 
 **Send** is disabled when the field is empty, while a request is stopping, and when your AI credits are used up. See [Plans, billing and AI usage](../account/plans-and-usage.md).
 
@@ -77,7 +77,7 @@ Nothing is sent until you do, so you can look before you commit. Click **×** (*
 Sometimes a request fails partway, for example when your connection drops. Errors appear in the conversation, with a way to continue.
 
 - **Retry**: click the refresh icon under an error. Nowa AI picks up where it stopped, with the work it already did, instead of starting over, and no new message is added. Long error messages have **Show more** and **Show less**, and a copy button next to Retry.
-- **Service under load**: Nowa's AI service is busy, so Nowa retries your request for you, several times with growing waits. Click **Dismiss** to hide the notice. If the problem stays, try again later.
+- **Service under load**: Nowa's AI service is busy, so Nowa retries your request for you. Click **Dismiss** to hide the notice. If the problem stays, try again later.
 - **Server is not reachable** or **Server took too long to respond**: check your internet connection, then click **Retry**.
 - **Session Limit Reached**: the session is full. Start a new session to keep going. See [Undo AI changes and reopen chats](undo-and-history.md#start-a-new-session).
 - **You ran out of credits**: see [Plans, billing and AI usage](../account/plans-and-usage.md).

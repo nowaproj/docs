@@ -39,7 +39,7 @@ The clearer your report, the easier it is for the team to help, and a snapshot o
 4. To add screenshots, click the image button and choose files.
 5. Click the send button.
 
-For a local project, the snapshot leaves out assets and other large files, and if it's still too big, your message goes without it. Replies appear on the **?** badge and under **Your tickets**. A dashboard link that carries a ticket ID opens that ticket. If Nowa says "This support conversation isn't accessible with your current account.", sign in with the account that created the ticket.
+For a local project, the snapshot leaves out assets and other large files, and if it's still too big, your message goes without it. Replies appear on the **?** badge and under **Your tickets**. A link to one of your tickets opens that ticket in Nowa. If Nowa then says "This support conversation isn't accessible with your current account.", sign in with the account that created the ticket.
 
 Two other places open the same form with the details filled in: **Report** on Nowa AI's "Bug report ready" card (see [Chat with Nowa AI](../ai/chat.md)), and **Report issue** on a preview error that says the problem is on Nowa's side (see [Run your app](../test/run.md)).
 
@@ -62,7 +62,7 @@ Want hands-on help from someone who knows Nowa well? Click **Hire an Expert** in
 
 The bell (tooltip **Notifications**) sits next to the version number on the dashboard and at the bottom of the left sidebar in a project. A badge counts the ones you haven't seen. Open the bell to read the list, which Nowa then marks as read. Click a notification that has an action to follow it, either a link or the full announcement. "No notifications" means you're caught up.
 
-Announcements can also appear as banners at the bottom right. At most two show at a time, and an announcement past its expiration date no longer shows as a banner. Click the close button (**Dismiss announcement**) to hide one.
+Announcements can also appear as banners at the bottom right. Click the close button (**Dismiss announcement**) to hide one.
 
 When a new version is out, **Read more** on its banner, or its entry under the bell, opens the release notes, video included, right inside Nowa. **Open in browser** opens them in [What's new](/new/whats-new).
 
@@ -76,7 +76,7 @@ Want to swap ideas and tips with other builders, or write to the team directly?
 
 ## Share feedback {#share-feedback}
 
-Once you've used Nowa on three different days, it may ask "How much would you rate Nowa?" as you come back to the dashboard after a while in a project. Pick a rating, add a comment under "Tell us more about it (optional)" and click **Submit Feedback**. If you click **Cancel** instead, it asks again in about three months.
+Once you've used Nowa on a few days, it may ask "How much would you rate Nowa?" as you come back to the dashboard after a while in a project. Pick a rating, add a comment under "Tell us more about it (optional)" and click **Submit Feedback**. If you click **Cancel** instead, it asks again later.
 
 ## Next steps
 

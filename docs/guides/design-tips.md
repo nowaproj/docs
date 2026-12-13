@@ -53,7 +53,7 @@ Good names make your project easier to find your way around, for you and for Now
 - **Boards:** keep one per flow, such as sign-up or checkout. When you create a board, Nowa writes the name in lowercase with underscores, so **Login flow** becomes `login_flow`.
 - **Descriptions:** click **Add description** under a screen's or component's name. The note shows in the [Library](../design/library.md)'s details card and in the widget picker dialog.
 
-Clear names help Nowa AI too, because every request carries a map of your widget names. "Fix the spacing in RecipeCard" works much better when the card is really called that. See [Give Nowa AI context](../ai/context.md).
+Clear names help Nowa AI too, because it finds things by name. "Fix the spacing in RecipeCard" works much better when the card is really called that. See [Give Nowa AI context](../ai/context.md).
 
 ## Check different screen sizes
 

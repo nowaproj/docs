@@ -45,7 +45,7 @@ Results come in groups, in the order **Project**, **Assets** and **Packages** (w
 
 Nowa highlights the first result as you type, and <kbd>Enter</kbd> acts on the highlighted row, so check it first. In a new project, for example, `button` highlights Nowa's own **Button**.
 
-A group shows 100 rows, then a row such as **Show all 250**. With **Widgets** on, rows such as **Show 3 more of other kinds** and **Show 2 private matches** reveal what it hides. When nothing matches, the panel says **No matches**.
+A long group shows only its first rows, then a row such as **Show all 250**. With **Widgets** on, rows such as **Show 3 more of other kinds** and **Show 2 private matches** reveal what it hides. When nothing matches, the panel says **No matches**.
 
 ## Add something to the board
 
@@ -62,7 +62,7 @@ You can also:
 - Right-click a row and choose **Insert**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Enter</kbd> on it.
 - Drag a row onto the board. The Library stays open and the board shows where it will land. See [where a dragged widget lands](select-and-edit.md#where-a-dragged-widget-lands).
 
-A double-click doesn't add. The first click ends **Add...**, and the second opens the row if it has something to open.
+A double-click doesn't add. It opens the row, if the row has something to open.
 
 **Insert** works for widgets: your screens and components, and the widgets of Nowa, your packages and Flutter. To place an asset, drag it onto the board. See [Images, videos and other files](assets.md).
 

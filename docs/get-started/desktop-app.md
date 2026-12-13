@@ -38,7 +38,7 @@ The Linux download is a 64-bit archive named like `Nowa-v<version>-linux-x64.tar
 2. Open a terminal in that folder and run `./install.sh`.
 3. Start **Nowa** from your applications menu.
 
-The script copies Nowa to `~/.local/share/nowa` (or to a `nowa` folder inside `XDG_DATA_HOME`, if you set it), adds the icon and puts **Nowa** in the applications menu. To reinstall, run the script again. It replaces the old copy.
+The script copies Nowa to `~/.local/share/nowa`, adds the icon and puts **Nowa** in the applications menu. To reinstall, run the script again. It replaces the old copy.
 
 The in-app preview isn't available on Linux yet. When you run your app in the editor, the preview pane says "Your app is running" and offers **Open in Browser**, with the address of your app. See [Run your app](../test/run.md).
 
@@ -81,7 +81,7 @@ This is the quickest route, and Nowa handles the downloads for you.
 
 1. In **Local setup**, under **Automatic setup**, click **Set up automatically**. The **Set up local environment** dialog opens. If Flutter is already installed and up to date, it starts on the **Verify** step: skip to step 6.
 2. On the **Flutter** step, check the **Install location**. Nowa installs about 10 GB of tools there, and the path must not contain spaces. The dialog puts the Flutter SDK download at about 2 GB. Nowa installs the same Flutter version it runs on.
-3. Tick the box that accepts the licenses. Nowa downloads these tools from Google and the Eclipse Foundation.
+3. Tick the box that accepts the licenses.
 4. Click **Install** next to **Flutter**. Keep Nowa open while it downloads and unpacks Flutter. If it takes too long, follow [Use a Flutter SDK you already have](#use-a-flutter-sdk-you-already-have) instead.
 
    ![The Set up local environment dialog on its Flutter step in the desktop app: the Install location field with Browse, the ticked license checkbox (highlighted) with its Android SDK Terms, Flutter license, Temurin JDK license and Privacy links, and the Flutter row marked Not installed with the Install button (highlighted).](/img/docs/get-started/get-started-desktop-app-2.png)

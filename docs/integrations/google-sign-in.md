@@ -47,7 +47,7 @@ In **Agent** mode, try: "Add a Continue with Google button to the Login screen t
 
 If your project is connected to Firebase and Nowa has saved a Google client ID from it, this page shows **Managed by Firebase** ("Google Sign-In is configured through Firebase Authentication. To modify settings, go to Firebase settings.") and an **Open Firebase Settings** button. The **Enabled** switch and the fields are hidden. Change the setup in the Firebase settings instead.
 
-Nowa saves that client ID when it sets Firebase up for your project and your Firebase project has Google sign-in turned on, for example when you connect Firebase or add the **Google** provider in Firebase Authentication.
+This happens when Nowa sets Firebase up for your project and your Firebase project has Google sign-in turned on, for example when you connect Firebase or add the **Google** provider in Firebase Authentication.
 
 ## Turn Google Sign-In off
 

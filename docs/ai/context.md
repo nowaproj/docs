@@ -5,7 +5,7 @@ sidebar_label: Context
 keywords: [attach, attachment, attachments, context, add context, mention, "@", select widget, smart selection, attach image, attach text file, attach screen, screenshot, reference image, selection, from your app]
 ---
 
-Nowa AI makes better changes when it knows exactly what you mean. Select a widget on the board, attach a screen or an image, or mention a screen by name with `@`, and the change lands in the right place. Nowa AI can find its way around your project on its own, but pointing saves it from guessing.
+Nowa AI makes better changes when it knows exactly what you mean. Select a widget on the board, attach a screen or an image, or mention a screen by name with `@`, and the change lands in the right place. Nowa AI always has an outline of your project, with the names of your widgets, screens, components and other parts, so it can find things you didn't attach, but pointing saves it from guessing.
 
 ## Select what you want to change
 
@@ -32,7 +32,7 @@ Use **+** when what you want to point at isn't on the board, such as a whole scr
 
 ![The Add context palette (highlighted) opened from the + button (highlighted) in the chat field: the search box, the UPLOAD section (Attach image, Attach text file) and the FROM YOUR APP list (MyApp, AppState, AppConstants, HomePage, DrinkCard), with the keys to select, navigate and close at the bottom.](/img/docs/ai/ai-context-1.png)
 
-In the **FROM YOUR APP** list, a check mark means the item is already attached, and a lock means Nowa already sends it, for reading only. **included** means Nowa already sends a short summary of it, because something you attached uses it.
+In the **FROM YOUR APP** list, a check mark means the item is already attached. **included** means Nowa already sends a short summary of it, because something you attached uses it.
 
 You can also paste an image into the chat field with <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>V</kbd>, or drop an image file anywhere on the chat.
 
@@ -52,16 +52,6 @@ Typing `@` lets you name a screen in the middle of a sentence, such as "Make @Pr
 The list shows what you've already attached, every screen and component in your project, and other named parts of your app, such as **AppState** (your app's global state) and **AppConstants** (your constants). A mention appears highlighted in your message and counts as an attachment for it. In a message you've sent, click the mention to open its file.
 
 ![The mention suggestion list (MyApp, AppConstants, AppState, HomePage), highlighted, open above the chat field after typing an at sign.](/img/docs/ai/ai-context-2.png)
-
-## What Nowa AI receives
-
-Along with your words, each request carries:
-
-- Your selection, attachments and mentions. A big screen or component goes as a pointer, which Nowa AI reads only when the request needs it.
-- A short summary of the other parts of your app they use.
-- Your Custom Instructions. See [Write prompts that work](prompting.md#custom-instructions).
-
-The first message of a chat also carries a map of your project: the name of every widget, plus a short outline of your screens, components, functions, variables and other parts. That's how Nowa AI finds things you didn't attach. Later messages carry the map again only after you change your project, such as by adding a screen, so long chats don't use more credits than they need.
 
 ## What to attach when
 

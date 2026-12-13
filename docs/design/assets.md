@@ -74,7 +74,7 @@ Drag a file from **Assets** in the [Library](library.md) onto the board or into 
 
 | File | Widget |
 |---|---|
-| Image | Image, at one sixth of the image's pixel size |
+| Image | Image, smaller than the image's pixel size |
 | SVG | SVG |
 | Rive | Rive |
 | Video | Video Player |

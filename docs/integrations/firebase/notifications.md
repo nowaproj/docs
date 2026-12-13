@@ -29,7 +29,7 @@ Once your app has notifications, it asks people for permission to show them when
 | Platform | What to know |
 |---|---|
 | iPhone and iPad | Needs the Apple setup below. Nowa adds the background settings iOS needs to receive notifications. |
-| Android | Nowa turns on an Android build setting that the notification tools need. |
+| Android | Nothing more to set up. |
 | Web | Nowa doesn't set up push notifications for the web version of your app. |
 
 Working in the code? See [What Nowa adds to your code](../../code/generated-code.md#firebase).

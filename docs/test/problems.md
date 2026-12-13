@@ -84,7 +84,7 @@ Use **From Nowa** while you build, and run the full check before you publish.
 2. Read the results, grouped by file. Each shows its message, a hint when there is one, and where it is in the file (`line:column · code`).
 3. You see **Errors** only at first. Click the filter button (**Filter code check results**) to add **Warnings** and **Info**.
 
-A cloud project is checked on Nowa's servers. A local project is checked with Flutter on your computer, so [set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk) first. In the playground, the tab says "Code analysis is not available for this project": sign in and save your project to run a check. The check reads your saved files: after you edit, the status says "n files changed since last check", a sign that it's time to run it again. If it can't run, "Code check failed" shows the reason.
+A local project is checked with Flutter on your computer, so [set up Flutter](../get-started/desktop-app.md#setting-up-flutter-sdk) first. In the playground, the tab says "Code analysis is not available for this project": sign in and save your project to run a check. The check reads your saved files: after you edit, the status says "n files changed since last check", a sign that it's time to run it again. If it can't run, "Code check failed" shows the reason.
 
 ## See code Nowa couldn't read
 

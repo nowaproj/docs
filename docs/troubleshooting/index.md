@@ -145,7 +145,7 @@ An update is out. The dashboard shows this dialog with both versions.
 
 ## Version out of date
 
-Your version of Nowa is too old for Nowa's servers, so this screen replaces the app. The message under the title comes from Nowa.
+Your version of Nowa is too old for Nowa's servers, so this screen replaces the app.
 
 - **Web app:** clear your browser cache, then click **Refresh**. **Download** also offers the desktop app.
 - **Desktop app:** click **Download** and install the newer version.

@@ -48,7 +48,7 @@ These work across the project editor. Some act on the area you're in.
 | **Back**: go back to the editor you were in before, like a browser's back button | <kbd>Ctrl</kbd> + <kbd>-</kbd> | <kbd>Control</kbd> + <kbd>-</kbd> |
 | **Forward**: go forward again | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>-</kbd> | <kbd>Control</kbd> + <kbd>Shift</kbd> + <kbd>-</kbd> |
 
-The Library has no <kbd>Delete</kbd> key: right-click a row and choose **Delete**. **Back** and **Forward** step through the editors you opened and keep your last 50 places. The **Back** and **Forward** arrows in the top bar do the same and grey out when there's nowhere to go. They're hidden in code mode, where the keys still work. While your app plays in Instant play or the **Embedded preview**, **Back** takes you to the board and **Forward** takes you back to your app.
+The Library has no <kbd>Delete</kbd> key: right-click a row and choose **Delete**. **Back** and **Forward** step through the editors you opened. The **Back** and **Forward** arrows in the top bar do the same and grey out when there's nowhere to go. They're hidden in code mode, where the keys still work. While your app plays in Instant play or the **Embedded preview**, **Back** takes you to the board and **Forward** takes you back to your app.
 
 Undo and Redo work on the area you're in, and each area keeps its own history: every board or open screen, the **Library**, **Files** (code mode), **Themes**, **Api**, the **Router** editor and **Circuit**. So undoing in Circuit doesn't touch your design on the board. **Action History** lists the changes of that area. Click an entry to undo it and every change after it.
 

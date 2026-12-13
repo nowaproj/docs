@@ -35,7 +35,7 @@ The real stores each need a little setup of their own before you can sell. Apple
 ## Turn on RevenueCat and add your keys {#turn-on-revenuecat}
 
 1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **RevenueCat**.
-2. Turn on **Enabled**. Nowa sets up everything your app needs to talk to RevenueCat and starts it each time your app opens, so you can go straight to your keys.
+2. Turn on **Enabled**. Nowa sets up everything your app needs to talk to RevenueCat, so you can go straight to your keys.
 3. Under **Configuration**, paste the public key for each platform you ship. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. A check mark shows it's saved.
 
 | Field | What to paste | The field's hint |

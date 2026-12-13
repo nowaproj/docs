@@ -17,7 +17,7 @@ Two icons sit in the chat field next to **+**: the Supabase icon and the Figma i
 
 ## Connect Supabase
 
-Before you start, sign in to Nowa. Nowa AI reaches your Supabase project through Supabase's own MCP server, with your permission.
+Before you start, sign in to Nowa.
 
 1. Click the Supabase icon in the chat field.
 2. Follow what Nowa asks for:
@@ -57,7 +57,7 @@ Working in the code? See [What Nowa adds to your code](../code/generated-code.md
 ## Connect Figma
 
 1. Click the Figma icon in the chat field.
-2. If your Nowa account isn't linked to Figma yet, a browser window opens. Approve access there. Nowa waits with **Waiting for Authorization...** for up to 2 minutes. If linking fails or times out, the dialog closes and says why, such as "Authorization timed out. Please try again." Click **Cancel** to stop waiting.
+2. If your Nowa account isn't linked to Figma yet, a browser window opens. Approve access there. Nowa shows **Waiting for Authorization...** until you do. If linking fails or times out, the dialog closes and says why, such as "Authorization timed out. Please try again." Click **Cancel** to stop waiting.
 3. When the Figma icon turns on, switch to **Agent** mode and ask.
 
 
@@ -97,7 +97,7 @@ With **Auto-approve tools (all connectors)** on, connector actions run without a
 
 ## Turn a connector off
 
-Click the connector's icon, then **Turn off MCP**. Nowa AI stops sending that connector with your requests, so it can't reach that service until you turn it on again.
+Click the connector's icon, then **Turn off MCP**. Nowa AI can't reach that service until you turn it on again.
 
 ## Next steps
 

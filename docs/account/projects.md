@@ -62,7 +62,7 @@ The name you type is the **Project Name** shown on the dashboard, and you can ch
 | Identifier | What it is | Can you change it? |
 |---|---|---|
 | **Package Name** | An internal name for your project's code, such as `my_app` for a project called My App. Your users never see it. | No |
-| **Bundle Identifier** | Your app's unique ID on phones and in the app stores. It starts as a placeholder: `com.example.`, then your project name without spaces, underscores or hyphens, then a short code from the project ID. | Yes, in [Project settings](./project-settings.md) |
+| **Bundle Identifier** | Your app's unique ID on phones and in the app stores. It starts as a placeholder that begins with `com.example.` | Yes, in [Project settings](./project-settings.md) |
 
 Replace the placeholder **Bundle Identifier** before you publish, because the app stores use it to identify your app.
 

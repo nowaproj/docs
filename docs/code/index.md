@@ -40,7 +40,7 @@ The board, Nowa AI and your own edits all change the same files, so Nowa keeps t
 
 The first time you change one of your own declarations visually, Nowa takes it over: it adds `@NowaGenerated` and, if the file needs it, an import of `package:nowa_runtime/nowa_runtime.dart`. Even then it rewrites only what you changed. Your comments, blank lines, imports and the order of your code stay as you wrote them. If the result wouldn't read back the same, Nowa writes the whole file the way it generates code instead.
 
-Files that Nowa saves follow the formatter page width in your project's `analysis_options.yaml` (80 when the project sets none), so your diffs show only what changed. If an edit by Nowa AI would leave a Dart file with syntax errors, Nowa refuses it and writes nothing.
+Files that Nowa saves follow the formatter page width in your project's `analysis_options.yaml` (80 when the project sets none), so your diffs show only what changed.
 
 Nowa reads your code to draw it on the board. It doesn't run it there the way a real device does. When Nowa can't read a part of a file, it skips that part, loads the rest and tells you why. See [What Nowa can show on the board](limitations.md).
 

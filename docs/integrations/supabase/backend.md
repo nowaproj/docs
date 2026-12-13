@@ -37,7 +37,7 @@ Some projects come with a backend: a template, a copy of someone's project, or o
 
 1. Connect Supabase with **Connect**. If the project has migration files that your Supabase project hasn't applied yet, Nowa opens **Set up Supabase backend**. It tells you how many migrations it will apply.
 2. Click **Set up**. Click **Skip** to do it later.
-3. Watch **Setting up backend**. Nowa applies the migrations your Supabase project doesn't have yet, deploys each edge function and creates the storage buckets that don't exist yet, then refreshes your tables. It stops at the first step that fails.
+3. Watch **Setting up backend**. Nowa applies the migrations your Supabase project doesn't have yet, deploys each edge function and creates the storage buckets that don't exist yet.
 4. When **Backend ready** appears, click **Done**, or click **Connect app with AI**.
 
 ![The Set up Supabase backend dialog that opens right after connecting a project that has migration files. The message says Nowa will create the tables, edge functions and storage buckets on the Supabase project you just connected (2 migrations), and the Skip and Set up buttons are highlighted.](/img/docs/integrations/integrations-supabase-backend-1.png)

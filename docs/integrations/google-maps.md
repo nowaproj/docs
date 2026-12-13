@@ -42,7 +42,7 @@ Nowa puts each key where its platform needs it, so you don't have to touch any p
 
 1. Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd> or click the **Widget** tool to open the [Library](../design/library.md), search for **Google Maps**, check the highlighted result and press <kbd>Enter</kbd>. If Nowa shows **Add Missing Dependencies**, click **Add**.
 2. Place the widget on a screen and size it.
-3. In **Details**, open **Initial Camera Position** and set **Target** (latitude and longitude) and **Zoom**. That's where the map opens. A new map starts at latitude 39.5, longitude -98 and zoom 4. The other map options are listed below it.
+3. In **Details**, open **Initial Camera Position** and set **Target** (latitude and longitude) and **Zoom**. That's where the map opens. The other map options are listed below it.
 
 On the board the widget is a placeholder labeled "Google Maps" with the text "Run to preview". While no key is saved, **Details** can show "Google Maps API keys are not set. Please configure them in the project settings to use the Google Map widget." Click the gear next to the message to open the **Google Maps** page.
 

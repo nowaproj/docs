@@ -86,7 +86,7 @@ After you turn on Firebase **Authentication**, the status bar can show a cut-off
 
 ## Supabase tables don't show up after connecting with keys {#supabase-tables-use-keys}
 
-If you connected Supabase with your API keys (**Use API keys**), the **Tables** page can show "Error fetching tables: … Access to schema is forbidden", and **Query Templates** can stay on **No Tables Found**. Nowa asks for your list of tables with your anon key (the public key you pasted), and Supabase announced that from April 2026 it only shares that list with a full-access key. Authorize Nowa once: in the **Supabase** tab of the **Data** panel, click **More** (⋯) → **Change API keys** → **Connect**, then **Select** the same project. Your functions stay. See [Connect with keys](../integrations/supabase/connect.md#connect-with-keys).
+If you connected Supabase with your API keys (**Use API keys**), the **Tables** page can show "Error fetching tables: … Access to schema is forbidden", and **Query Templates** can stay on **No Tables Found**. Supabase only shares your list of tables with a full-access key, not with the anon key (the public key you pasted). Authorize Nowa once: in the **Supabase** tab of the **Data** panel, click **More** (⋯) → **Change API keys** → **Connect**, then **Select** the same project. Your functions stay. See [Connect with keys](../integrations/supabase/connect.md#connect-with-keys).
 
 ## The app shows an error when a screen loads data at start {#await-in-initstate}
 

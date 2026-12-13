@@ -36,7 +36,7 @@ Your plan sets how many builds you can run. When the allowance is used up, **Tim
 
 ## Follow a build
 
-While a build runs, the card is called **Active Build**. It shows the current status and a **Cancel** button. Nowa checks the status every few seconds, so you don't need to refresh.
+While a build runs, the card is called **Active Build**. It shows the current status and a **Cancel** button. The status updates on its own, so you don't need to refresh.
 
 Along the way the status reads **Queued**, **Waiting**, **Initializing**, **Preparing**, **Fetching**, **Building**, **Testing**, **Publishing** or **Finishing**. It ends as **Finished**, **Failed**, **Canceled**, **Skipped** or **Timeout**. A build can wait in **Queued** or **Waiting** for a while before it starts. You don't have to watch it: you can close Nowa in the meantime, and the build keeps going in the cloud.
 
@@ -67,7 +67,7 @@ A failed build doesn't break anything in your project. Find the cause, fix it an
 
 ## What runs behind the scenes
 
-Builds run in Nowa's cloud. When you start one, Nowa commits your changes (saves them as a new version) to the branch you pick, and the build starts from that branch. Each build uses the Flutter, Java and Xcode versions your version of Nowa was tested with, the same Flutter that runs your app in Nowa. A newer Flutter or Xcode reaches your app with a Nowa update, never by surprise. The build steps themselves are written in a settings file in your project, `codemagic.yaml`. Nowa takes care of it, so you can leave it as it is.
+Each build uses the Flutter, Java and Xcode versions your version of Nowa was tested with. A newer Flutter or Xcode reaches your app with a Nowa update, never by surprise. The build steps themselves are written in a settings file in your project, `codemagic.yaml`. Nowa takes care of it, so you can leave it as it is.
 
 If that file ever gets broken, for example after an edit in code mode, Nowa shows a red error bar when you open it in code mode. Click **Reset to default** on the bar to put the default build steps back.
 

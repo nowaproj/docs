@@ -30,7 +30,7 @@ To copy the IDs later: the **App ID** is in **Apps** → **View all apps**, and 
 ## Turn on AdMob
 
 1. Open the account menu (your avatar at the bottom of the left sidebar) and click **Project settings**, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>,</kbd>. Under **Integrations**, click **AdMob**.
-2. Turn on **Enabled**. Nowa sets AdMob up in your app and starts it each time your app opens.
+2. Turn on **Enabled**. Nowa sets AdMob up in your app.
 3. Under **Configuration**, paste the App ID of each platform you publish to: **Android App ID**, **iOS App ID** or both. They look like `ca-app-pub-xxxxxxxxxxxxxxxx~xxxxxxxxxx`. Press <kbd>Enter</kbd> or click the send icon (**Submit**) after each one. An ID that doesn't start with `ca-app-pub-` is refused.
 
 Your app doesn't run on a platform whose App ID is empty, so an Android-only app can leave **iOS App ID** empty, and the other way round. With neither ID set, **Problems** lists `"Android App ID" or "iOS App ID" is required by AdMob but not set.` Click **Fix** to open the **AdMob** page. Nowa puts each ID where its platform needs it.

@@ -87,7 +87,7 @@ The **Screen** tool is hidden when a screen or component is open on its own. Whi
 
 ## Big boards and errors
 
-Big boards stay fast without any setup. Items in view build first, and only the item you hover, select or play animates. When more than 8 items are in or near view, the rest show as still pictures until you hover, select or play them.
+Big boards stay fast without any setup. Only the item you hover, select or play animates. When many items are in view, the rest show as still pictures until you hover, select or play them.
 
 If one item fails while drawing, only that item shows **This screen failed to render**, with the error text, and the rest of the board keeps working. To fix it without touching code, select the item and ask [Nowa AI](../ai/index.md) in **Agent** mode, for example: "This screen shows This screen failed to render. Find the cause and fix it." The selected item goes along with your message. Check that **Problems** has nothing new for it, then click **Reload screen**. If you work with code, you can fix the cause there instead.
 

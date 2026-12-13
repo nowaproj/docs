@@ -130,7 +130,7 @@ Your Android app can be signed with different keys, depending on how it reaches 
 
 Rather not use a terminal? Test sign-in with a release build instead: its `.apk` installs straight on your phone and is signed with your Nowa key from step 3. See [Download your files](../../publish/android.md#download-your-files).
 
-When you paste a fingerprint, leave out the `SHA1:` label that `keytool` prints in front of it. Colons and spaces don't matter: Nowa tells a SHA-1 from a SHA-256 by its length. A value that's neither shows "Enter a SHA-1 (40 hex digits) or SHA-256 (64 hex digits) fingerprint."
+When you paste a fingerprint, leave out the `SHA1:` label that `keytool` prints in front of it. Colons and spaces don't matter, and Nowa recognizes whether it's a SHA-1 or a SHA-256. A value that's neither shows "Enter a SHA-1 (40 hex digits) or SHA-256 (64 hex digits) fingerprint."
 
 ![The SHA fingerprints page after clicking Setup: No keys found, the Release key section with SHA-1 and SHA-256 values and an Add button on each (highlighted), and the Add a key section with the keytool command, the Enter SHA-1 or SHA-256 field and Add Key (highlighted).](/img/docs/integrations/integrations-firebase-auth-2.png)
 

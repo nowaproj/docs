@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.2255fc62.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.da48492d.js" defer="defer"></script>
 <script src="/assets/js/main.66bd6154.js" defer="defer"></script>
 </head>
 <body>
@@ -103,12 +103,12 @@
 <p>Cloud projects run the same way. Behind the scenes, Nowa keeps a temporary copy of your project on your computer and runs that copy, so there&#x27;s nothing for you to download or manage.</p>
 <ul>
 <li class="">The first run downloads the project, so it takes longer. The top bar shows each step, from &quot;Saving project…&quot; to &quot;Syncing files…&quot;, with a <strong>Cancel</strong> button. A first build for the iOS Simulator can take a couple of minutes.</li>
-<li class="">After that, Nowa skips the download and only syncs your project&#x27;s files, so later runs start faster.</li>
+<li class="">After that, Nowa skips the download, so later runs start faster.</li>
 <li class="">The <strong>Local cache</strong> row in the <strong>Run on</strong> menu shows where the copy stands: &quot;Created on the first device run&quot; or &quot;Cached on disk · re-synced on save&quot;.</li>
 </ul>
 <p>When a copy exists, click the <strong>Local cache</strong> row to open its folder on your computer. Point at the row to show two icon buttons:</p>
 <table><thead><tr><th>Action</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Clear the local cache</strong></td><td>Deletes the copy and its build files. Stop the app first. The next device run downloads everything again.</td></tr><tr><td><strong>Re-download everything and run again</strong></td><td>Replaces the copy with a fresh download, then runs again. Use it after big changes, such as adding a package that needs extra setup on the phone.</td></tr></tbody></table>
-<p>Nowa removes copies you haven&#x27;t used for 14 days, so they don&#x27;t pile up on your disk. Local projects need no copy: they run straight from your project folder.</p>
+<p>Nowa removes copies you haven&#x27;t used for a while, so they don&#x27;t pile up on your disk. Local projects need no copy: they run straight from your project folder.</p>
 <p>To change your Flutter setup later, open <strong>Local setup</strong> in your account settings.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="run-settings">Add run arguments<a href="#run-settings" class="hash-link" aria-label="Direct link to Add run arguments" title="Direct link to Add run arguments" translate="no">​</a></h2>
 <span class="badge_WFAO platform_Wozj">Local projects</span>

@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.2255fc62.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.da48492d.js" defer="defer"></script>
 <script src="/assets/js/main.66bd6154.js" defer="defer"></script>
 </head>
 <body>
@@ -70,8 +70,7 @@
 <p>Connecting does the setup that Firebase&#x27;s own guides walk developers through by hand:</p>
 <ul>
 <li class=""><strong>Your apps in Firebase.</strong> Nowa registers your Android, iOS and web apps in your Firebase project, or reuses the matching ones.</li>
-<li class=""><strong>Firebase&#x27;s settings files.</strong> Nowa downloads each app&#x27;s Firebase settings into your project, so your app knows which Firebase project to talk to. Android, iOS and the web each get their own settings. The macOS version of your app uses the iOS settings, and Windows and Linux versions get none.</li>
-<li class=""><strong>Firebase starts with your app.</strong> As soon as your app opens, it&#x27;s connected to Firebase.</li>
+<li class=""><strong>Firebase&#x27;s settings files.</strong> Nowa downloads each app&#x27;s Firebase settings into your project, so your app knows which Firebase project to talk to. Android, iOS and the web each get their own settings. When you run your app as a desktop app, Firebase works on macOS but not on Windows or Linux, which get no settings.</li>
 <li class=""><strong>A home for your Firebase functions.</strong> The sign-in functions Nowa adds later show up in Circuit under <strong>FIREBASE</strong>.</li>
 <li class=""><strong>A place for your Cloud Firestore collections and queries.</strong> Both start empty. You add them in the <strong>Firestore</strong> tab of the <strong>Data</strong> panel: see <a class="" href="/integrations/firebase/firestore#add-collections-and-queries">Use Cloud Firestore</a>.</li>
 <li class=""><strong>iOS 15 or later.</strong> From now on, the iOS version of your app needs iOS 15 or later, because Cloud Firestore requires it.</li>
@@ -97,7 +96,7 @@
 </ul>
 </li>
 </ol>
-<p>Either way, Nowa removes the rest of the Firebase setup from your project: the settings files, the sign-in and notification code, and the step that starts Firebase when your app opens. It also forgets your Google sign-in on this device. Nothing is deleted in Firebase itself, so your Firebase project and its data stay as they are.</p>
+<p>Either way, Nowa removes the rest of the Firebase setup from your project, including your sign-in functions and push notifications. It also forgets your Google sign-in on this device. Nothing is deleted in Firebase itself, so your Firebase project and its data stay as they are.</p>
 <div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"></path></svg></span>warning</div><div class="admonitionContent_BuS1"><p><strong>Clear All Files</strong> is permanent. Nowa can&#x27;t restore the files once they&#x27;re deleted.</p></div></div>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="next-steps">Next steps<a href="#next-steps" class="hash-link" aria-label="Direct link to Next steps" title="Direct link to Next steps" translate="no">​</a></h2>
 <ul>

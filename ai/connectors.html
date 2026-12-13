@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.2255fc62.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.da48492d.js" defer="defer"></script>
 <script src="/assets/js/main.66bd6154.js" defer="defer"></script>
 </head>
 <body>
@@ -34,7 +34,7 @@
 <li class="">Nowa AI asks for your approval before it runs a connector action, unless you turn on <strong>Auto-approve tools (all connectors)</strong>. See <a href="#approve-what-a-connector-does" class="">Approve what a connector does</a>.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="connect-supabase">Connect Supabase<a href="#connect-supabase" class="hash-link" aria-label="Direct link to Connect Supabase" title="Direct link to Connect Supabase" translate="no">​</a></h2>
-<p>Before you start, sign in to Nowa. Nowa AI reaches your Supabase project through Supabase&#x27;s own MCP server, with your permission.</p>
+<p>Before you start, sign in to Nowa.</p>
 <ol>
 <li class="">Click the Supabase icon in the chat field.</li>
 <li class="">Follow what Nowa asks for:<!-- -->
@@ -68,7 +68,7 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="connect-figma">Connect Figma<a href="#connect-figma" class="hash-link" aria-label="Direct link to Connect Figma" title="Direct link to Connect Figma" translate="no">​</a></h2>
 <ol>
 <li class="">Click the Figma icon in the chat field.</li>
-<li class="">If your Nowa account isn&#x27;t linked to Figma yet, a browser window opens. Approve access there. Nowa waits with <strong>Waiting for Authorization...</strong> for up to 2 minutes. If linking fails or times out, the dialog closes and says why, such as &quot;Authorization timed out. Please try again.&quot; Click <strong>Cancel</strong> to stop waiting.</li>
+<li class="">If your Nowa account isn&#x27;t linked to Figma yet, a browser window opens. Approve access there. Nowa shows <strong>Waiting for Authorization...</strong> until you do. If linking fails or times out, the dialog closes and says why, such as &quot;Authorization timed out. Please try again.&quot; Click <strong>Cancel</strong> to stop waiting.</li>
 <li class="">When the Figma icon turns on, switch to <strong>Agent</strong> mode and ask.</li>
 </ol>
 <p>With the connector on, Nowa AI can:</p>
@@ -93,7 +93,7 @@
 <p>One switch covers every connector in the project, whichever menu you use. Its check mark is highlighted while it&#x27;s on, and Nowa remembers the setting for the project on this device.</p>
 <div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"></path></svg></span>warning</div><div class="admonitionContent_BuS1"><p>With <strong>Auto-approve tools (all connectors)</strong> on, connector actions run without asking, including changes to your Supabase backend such as tables, policies and functions. Turn it on only when you trust the request.</p></div></div>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="turn-a-connector-off">Turn a connector off<a href="#turn-a-connector-off" class="hash-link" aria-label="Direct link to Turn a connector off" title="Direct link to Turn a connector off" translate="no">​</a></h2>
-<p>Click the connector&#x27;s icon, then <strong>Turn off MCP</strong>. Nowa AI stops sending that connector with your requests, so it can&#x27;t reach that service until you turn it on again.</p>
+<p>Click the connector&#x27;s icon, then <strong>Turn off MCP</strong>. Nowa AI can&#x27;t reach that service until you turn it on again.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="next-steps">Next steps<a href="#next-steps" class="hash-link" aria-label="Direct link to Next steps" title="Direct link to Next steps" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="/integrations/supabase/connect">Connect Supabase</a></li>

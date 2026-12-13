@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,n,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=n.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([i,n,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_t9ByiL3PTqP8dTa6nWoqjoygz7nIuKOjLPXig1rxm6C",{api_host:"https://us.i.posthog.com",id:"default"})</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"><link rel="stylesheet" href="/assets/css/styles.cfb09f84.css">
-<script src="/assets/js/runtime~main.2255fc62.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.da48492d.js" defer="defer"></script>
 <script src="/assets/js/main.66bd6154.js" defer="defer"></script>
 </head>
 <body>
@@ -46,7 +46,7 @@
 <p><strong>Add...</strong> lasts until you add something, click a row or leave the panel. In code mode, <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>O</kbd> opens <strong>Search for a file</strong> instead (see <a class="" href="/code/files">Manage project files</a>).</p>
 <p>Results come in groups, in the order <strong>Project</strong>, <strong>Assets</strong> and <strong>Packages</strong> (where Nowa&#x27;s and Flutter&#x27;s widgets are), with a count at the end of each heading. In a group, Nowa&#x27;s own picks come first, then the closest matches.</p>
 <p>Nowa highlights the first result as you type, and <kbd>Enter</kbd> acts on the highlighted row, so check it first. In a new project, for example, <code>button</code> highlights Nowa&#x27;s own <strong>Button</strong>.</p>
-<p>A group shows 100 rows, then a row such as <strong>Show all 250</strong>. With <strong>Widgets</strong> on, rows such as <strong>Show 3 more of other kinds</strong> and <strong>Show 2 private matches</strong> reveal what it hides. When nothing matches, the panel says <strong>No matches</strong>.</p>
+<p>A long group shows only its first rows, then a row such as <strong>Show all 250</strong>. With <strong>Widgets</strong> on, rows such as <strong>Show 3 more of other kinds</strong> and <strong>Show 2 private matches</strong> reveal what it hides. When nothing matches, the panel says <strong>No matches</strong>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="add-something-to-the-board">Add something to the board<a href="#add-something-to-the-board" class="hash-link" aria-label="Direct link to Add something to the board" title="Direct link to Add something to the board" translate="no">​</a></h2>
 <p>You need an open board, screen or component. Without one, Nowa says &quot;Open a screen, a component or a board to insert into&quot;.</p>
 <ol>
@@ -60,7 +60,7 @@
 <li class="">Right-click a row and choose <strong>Insert</strong>, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Enter</kbd> on it.</li>
 <li class="">Drag a row onto the board. The Library stays open and the board shows where it will land. See <a class="" href="/design/select-and-edit#where-a-dragged-widget-lands">where a dragged widget lands</a>.</li>
 </ul>
-<p>A double-click doesn&#x27;t add. The first click ends <strong>Add...</strong>, and the second opens the row if it has something to open.</p>
+<p>A double-click doesn&#x27;t add. It opens the row, if the row has something to open.</p>
 <p><strong>Insert</strong> works for widgets: your screens and components, and the widgets of Nowa, your packages and Flutter. To place an asset, drag it onto the board. See <a class="" href="/design/assets">Images, videos and other files</a>.</p>
 <p>If a widget needs a package your project doesn&#x27;t have yet, <strong>Add Missing Dependencies</strong> opens, before the widget lands when you insert it and right after the drop when you drag it. Click <strong>Add</strong> and Nowa adds the package.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="preview-a-row">Preview a row<a href="#preview-a-row" class="hash-link" aria-label="Direct link to Preview a row" title="Direct link to Preview a row" translate="no">​</a></h2>

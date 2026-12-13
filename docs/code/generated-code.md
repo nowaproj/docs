@@ -170,7 +170,7 @@ To add and use files, see [Images, videos and other files](../design/assets.md).
 - **Where files go.** Imported files go in `assets/`, or in the subfolder of `assets/` you clicked last (for a file, the folder it's in). **Upload assets...**, on a folder's right-click menu, uploads straight into that folder. Dragging a row onto another folder inside `assets/` moves the file.
 - **Upload Image**, when you choose an asset for a widget, saves the file in `assets/` and selects it.
 - **A pasted image** is saved as `assets/pasted_image_<id>`, with its own file extension, and Nowa places an Image widget where your pointer is.
-- **Images from AI.** Images that Nowa AI saves from your chat attachments, and images a connected external agent adds with `add_image_assets`, go in `assets/images/`.
+- **Images from AI.** Images that Nowa AI saves from your chat attachments, and images a connected external agent adds, go in `assets/images/`.
 - **`pubspec.yaml`.** Nowa lists under `flutter:` → `assets:` every folder of `assets/` that holds files, `assets/` itself included, at any depth, such as `assets/images/`. Whenever you import a file, pick a font or change a package, it adds new folders and drops `assets/` folders that are gone. Everything else you declared stays, such as other folders, single files and `path:` entries. A folder of only fonts isn't listed: fonts go under `fonts:`, as in [Fonts and icons](#fonts-and-icons).
 
 ## Translations {#localization}

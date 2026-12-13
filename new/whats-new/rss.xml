@@ -4,11 +4,48 @@
         <title>Nowa: What's new</title>
         <link>https://docs.nowa.dev/new/whats-new</link>
         <description>New features and enhancements in each version of Nowa.</description>
-        <lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Copyright © 2026 Nowa. All rights reserved</copyright>
+        <item>
+            <title><![CDATA[Nowa 3.18.1: Introducing Nowa MCP]]></title>
+            <link>https://docs.nowa.dev/new/whats-new/3-18-1</link>
+            <guid>https://docs.nowa.dev/new/whats-new/3-18-1</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Connect Claude, ChatGPT, Cursor or VS Code to Nowa with one link, sign in, and watch your agent design and build your app right on your board.]]></description>
+            <content:encoded><![CDATA[<p>With Nowa 3.18.1, the AI agent you already use can build your app in Nowa, right from your browser or the desktop app. Connect Claude, ChatGPT, Cursor or VS Code with one link, sign in, and watch your board update as it works. 🚀</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-introducing-nowa-mcp">🔌 Introducing Nowa MCP<a href="https://docs.nowa.dev/new/whats-new/3-18-1#-introducing-nowa-mcp" class="hash-link" aria-label="Direct link to 🔌 Introducing Nowa MCP" title="Direct link to 🔌 Introducing Nowa MCP" translate="no">​</a></h2>
+<p>Already chatting with Claude or ChatGPT, or coding with Cursor or VS Code? Now you can connect them to Nowa and ask them to design and build your app. Until now, this needed the desktop app and was open to a few accounts only. Nowa MCP is open to everyone and works in the web version of Nowa too, so you don't need the desktop app.</p>
+<p>MCP is the standard way AI agents connect to other apps. Nowa MCP gives your agent Nowa's own tools and building rules, so what it builds stays visual: every screen lands on your board, ready for you to keep editing by hand.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="connect-in-a-minute">Connect in a minute<a href="https://docs.nowa.dev/new/whats-new/3-18-1#connect-in-a-minute" class="hash-link" aria-label="Direct link to Connect in a minute" title="Direct link to Connect in a minute" translate="no">​</a></h3>
+<p>Open a project, start a new chat and click <strong>Connect your AI agent</strong> above the chat field. Copy the link, <code>https://mcp.nowa.dev/mcp</code>, then pick your agent to see its steps: one command for Claude Code or Codex, a one-click <strong>Add to Cursor</strong> or <strong>Install in VS Code</strong>, or the connector settings of the Claude and ChatGPT apps. Then sign in with your Nowa account. There are no API keys to copy or keep safe. The steps for every agent are in <a class="" href="https://docs.nowa.dev/ai/external-agent">Connect your own AI agent</a>.</p>
+<p><img decoding="async" loading="lazy" alt="The Connect your AI agent dialog: the Nowa MCP link https://mcp.nowa.dev/mcp is highlighted as One URL for every agent, the list of agents (Claude, ChatGPT, Cursor, VS Code and Other) as Pick your agent, and the Claude Code and Claude app steps as Steps for each app." src="https://docs.nowa.dev/assets/images/3.18.1-connect-agent-c144522184b56cef011ae0ba846550a6.png" width="1022" height="769" class="img_ev3q"></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="watch-it-build-on-your-board">Watch it build on your board<a href="https://docs.nowa.dev/new/whats-new/3-18-1#watch-it-build-on-your-board" class="hash-link" aria-label="Direct link to Watch it build on your board" title="Direct link to Watch it build on your board" translate="no">​</a></h3>
+<p>Now ask your agent what you want, for example: "Open my coffee shop app in Nowa and add a Favorites screen with an empty state." It opens the project in your Nowa window, writes the code and places each new screen on your board, with its states side by side. Change a component, and every screen that uses it updates right away, like the hearts in this video.</p>
+<video controls="" playsinline="" preload="metadata" width="100%" poster="/videos/whats-new/3.18.1-nowa-mcp.jpg"><source src="/videos/whats-new/3.18.1-nowa-mcp.mp4" type="video/mp4"></video>
+<ul>
+<li class=""><strong>Any agent, one link.</strong> Claude Code, the Claude app on desktop and web, ChatGPT, Codex, Cursor, VS Code with Copilot, and any app that can add an MCP server, like Gemini CLI, Windsurf or Zed.</li>
+<li class=""><strong>Cloud and local projects.</strong> Your agent works on your cloud projects from the web app or the desktop app, and on your local projects from the desktop app.</li>
+<li class=""><strong>Built the Nowa way.</strong> Your agent follows Nowa's building rules and your <strong>Custom Instructions</strong>, so its code stays easy to edit on your board.</li>
+<li class=""><strong>Part of every plan.</strong> You get 40 agent calls a day on the free Starter plan, 400 on Launch and 1,000 on Scale. The dialog shows how many you have left.</li>
+</ul>
+<p>Keep Nowa open while your agent works, signed in with the same account, because your agent builds in the project open in that window. When Nowa is closed, your agent can still list your projects and read your cloud projects' files.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-more-instant-and-thinking-on-every-plan">🔋 More Instant and Thinking on every plan<a href="https://docs.nowa.dev/new/whats-new/3-18-1#-more-instant-and-thinking-on-every-plan" class="hash-link" aria-label="Direct link to 🔋 More Instant and Thinking on every plan" title="Direct link to 🔋 More Instant and Thinking on every plan" translate="no">​</a></h2>
+<p>You now get a lot more Nowa AI at <strong>Instant</strong> and <strong>Thinking</strong> out of the same plan. Your credits go further, so you can keep building longer before you need a top-up or wait for your reset.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-your-android-and-ios-settings-stay-yours">📱 Your Android and iOS settings stay yours<a href="https://docs.nowa.dev/new/whats-new/3-18-1#-your-android-and-ios-settings-stay-yours" class="hash-link" aria-label="Direct link to 📱 Your Android and iOS settings stay yours" title="Direct link to 📱 Your Android and iOS settings stay yours" translate="no">​</a></h2>
+<p>Turning on Firebase, push notifications, Google Maps, Deep Links, Google Sign-In or AdMob no longer undoes the changes you made to your app's Android and iOS files. Nowa now adds or removes only the lines each one needs and leaves your own settings, keys and code where they are, so you can tune your app without worrying that the next switch will reset it.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-updates-the-moment-they-happen">⚡ Updates the moment they happen<a href="https://docs.nowa.dev/new/whats-new/3-18-1#-updates-the-moment-they-happen" class="hash-link" aria-label="Direct link to ⚡ Updates the moment they happen" title="Direct link to ⚡ Updates the moment they happen" translate="no">​</a></h2>
+<p>Your credits, plan, support replies, announcements and comments now update as soon as something changes. Top up your credits and the new balance shows right away, and a reply from our team appears without waiting for Nowa to check again.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-a-fresh-chat-every-time-you-open-a-project">💬 A fresh chat every time you open a project<a href="https://docs.nowa.dev/new/whats-new/3-18-1#-a-fresh-chat-every-time-you-open-a-project" class="hash-link" aria-label="Direct link to 💬 A fresh chat every time you open a project" title="Direct link to 💬 A fresh chat every time you open a project" translate="no">​</a></h2>
+<p>Opening a project now starts a new chat, so Nowa AI begins with a clean slate. Your past chats are one click away under <strong>Chat history</strong>, the clock icon at the top of the chat.</p>
+<hr>
+<p>That's the big stuff! 📋 For every fix and smaller improvement in this release, see the <a class="" href="https://docs.nowa.dev/new/change-log#3181-9-december-2026">3.18.1 changelog</a>.</p>
+<p>➡️ We'd love to hear what you build with your own agent and Nowa MCP. Click <strong>?</strong> at the bottom of the left sidebar and choose <strong>Support</strong> to message us, or email us at <code>team@nowa.dev</code>. Happy building!</p>]]></content:encoded>
+            <category>Nowa AI</category>
+            <category>Code and Git</category>
+        </item>
         <item>
             <title><![CDATA[Nowa 3.18: Package Widgets on Your Board and Flutter 3.50.1]]></title>
             <link>https://docs.nowa.dev/new/whats-new/3-18</link>
@@ -41,7 +78,7 @@
 <li class=""><strong>Git, by asking.</strong> Ask Nowa AI to "commit my changes", "show my last 3 commits" or "revert my last commit". It can show your history and changes, commit, switch branches and revert a commit. Discarding changes, deleting branches, pushing and pulling stay with you, in the <strong>Git</strong> panel. See <a class="" href="https://docs.nowa.dev/code/git">Use Git</a>.</li>
 </ul>
 <p><strong>Deep Thinking</strong>, the level for big features and tricky logic, now runs on Google's Gemini 4 Neon. It uses more credits per step than before.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-faster-to-open-on-the-web-and-in-the-cloud">⚡ Faster to open, on the web and in the cloud<a href="https://docs.nowa.dev/new/whats-new/3-18#-faster-to-open-on-the-web-and-in-the-cloud" class="hash-link" aria-label="Direct link to ⚡ Faster to open, on the web and in the cloud" title="Direct link to ��⚡ Faster to open, on the web and in the cloud" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-faster-to-open-on-the-web-and-in-the-cloud">⚡ Faster to open, on the web and in the cloud<a href="https://docs.nowa.dev/new/whats-new/3-18#-faster-to-open-on-the-web-and-in-the-cloud" class="hash-link" aria-label="Direct link to ⚡ Faster to open, on the web and in the cloud" title="Direct link to ⚡ Faster to open, on the web and in the cloud" translate="no">​</a></h2>
 <p>Nowa on the web now keeps what it has already downloaded, so when you come back, it opens in about 2 seconds instead of 5 to 9, in our tests. Cloud projects open faster too, big ones above all: Nowa gets your folders and settings in one go and checks your code once everything has loaded, instead of after every file.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-whats-new-right-inside-nowa">📰 What's new, right inside Nowa<a href="https://docs.nowa.dev/new/whats-new/3-18#-whats-new-right-inside-nowa" class="hash-link" aria-label="Direct link to 📰 What's new, right inside Nowa" title="Direct link to 📰 What's new, right inside Nowa" translate="no">​</a></h2>
 <p>When a new version arrives, click <strong>Read more</strong> on its banner to read the release notes right inside Nowa, with the video playing in place. <strong>Open in browser</strong> takes you to this page. A banner you close now stays closed on all your devices.</p>
@@ -1053,36 +1090,6 @@ New screens <strong>show up on your board automatically</strong> as Agent 4 adds
 <li class="">🛠️ We've got <strong>another big Nowa update</strong> in the works to make building even smoother. More on that soon! 🔜</li>
 </ul>
 <p>➡️ If you've built something in Nowa and want us to take a look, just let us know — we'd love to see it! Or click the <strong>? icon</strong> to chat with us directly, or email us at <code>team@nowa.dev</code>.</p>]]></content:encoded>
-            <category>Nowa AI</category>
-        </item>
-        <item>
-            <title><![CDATA[Nowa 3.7.3: Localisation support]]></title>
-            <link>https://docs.nowa.dev/new/whats-new/3-7-3</link>
-            <guid>https://docs.nowa.dev/new/whats-new/3-7-3</guid>
-            <pubDate>Sun, 26 Apr 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Nowa 3.7.3 brings localisation support, AI font downloads, and smarter package conflict handling — making it easier to ship apps in multiple languages and match designs pixel-perfect.]]></description>
-            <content:encoded><![CDATA[<p>Nowa 3.7.3 brings <strong>localisation support</strong>, <strong>AI font downloads</strong>, and <strong>smarter package conflict handling</strong> — making it easier to ship apps in multiple languages and match designs pixel-perfect.</p>
-<p>📋 Check all the details of this release in the <a class="" href="https://docs.nowa.dev/new/change-log#373-26-april-2026">changelog</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-in-this-version-"><strong>New in This Version ✨</strong><a href="https://docs.nowa.dev/new/whats-new/3-7-3#new-in-this-version-" class="hash-link" aria-label="Direct link to new-in-this-version-" title="Direct link to new-in-this-version-" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>🌍 <strong>Localisation Support</strong>
-You asked, we delivered! You can now make your app run in <strong>multiple languages</strong> with ease. Just ask Nowa AI to set it up and it'll handle everything for you, end to end.</p>
-</li>
-<li class="">
-<p>🔤 <strong>AI Can Now Download Fonts</strong>
-Ask Nowa AI to set any font you want, and if it's not already in your project, it'll <strong>download and set it up automatically</strong>. Super handy when you're importing designs from Figma or other tools and want Nowa AI to match them pixel-perfect.</p>
-</li>
-<li class="">
-<p>📦 <strong>Smarter Package Conflict Handling</strong>
-Another upgrade to our packaging system! If packages are clashing, Nowa AI now <strong>detects and resolves the conflict automatically</strong>, so you can stay focused on the big picture instead of digging through dependency errors.</p>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="more-updates-"><strong>More Updates 📢</strong><a href="https://docs.nowa.dev/new/whats-new/3-7-3#more-updates-" class="hash-link" aria-label="Direct link to more-updates-" title="Direct link to more-updates-" translate="no">​</a></h2>
-<ul>
-<li class="">📱 <strong>Nowa GO is already rolling out in batches!</strong> If you haven't signed up yet and want to give it a shot, now's the time. Build on your phone or tablet, anywhere you go.</li>
-</ul>
-<p>➡️ If you face any issue, click the <strong>? icon</strong> to chat with us directly, or email us at <code>team@nowa.dev</code>.</p>]]></content:encoded>
             <category>Nowa AI</category>
         </item>
     </channel>

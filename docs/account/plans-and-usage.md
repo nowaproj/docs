@@ -20,7 +20,7 @@ These features depend on your plan. If yours doesn't include one, Nowa usually t
 | Your own domain for the web version | **Custom Domain** shows **Premium**. | [Publish to the web](../publish/web.md) |
 | Android and iOS builds | Their rows in the **Deploy** menu show **Premium**. | [Get ready to publish](../publish/index.md) |
 | Premium templates | Adding a template marked **Premium** opens **Time to level up**. | [Start from a template](../design/templates.md) |
-| Connecting your own AI agent (desktop app) | **Connect External Agent** doesn't show in the **⋮** menu of the **Assistant** panel. It's open to a few accounts for now, and its dialog shows how many calls your plan has left. | [Connect your own AI agent](../ai/external-agent.md) |
+| Connecting your own AI agent | Your agent can't connect to Nowa. It's open to a few accounts for now, and the **Connect your AI agent** dialog shows how many calls your plan has left. | [Connect your own AI agent](../ai/external-agent.md) |
 
 The [desktop app](../get-started/desktop-app.md) itself is free on every plan, so you can install it whichever plan you're on.
 

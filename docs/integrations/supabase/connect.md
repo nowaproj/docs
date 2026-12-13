@@ -130,6 +130,8 @@ The **More** menu (⋯) at the top of the tab has these items:
 | **Set up backend** | Builds the backend that came with a project on your Supabase project. It appears when the project has migration files (saved instructions that build your tables). |
 | **Disconnect** | Removes Supabase from the project. See [Disconnect Supabase](backend.md#disconnect-supabase). |
 
+![The Supabase tab of the Data panel after connecting: the search field, the Auth group reading Not signed in with signIn, signUp and signOut, Queries with getAllProfiles (SELECT badge) and updateProfiles (UPDATE badge), and Storage with uploadFile. The More menu (⋯) is open and highlighted, with Open Supabase, Tables, Change API keys, Pull backend files and Disconnect, and the Run button that appears on the pointed-at getAllProfiles is highlighted too.](/img/docs/integrations/integrations-supabase-connect-2.png)
+
 ## See your tables
 
 Click **More** (⋯), then **Tables**. A page headed **Supabase Setup** opens with a read-only list of your Supabase tables and their column names, which is handy when you want a column's exact name. Click the back arrow to return.

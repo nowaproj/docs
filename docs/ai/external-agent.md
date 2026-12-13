@@ -53,7 +53,23 @@ The Codex command adds the server and signs you in:
 codex mcp add nowa --url https://mcp.nowa.dev/mcp && codex mcp login nowa
 ```
 
-If **Add to Cursor** or **Install in VS Code** doesn't open the app, the dialog says "The link didn't open. Install the app, or add the URL in its MCP settings." Install the app, or add `https://mcp.nowa.dev/mcp` in its MCP settings yourself.
+If **Add to Cursor** or **Install in VS Code** doesn't open the app, the dialog says "The link didn't open. Install the app, or add the URL in its MCP settings." Install the app, or add `https://mcp.nowa.dev/mcp` in its MCP settings yourself, as in [Add Nowa to Cursor by hand](#add-nowa-to-cursor).
+
+### Add Nowa to Cursor by hand {#add-nowa-to-cursor}
+
+Cursor reads MCP servers from a settings file: `~/.cursor/mcp.json` in your home folder for every project, or `.cursor/mcp.json` inside one project. Add Nowa under `mcpServers`:
+
+```json
+{
+  "mcpServers": {
+    "nowa": {
+      "url": "https://mcp.nowa.dev/mcp"
+    }
+  }
+}
+```
+
+If the file already lists other servers, add the `nowa` entry next to them. Then click **Connect** beside Nowa in Cursor's **Settings › Tools & MCP** and sign in. See [Cursor's MCP docs](https://cursor.com/docs/mcp).
 
 ## Where your agent works
 
@@ -115,7 +131,7 @@ Some parts of Nowa AI's chat aren't available to a connected agent: tasks, clari
 
 ## Local MCP (desktop app)
 
-Some accounts also have Local MCP, a server that the desktop app runs on your own computer. In the desktop app, these accounts see **Nowa MCP** and **Local MCP** tabs at the top of the dialog. Local MCP has its own URL and commands, and your agent has to run on the same computer. Its URL holds a key to your projects, so keep it out of shared configs, such as a project folder you share through Git.
+Some accounts also have Local MCP, a server that the desktop app runs on your own computer. In the desktop app, these accounts see **Nowa MCP** and **Local MCP** tabs at the top of the dialog. Local MCP has its own URL and commands, and your agent has to run on the same computer. Only the coding agents have steps there (Claude Code, Codex, Cursor, VS Code and other MCP clients), and there's no sign-in, because the URL holds a key to your projects. Keep that URL out of shared configs, such as a project folder you share through Git.
 
 If the dialog says "The server is not running. Port 4680 may be in use; free it and restart Nowa.", another program is using port 4680, the numbered connection point Nowa needs on your computer. Close that program, then restart Nowa.
 

@@ -69,7 +69,7 @@ A Stream source, such as a Firestore `snapshots` query or a Supabase stream, kee
 
 ## See it on the board and in Play
 
-On the board, Nowa never sends your API requests, so designing can't change your live data. A request with a **Model** shows placeholder values built from the model instead: text appears as `[title]`, a list shows three items, and images show a picture placeholder. That way you can design the layout before any real data arrives.
+On the board, Nowa never sends your API requests, so designing can't change your live data. A request with a **Model** shows placeholder values built from the model instead: text appears as `[title]`, a list shows three items with numbered text, such as `[title 0]`, `[title 1]` and `[title 2]`, and images show a picture placeholder. That way you can design the layout before any real data arrives.
 
 Press **Play** on the screen to load real data, or **Run** the app. To load the data again, for example to see a new random picture, click **Stop**, then **Play** again. See [Play your app on the board](../test/instant-play.md) and [Run your app](../test/run.md).
 

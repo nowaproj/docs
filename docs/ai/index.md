@@ -17,7 +17,7 @@ The panel has three parts:
 
 - **Header**: the **Chat history** icon (the clock) on the left opens your past sessions and shows a dot while other chats run. Next to it is **AI Assistant**, or the name Nowa AI gives your session once it gets going (a session is one conversation). **+** (**New chat**) starts a new session, even while Nowa AI is busy. **⋮** (**Options**) opens **Custom Instructions**.
 - **Conversation**: your messages, Nowa AI's replies, and a line that shows what it's doing, then sums up its steps.
-- **Chat field**: where you type. Under it are the mode chip (it shows the mode and the thinking level, like **Agent · Thinking**), **+** (**Add context**), the Supabase and Figma connector icons, and **Send**. In a new chat, **Connect your AI agent** above it is where you [connect your own agent](external-agent.md).
+- **Chat field**: where you type. In an empty chat, **Connect your AI agent** sits above it (see [Connect your own AI agent](external-agent.md)). Under it are the mode chip (it shows the mode and the thinking level, like **Agent · Thinking**), **+** (**Add context**), the Supabase and Figma connector icons, and **Send**.
 
 :::note
 You can try the editor in the [playground](../get-started/playground.md) without an account, but Nowa AI needs one. The first time you send a message there, Nowa asks you to sign in.
@@ -88,7 +88,7 @@ You'll also meet Nowa AI outside the panel, usually right where you need a hand.
 - **Errors**: **Fix with AI** appears when the embedded preview can't start or a web deployment fails, and **Explain with AI** appears on a failed build step. Each sends the problem to the chat, so you don't have to copy the log yourself. For a failed build, Nowa AI reads the whole build log on its own. See [Run your app](../test/run.md) and [Build history and logs](../publish/builds.md).
 - **Supabase backend setup**: when a template's backend is ready, **Connect app with AI** opens the **Assistant** panel, turns on the Supabase connector and sends a ready-made prompt. If setup stopped, the button is **Fix with AI**. See [Manage your Supabase backend](../integrations/supabase/backend.md).
 - **Your phone**: the mobile layout has its own AI chat. See [Use Nowa on your phone](../get-started/mobile.md).
-- **Your own agent**: Claude, ChatGPT, Cursor and other agents can build in Nowa too. See [Connect your own AI agent](external-agent.md).
+- **Your own agent**: Claude, ChatGPT, Cursor, VS Code and other agents can build in Nowa too, with Nowa MCP, on the web or in the desktop app. See [Connect your own AI agent](external-agent.md).
 
 ## Usage and credits
 

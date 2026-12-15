@@ -4,11 +4,47 @@
         <title>Nowa: What's new</title>
         <link>https://docs.nowa.dev/new/whats-new</link>
         <description>New features and enhancements in each version of Nowa.</description>
-        <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Copyright © 2026 Nowa. All rights reserved</copyright>
+        <item>
+            <title><![CDATA[Nowa 3.19: Introducing Live Collaboration]]></title>
+            <link>https://docs.nowa.dev/new/whats-new/3-19</link>
+            <guid>https://docs.nowa.dev/new/whats-new/3-19</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Build your app together with your team in the same project, at the same time. See who's there, where they point and what they change, as it happens.]]></description>
+            <content:encoded><![CDATA[<p>With Nowa 3.19, your whole team can work on the same project at the same time. Open it together and every change shows up on everyone's board as it's made, with a name on every pointer, so you always know who's doing what. 🚀</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-introducing-live-collaboration">👥 Introducing Live Collaboration<a href="https://docs.nowa.dev/new/whats-new/3-19#-introducing-live-collaboration" class="hash-link" aria-label="Direct link to 👥 Introducing Live Collaboration" title="Direct link to 👥 Introducing Live Collaboration" translate="no">​</a></h2>
+<p>You and your teammates can now open the same cloud project and build it side by side, from the web app or the desktop app. There's nothing to turn on: invite your teammates to a workspace (see <a class="" href="https://docs.nowa.dev/account/workspaces#invite-people">Invite people</a>), and when two of you open the same project, you're working together.</p>
+<video controls="" playsinline="" preload="metadata" width="100%" poster="/videos/whats-new/3.19-live-collaboration.jpg"><source src="/videos/whats-new/3.19-live-collaboration.mp4" type="video/mp4"></video>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="see-whos-there-and-what-theyre-doing">See who's there and what they're doing<a href="https://docs.nowa.dev/new/whats-new/3-19#see-whos-there-and-what-theyre-doing" class="hash-link" aria-label="Direct link to See who's there and what they're doing" title="Direct link to See who's there and what they're doing" translate="no">​</a></h3>
+<p>Everyone in the project shows up as a colored avatar in the top bar. On the board, you see each person's pointer with their name, and an outline in their color around what they've selected. So before you change a widget, you can tell if someone else is already on it.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="watch-every-change-as-it-happens">Watch every change as it happens<a href="https://docs.nowa.dev/new/whats-new/3-19#watch-every-change-as-it-happens" class="hash-link" aria-label="Direct link to Watch every change as it happens" title="Direct link to Watch every change as it happens" translate="no">​</a></h3>
+<p>When your teammate types a new headline, you see it change letter by letter. When they drag a widget, it moves on your board too. And you can keep working while they do: your own selection stays where it is when someone else saves the screen you're on.</p>
+<p>If two of you change the same file at the same moment, Nowa keeps both changes when they touch different parts of it. When they can't both stay, the first save wins, and Nowa tells the other person whose change it was, like "Lina saved home_page.dart first, so your unsaved change to it was replaced with theirs."</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="follow-along">Follow along<a href="https://docs.nowa.dev/new/whats-new/3-19#follow-along" class="hash-link" aria-label="Direct link to Follow along" title="Direct link to Follow along" translate="no">​</a></h3>
+<p>Want to see what your teammate is looking at? Click their avatar in the top bar to follow them. Your board then shows what theirs shows, with <strong>Following Lina</strong> around it, as they move from screen to screen. It's handy when someone walks you through a design. Click or scroll your board to take it back.</p>
+<p><img decoding="async" loading="lazy" alt="The top bar of a project open with a teammate: Lina&amp;#39;s avatar is highlighted with &amp;quot;Who&amp;#39;s here · click to follow&amp;quot;, with its &amp;quot;Follow Lina&amp;quot; tooltip, and Lina&amp;#39;s named pointer on the coffee shop home screen below." src="https://docs.nowa.dev/assets/images/3.19-follow-7ef5f97f7c169da74fb1afe0aebec1a7.png" width="1116" height="520" class="img_ev3q"></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="made-for-real-teamwork">Made for real teamwork<a href="https://docs.nowa.dev/new/whats-new/3-19#made-for-real-teamwork" class="hash-link" aria-label="Direct link to Made for real teamwork" title="Direct link to Made for real teamwork" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>Works with your local projects too.</strong> In the desktop app, open a local project in two windows and they stay in sync. Changes you make in VS Code or with Git show up in every window, too.</li>
+<li class=""><strong>Everyone stays up to date.</strong> When someone pulls changes or switches branches, the rest of the team sees the new files right away.</li>
+<li class=""><strong>Picks up where you left off.</strong> If your connection drops, Nowa reconnects by itself and catches up on what changed, without reloading the project.</li>
+</ul>
+<p>Live Collaboration needs Nowa 3.19 or later for everyone on the project. The web app already has it, so if you use the desktop app, make sure it's up to date.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-see-what-went-wrong-even-when-your-app-handles-it">🔎 See what went wrong, even when your app handles it<a href="https://docs.nowa.dev/new/whats-new/3-19#-see-what-went-wrong-even-when-your-app-handles-it" class="hash-link" aria-label="Direct link to 🔎 See what went wrong, even when your app handles it" title="Direct link to 🔎 See what went wrong, even when your app handles it" translate="no">​</a></h2>
+<p>When something fails in your app, like a Supabase call that's refused, your app often catches it and shows its own error screen. Until now, that left the <strong>Console</strong> empty, so you, and Nowa AI, had to guess what happened. Now, while you play your app on the board or in <strong>Instant play</strong>, every error your app meets shows in <strong>Logs</strong>, once per run, with the code it came from. Ask Nowa AI to fix it, and it can read the real error instead of guessing.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-git-changes-that-are-easy-to-read">🔀 Git changes that are easy to read<a href="https://docs.nowa.dev/new/whats-new/3-19#-git-changes-that-are-easy-to-read" class="hash-link" aria-label="Direct link to 🔀 Git changes that are easy to read" title="Direct link to 🔀 Git changes that are easy to read" translate="no">​</a></h2>
+<p>When you open a changed file from the <strong>Git</strong> panel, the diff now reads like a proper diff. Unchanged code folds away behind <strong>Show N unchanged lines</strong>, each line shows its old and new line number, and changed lines are tinted across the whole width. The view opens on the first change and keeps its place when Git refreshes, and <strong>Open file</strong> takes you to the exact spot you're reading.</p>
+<hr>
+<p>That's the big stuff! 📋 For every fix and smaller improvement in this release, see the <a class="" href="https://docs.nowa.dev/new/change-log#3190-14-december-2026">3.19.0 changelog</a>.</p>
+<p>➡️ We'd love to hear how building together works for your team. Click <strong>?</strong> at the bottom of the left sidebar and choose <strong>Support</strong> to message us, or email us at <code>team@nowa.dev</code>. Happy building!</p>]]></content:encoded>
+            <category>Design</category>
+            <category>Code and Git</category>
+            <category>Account and teams</category>
+        </item>
         <item>
             <title><![CDATA[Nowa 3.18.1: Introducing Nowa MCP]]></title>
             <link>https://docs.nowa.dev/new/whats-new/3-18-1</link>
@@ -23,7 +59,7 @@
 <p>Open a project, start a new chat and click <strong>Connect your AI agent</strong> above the chat field. Copy the link, <code>https://mcp.nowa.dev/mcp</code>, then pick your agent to see its steps: one command for Claude Code or Codex, a one-click <strong>Add to Cursor</strong> or <strong>Install in VS Code</strong>, or the connector settings of the Claude and ChatGPT apps. Then sign in with your Nowa account. There are no API keys to copy or keep safe. The steps for every agent are in <a class="" href="https://docs.nowa.dev/ai/external-agent">Connect your own AI agent</a>.</p>
 <p><img decoding="async" loading="lazy" alt="The Connect your AI agent dialog: the Nowa MCP link https://mcp.nowa.dev/mcp is highlighted as One URL for every agent, the list of agents (Claude, ChatGPT, Cursor, VS Code and Other) as Pick your agent, and the Claude Code and Claude app steps as Steps for each app." src="https://docs.nowa.dev/assets/images/3.18.1-connect-agent-c144522184b56cef011ae0ba846550a6.png" width="1022" height="769" class="img_ev3q"></p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="watch-it-build-on-your-board">Watch it build on your board<a href="https://docs.nowa.dev/new/whats-new/3-18-1#watch-it-build-on-your-board" class="hash-link" aria-label="Direct link to Watch it build on your board" title="Direct link to Watch it build on your board" translate="no">​</a></h3>
-<p>Now ask your agent what you want, for example: "Open my coffee shop app in Nowa and add a Favorites screen with an empty state." It opens the project in your Nowa window, writes the code and places each new screen on your board, with its states side by side. Change a component, and every screen that uses it updates right away, like the hearts in this video.</p>
+<p>Now ask your agent what you want. In this video, we type into Claude Code: "In my Nowa coffee shop app, add a heart button to each drink tile and a Favorites screen with an empty state." It opens the project in your Nowa window, writes the code, and you see each change land on your board: the arrow on the drink tile turns into a heart on every screen that uses it, then the new Favorites screen shows up with its Full and Empty states side by side.</p>
 <video controls="" playsinline="" preload="metadata" width="100%" poster="/videos/whats-new/3.18.1-nowa-mcp.jpg"><source src="/videos/whats-new/3.18.1-nowa-mcp.mp4" type="video/mp4"></video>
 <ul>
 <li class=""><strong>Any agent, one link.</strong> Claude Code, the Claude app on desktop and web, ChatGPT, Codex, Cursor, VS Code with Copilot, and any app that can add an MCP server, like Gemini CLI, Windsurf or Zed.</li>
@@ -187,7 +223,7 @@
 <p>Click <strong>Comment</strong>, or press <strong>C</strong>, then click anywhere on your app to leave a note exactly where it belongs. For a second opinion, click <strong>Share</strong> to copy a link to your app. The people on your project can open it in their browser, try your app and add their own comments, and if your project is public, anyone with the link can try it.</p>
 <p>Every comment stays in your project, so nothing gets lost in chats or emails. <strong>Resolve</strong> a comment once it's handled, or click <strong>Fix with AI</strong> and let Nowa AI make the change it asks for.</p>
 <p><img decoding="async" loading="lazy" alt="Instant play with Comment turned on: two numbered pins sit on the running app, and the Comments panel beside it lists each note with Fix with AI and Resolve. Comment and Share are highlighted in the top bar" src="https://docs.nowa.dev/assets/images/3.16.1-comments-8e04ce9e69540fb37c8c2cec6123743d.png" width="1600" height="1078" class="img_ev3q"></p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="️-all-your-data-in-one-panel">🗂️ All your data in one panel<a href="https://docs.nowa.dev/new/whats-new/3-16-1#%EF%B8%8F-all-your-data-in-one-panel" class="hash-link" aria-label="Direct link to 🗂️ All your data in one panel" title="Direct link to 🗂️ All your data in one panel" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="️-all-your-data-in-one-panel">🗂️ All your data in one panel<a href="https://docs.nowa.dev/new/whats-new/3-16-1#%EF%B8%8F-all-your-data-in-one-panel" class="hash-link" aria-label="Direct link to 🗂️ All your data in one panel" title="Direct link to ���🗂️ All your data in one panel" translate="no">​</a></h2>
 <p><strong>Api</strong>, <strong>Firestore</strong> and <strong>Supabase</strong> now live together in the new <strong>Data</strong> panel in the left sidebar, one tab each, and it opens on the tab you used last. Every tab works the same way: search to find what you need, connect right from the tab when something isn't connected yet, and point at an API request or a Supabase query or function to run it straight from the list.</p>
 <p><img decoding="async" loading="lazy" alt="The Data panel in the left sidebar, with its Api, Firestore and Supabase tabs, the search field, and the Run request button on a request highlighted" src="https://docs.nowa.dev/assets/images/3.16.1-data-panel-8cfff61b6e655313c245b8f96dfd0caf.png" width="1400" height="676" class="img_ev3q"></p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-help-right-where-you-look-for-it">🧭 Help, right where you look for it<a href="https://docs.nowa.dev/new/whats-new/3-16-1#-help-right-where-you-look-for-it" class="hash-link" aria-label="Direct link to 🧭 Help, right where you look for it" title="Direct link to 🧭 Help, right where you look for it" translate="no">​</a></h2>
@@ -1047,50 +1083,6 @@ If a preview ever hits a snag, just <strong>restart it and keep going</strong> i
 </ul>
 <p>➡️ Built something in Nowa you're proud of? Show us — we love seeing what you make! Or click the <strong>? icon</strong> to chat with us directly, or email us at <code>team@nowa.dev</code>.</p>]]></content:encoded>
             <category>Preview and test</category>
-        </item>
-        <item>
-            <title><![CDATA[Nowa 3.8: Meet Nowa Agent 4]]></title>
-            <link>https://docs.nowa.dev/new/whats-new/3-8</link>
-            <guid>https://docs.nowa.dev/new/whats-new/3-8</guid>
-            <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Nowa 3.8 is here, and it's a big one! Say hello to Nowa Agent 4, our best AI agent ever. It runs multiple agents in parallel to take on longer, more complex tasks, consumes fewer credits, and now drops your new screens onto the board automatically.]]></description>
-            <content:encoded><![CDATA[<p>Nowa 3.8 is here, and it's a big one! 🚀 Say hello to <strong>Nowa Agent 4</strong>, our best AI agent ever. It runs <strong>multiple agents in parallel</strong> to take on longer, more complex tasks, <strong>consumes fewer credits</strong>, and now drops your <strong>new screens onto the board automatically</strong>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-in-this-version-"><strong>New in This Version ✨</strong><a href="https://docs.nowa.dev/new/whats-new/3-8#new-in-this-version-" class="hash-link" aria-label="Direct link to new-in-this-version-" title="Direct link to new-in-this-version-" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>🤖 <strong>Meet Nowa Agent 4</strong>
-Our brand new AI agent works very differently from the previous ones. Instead of one agent doing everything, it can now run <strong>multiple agents in parallel</strong> on your project at once. That means it can take on longer, more complex tasks and still stay precise, while you keep full visual control.</p>
-</li>
-<li class="">
-<p>🎯 <strong>Better Results</strong>
-Agent 4 does noticeably better on things like <strong>multi-screen generation, complex bug fixing, advanced designs, and tricky logic</strong>. It can work for longer and split the work across subagents to get there.</p>
-</li>
-<li class="">
-<p>🪙 <strong>Fewer Credits</strong>
-It now handles <strong>reading and writing with separate agents</strong> instead of one. That makes it more efficient and brings your costs down.</p>
-</li>
-<li class="">
-<p>⚙️ <strong>Works with Platform Files</strong>
-Agent 4 can now touch <strong>platform files</strong>, not just Dart files. So it can <strong>set permissions, manage packages, and more</strong> — and you don't have to do that by hand anymore.</p>
-</li>
-<li class="">
-<p>⚡ <strong>Faster "Instant" Tasks</strong>
-Instant is now up to <strong>5x faster</strong>, and uses at least <strong>2x fewer credits</strong> than before.</p>
-</li>
-<li class="">
-<p>✅ <strong>See What the AI Did, Right Away</strong>
-New screens <strong>show up on your board automatically</strong> as Agent 4 adds them — no more dragging and dropping. 👀</p>
-</li>
-</ul>
-<blockquote>
-<p>⚠️ <strong>Heads up:</strong> You might lose access to your previous AI conversation history with this update. We recommend <strong>starting a new chat</strong>. If you need to fetch a previous history, just let us know.</p>
-</blockquote>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-coming-next-"><strong>What's Coming Next 🔮</strong><a href="https://docs.nowa.dev/new/whats-new/3-8#whats-coming-next-" class="hash-link" aria-label="Direct link to whats-coming-next-" title="Direct link to whats-coming-next-" translate="no">​</a></h2>
-<ul>
-<li class="">🛠️ We've got <strong>another big Nowa update</strong> in the works to make building even smoother. More on that soon! 🔜</li>
-</ul>
-<p>➡️ If you've built something in Nowa and want us to take a look, just let us know — we'd love to see it! Or click the <strong>? icon</strong> to chat with us directly, or email us at <code>team@nowa.dev</code>.</p>]]></content:encoded>
-            <category>Nowa AI</category>
         </item>
     </channel>
 </rss>

@@ -7,6 +7,31 @@ sidebar_position: 2
 
 ---
 
+## **3.19.0 (14 December 2026)**
+
+📰 See the highlights of this release in [What's new](/new/whats-new/3-19).
+
+#### **Added 🌟**
+- **Live Collaboration**: everyone who opens the same cloud project, from the web app or the desktop app, works on it together. Each person shows as a colored avatar in the top bar (three at most, then **+N**), and on the board you see their pointer with their name and an outline in their color around what they've selected. Text they type and widgets they drag change on your board as they do it. Your own selection stays put when someone else saves the file you're working in. Two of your own windows on one project work the same way.
+- **Saving at the same time**: when two people save the same file at once, both changes are kept if they touch different lines and the result still makes sense, in Dart and JSON files. Otherwise the first save stands, and the other window says whose it was, like "Lina saved home_page.dart first, so your unsaved change to it was replaced with theirs."
+- **Follow someone**: click a person's avatar in the top bar (**Follow Lina**) and your board shows what theirs does, framed with **Following Lina**. Click the avatar again (**Stop following Lina**), or click or scroll your board, to stop.
+- **Local projects, together**: in the desktop app, every window open on the same local project stays in sync, and changes made outside Nowa, in VS Code or with Git on the command line, reach every window.
+
+#### **Improved ⚙️**
+- **Changes from Git reach everyone**: a pull, a branch switch, a merge, a reset or a revert by one person, and getting packages, update everyone else's files.
+- **Reconnecting**: a window that loses its connection comes back by itself and catches up on what changed while it was away, without reloading the project.
+- **Lighter saves**: a small change, like moving a widget, now saves just the part that changed, instead of the whole file, so it reaches the others sooner.
+- **Errors your app handles show in Logs**: while you play your app on the board or in **Instant play**, an error your app catches and shows its own way, like a refused Supabase call, a failed `await`, a `FutureBuilder` or `StreamBuilder` that gets an error, or a widget that fails to build, now shows in the **Console** under **Logs**, once per run, with the code it came from. Nowa AI reads it too. Pressing play on a screen's title bar counts as playing your app. **Run** and runs on a device aren't covered yet.
+- **Git diffs**: unchanged code folds behind **Show N unchanged lines**, each line shows its old and new line number, and changed lines are tinted across the whole width. The diff opens on the first change, keeps its place when Git refreshes, opens in one tab instead of a new one each time, and **Open file** opens the file at the change you're reading.
+- **Nowa AI's chat stays smooth** while a fast model streams a long answer or long reasoning, instead of stuttering.
+
+#### **Fixed 🩹**
+- Fixed **typing in your app's text fields in the Embedded preview on Windows**: you could click and scroll, but keys never reached the app. While the app has the keyboard, **Esc**, **Shift + R** and **Ctrl + F** go to your app. Click the device frame around the preview to use them in Nowa again.
+- Fixed **a file Nowa AI edited** sometimes missing an import if the project reloaded right after the edit, so Nowa showed no problem but the real build failed.
+- Fixed **Git diffs of files with accented letters, emoji or other non-English text** showing the end of the file as removed and added again.
+
+---
+
 ## **3.18.1 (9 December 2026)**
 
 📰 See the highlights of this release in [What's new](/new/whats-new/3-18-1).

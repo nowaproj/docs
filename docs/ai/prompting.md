@@ -92,7 +92,7 @@ Errors happen while you build, and Nowa AI can help you fix them. The red number
 - **Use the buttons.** **Fix with AI** (on a preview that won't start or a failed web publish) and **Explain with AI** (on a failed build step) send the error to the chat for you. If Nowa AI is busy, the prompt waits in the chat field until you send it.
 - **Describe the problem.** "The checkout screen shows an error when the cart is empty. Find the cause and fix it." To pass on an exact message, click the problem in **Problems**, choose **Copy**, and paste it into your prompt.
 - **Go one problem at a time.** "Fix all errors in the project" works well when there are only a few, and the **Fix** starter chip writes a prompt like that for you. With many errors, ask for one screen or one problem at a time, so each fix is easy to check, and to undo.
-- **Run the app for bugs you only see while it runs.** Click **Run**, repeat what went wrong, then ask Nowa AI to check the logs.
+- **Play or run the app for bugs you only see while it runs.** Play the screen or click **Run**, repeat what went wrong, then ask Nowa AI to check the [logs](../test/run.md#read-the-logs).
 
 Use **Agent** mode for fixes, because Plan mode never changes your project. See [Find and fix problems](../test/problems.md#hand-a-problem-to-nowa-ai).
 

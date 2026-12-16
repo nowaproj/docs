@@ -60,7 +60,7 @@ In the playground there is no **Run real app**, so **Play** opens the instant pr
 
 While the instant preview plays, a floating button opens **Stop**, **Restart** and **Share preview**. Drag the button out of the way if it covers something.
 
-**Run real app** opens the **Real app** page. When it says **Live — your app is ready**, tap **Launch App** to open your running app. **Hot Restart** and **Stop** control it, and **Start** brings it back if it stopped.
+**Run real app** opens the **Real app** page. When it says **Live — your app is ready**, tap **Launch App** to open your running app. The first time, it can take a few minutes to open in the browser. **Hot Restart** and **Stop** control it, and **Start** brings it back if it stopped.
 
 ## Build and deploy
 

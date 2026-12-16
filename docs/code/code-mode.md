@@ -66,7 +66,7 @@ Nowa AI always works from your latest code. It applies your unsaved edits before
 ## Fix errors and conflicts
 
 - **Syntax errors.** Once your edits are saved, a red banner above the code shows the number of errors and the first message. Click it to open the **Errors** panel. The counts in the status bar and the **Problems** tab list them too. See [Find and fix problems](../test/problems.md).
-- **A file that changed under you.** If Nowa AI, the board or another tool changes a file while you have unsaved edits in it, the banner says "This file changed while you were editing it". Click **Keep mine** to keep your text and save it, or **Reload** to load the file as it is now and drop your edits.
+- **A file that changed under you.** If Nowa AI or the board changes a file while you have unsaved edits in it, the banner says "This file changed while you were editing it". Click **Keep mine** to keep your text and save it, or **Reload** to load the file as it is now and drop your edits.
 
 ## Preview next to your code
 

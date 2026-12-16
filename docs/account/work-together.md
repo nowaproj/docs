@@ -37,7 +37,7 @@ What someone types and drags on the board changes on yours while they do it, and
 
 ## Saving at the same time
 
-When two people save the same file at once, Nowa keeps both changes if they touch different parts of it. When they can't both stay, like two edits to the same line, the first save wins, and the other person sees whose it was: "Lina saved home_page.dart first, so your unsaved change to it was replaced with theirs."
+When two people save the same file at once, Nowa keeps both changes if they touch different parts of it. When they can't both stay, like two edits to the same line or two screens moved on the same board, the first save wins, and the other person sees whose it was: "Lina saved home_page.dart first, so your unsaved change to it was replaced with theirs."
 
 That's why it's best to keep **Auto save** on while you work together (click the save icon in the status bar to check). With someone else in the project, it saves each change right after you make it. Other people's saves to a file you've changed wait until you save yours, so the longer you wait, the more likely your change is to be replaced.
 

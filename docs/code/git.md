@@ -59,7 +59,7 @@ Rather ask? In **Agent** mode, Nowa AI can use Git for you: try "commit my chang
 
 ## Review or discard changes
 
-- **Review.** Click a changed file to open its diff, a view of the lines that changed, in a tab. The diff opens on the first change and shows each line's old and new line number, while unchanged code folds away behind **Show N unchanged lines**. **Previous change** and **Next change** step through the edits, and the tab and a badge say whether it's the **Staged** or **Unstaged** version. **Open file** opens the file at the change you're reading, and another file you click opens in the same tab.
+- **Review.** Click a changed file to open its diff, a view of the lines that changed, in a tab. The diff opens on the first change and shows each line's old and new line number, while unchanged code folds away behind **Show N unchanged lines**. **Previous change** and **Next change** step through the edits, and the tab and a badge say whether it's the **Staged** or **Unstaged** version. **Open file** opens the file, and in code mode it jumps to the change you're reading. Another file you click opens in the same tab.
 - **Discard.** Hover a file and click **Discard file changes**, or hover **Changes** (or **Staged Changes**) and click **Discard all changes**. Confirm with **Continue**.
 
 {/* CAPTURE: git diff */}

@@ -62,7 +62,7 @@ Rather ask? In **Agent** mode, Nowa AI can use Git for you: try "commit my chang
 - **Review.** Click a changed file to open its diff, a view of the lines that changed, in a tab. The diff opens on the first change and shows each line's old and new line number, while unchanged code folds away behind **Show N unchanged lines**. **Previous change** and **Next change** step through the edits, and the tab and a badge say whether it's the **Staged** or **Unstaged** version. **Open file** opens the file, and in code mode it jumps to the change you're reading. Another file you click opens in the same tab.
 - **Discard.** Hover a file and click **Discard file changes**, or hover **Changes** (or **Staged Changes**) and click **Discard all changes**. Confirm with **Continue**.
 
-{/* CAPTURE: git diff */}
+![The diff tab of main.dart (Unstaged), next to the home_page.dart tab: the path /lib/main.dart, the change stepper at 1/2, +2 in green and -1 in red, the Unstaged badge and Open file. Below, each line shows its old and new line number: line 12 removed in red and its new version added in green, then the Show 13 unchanged lines bar (highlighted), then the added line title: 'Corner Coffee', in green.](/img/docs/code/code-git-3.png)
 
 :::warning
 Discarding puts your files back to the last commit and deletes files you added since. You can't undo it.
@@ -102,7 +102,7 @@ Click the branch name at the top of the panel. The menu opens below it, with a *
 | Merge | Hover another branch, click **Merge into current branch**, then **Merge**. Commit or discard your changes first. |
 | Delete | Hover a local branch you're not on, click **Delete branch**, then **Delete Branch**. The remote branch stays. |
 
-![Two steps side by side: the branch menu open below the order-screen branch row, with the Search branches field, main with its Merge into current branch and Delete branch icons, the current branch order-screen with a check mark (highlighted) and New branch; then the Switch branch? dialog shown after clicking main with uncommitted changes, reading Your local changes conflict with main., with Cancel and Bring my changes. This is a cloud project with no remote yet, so the menu has no Local and Remote groups.](/img/docs/code/code-git-2.png)
+![Two steps side by side: the branch menu open below the order-screen branch name, with the Search branches field, the current branch order-screen with a check mark (highlighted), main with how long ago its last commit was (8d), and New branch; then the Switch branch? dialog shown after clicking main with uncommitted changes, reading Your local changes conflict with main., with Cancel and Bring my changes. This is a cloud project with no remote yet, so the menu has no Local and Remote groups.](/img/docs/code/code-git-2.png)
 
 A branch you delete in Nowa stays on GitHub. To delete it there too, open the repository on GitHub, choose **View all branches** in its branch menu and click the trash icon next to the branch.
 

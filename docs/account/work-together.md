@@ -45,9 +45,7 @@ That's why it's best to keep **Auto save** on while you work together (click the
 
 Click a person's avatar (**Follow Lina**) and your board shows what theirs shows. It moves with them from board to board, framed in their color with **Following** and their name at the top. To stop, click the avatar again (**Stop following Lina**), click or scroll your board, or open another file.
 
-![The top bar of a project open with a teammate: Lina's avatar, ringed in her color, is highlighted with "Who's here · click to follow" and shows its Follow Lina tooltip, and Lina's named pointer sits on the coffee shop home screen below.](/img/whats_new/3.19-follow.png)
-
-{/* CAPTURE: following frame */}
+![Sam's window while following Lina Haddad: the board is framed in Lina's color with Following Lina Haddad at the top, and Lina's LH avatar in the top bar has a heavier ring (highlighted). On the board, Lina's named pointer and selection outline around the What are you craving today? headline on the coffee shop home screen.](/img/docs/account/account-work-together-1.png)
 
 ## Git and project settings
 

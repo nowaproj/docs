@@ -177,6 +177,7 @@ const sidebars = {
         'account/project-settings',
         'account/account-settings',
         'account/workspaces',
+        'account/work-together',
         'account/plans-and-usage',
         'account/help',
       ],

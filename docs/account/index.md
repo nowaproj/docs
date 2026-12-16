@@ -52,6 +52,7 @@ When the dashboard loads, Nowa may open a dialog on its own. None of them change
 - [Project settings](./project-settings.md): your app's name, icon, permissions and keys.
 - [Account settings](./account-settings.md): your profile, email, password, connected accounts and privacy.
 - [Workspaces and team members](./workspaces.md): share cloud projects with a team.
+- [Work on a project together](./work-together.md): see who's in a project with you, watch their changes as they happen and follow them.
 - [Plans, billing and AI usage](./plans-and-usage.md): what your plan includes, your invoices and AI credits.
 - [Get help](./help.md): support chat, bug reports and the community.
 

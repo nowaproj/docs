@@ -59,14 +59,14 @@ To bring in a snippet or a `.dart` file instead of typing it, leave code mode an
 
 ## Save your edits
 
-Your edits reach the board when you save, not on every keystroke. Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>S</kbd>, or let auto save run. Auto save is on by default and runs every 20 seconds. To change it, click the save icon in the status bar (**Save options**). Saving also refreshes the preview.
+Your edits reach the board when you save, not on every keystroke. Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>S</kbd>, or let auto save run. Auto save is on by default and runs every 20 seconds. With someone else in the project, it saves within a moment of each edit. To change it, click the save icon in the status bar (**Save options**). Saving also refreshes the preview.
 
 Nowa AI always works from your latest code. It applies your unsaved edits before it starts.
 
 ## Fix errors and conflicts
 
 - **Syntax errors.** Once your edits are saved, a red banner above the code shows the number of errors and the first message. Click it to open the **Errors** panel. The counts in the status bar and the **Problems** tab list them too. See [Find and fix problems](../test/problems.md).
-- **A file that changed under you.** If Nowa AI, the board or another tool changes a file while you have unsaved edits in it, the banner says "This file changed while you were editing it". Click **Keep mine** to keep your text and save it, or **Reload** to load the file as it is now and drop your edits.
+- **A file that changed under you.** If Nowa AI or the board changes a file while you have unsaved edits in it, the banner says "This file changed while you were editing it". Click **Keep mine** to keep your text and save it, or **Reload** to load the file as it is now and drop your edits.
 
 ## Preview next to your code
 

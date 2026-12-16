@@ -1,8 +1,8 @@
 ---
 title: Workspaces and team members
-description: Group cloud projects in a workspace, invite teammates as Owner, Editor or View Only, manage who belongs to it, and switch to your team's organization.
+description: Group cloud projects in a workspace, invite teammates as Editor or View Only to work on them together, manage who belongs to it, and switch to your team's organization.
 sidebar_label: Workspaces
-keywords: [workspace, organization, seats, admin, team, members, invite, invitation, roles, owner, editor, view only, collaboration, share project, client access, leave workspace, delete workspace, move to workspace, Personal]
+keywords: [workspace, organization, seats, admin, team, members, invite, invitation, roles, owner, editor, view only, collaboration, live collaboration, work together, share project, client access, leave workspace, delete workspace, move to workspace, Personal]
 ---
 
 A workspace is a shared home for cloud projects. Put your team's projects in one, invite people by email, and decide who can change things and who can only look, for example a client who wants to follow your progress.
@@ -12,7 +12,8 @@ A workspace is a shared home for cloud projects. Put your team's projects in one
 - **Personal** holds the projects that aren't in a workspace. Its menu entry says "Projects not in a workspace".
 - A workspace holds cloud projects and its members. Local projects can't be in a workspace: they show only under **Personal**, in the desktop app.
 - The dashboard shows one workspace at a time. Nowa remembers your choice on this device.
-- Workspaces have no comments and no live co-editing, so agree with your team who's working in a project at any one time. The project menu also has no option to duplicate a project.
+- Everyone in a workspace can work in the same project at the same time. See [Work on a project together](./work-together.md).
+- Workspaces have no comments. The project menu also has no option to duplicate a project.
 
 Every member has a role:
 
@@ -96,6 +97,7 @@ A **View Only** member can open and explore a project, but nothing they do chang
 - The save icon in the status bar is hidden, and the code editor is read-only.
 - In code mode, right-clicking a file in the **Files** panel only offers **Copy as path**.
 - **Project Details** hides the **Sharing** section.
+- Other people in the project see you in the top bar, and you see their changes as they happen and can [follow them](./work-together.md#follow).
 
 Ask an owner to change your role if you need to edit.
 
@@ -109,6 +111,7 @@ An organization puts a whole team on one plan, with shared workspaces, billing a
 
 ## Next steps
 
+- [Work on a project together](./work-together.md)
 - [Create and manage projects](./projects.md)
 - [Share your app](../test/share.md) with people who aren't members
 - [Account settings](./account-settings.md)

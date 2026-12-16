@@ -19,7 +19,7 @@ Live Collaboration works on cloud projects only for now, and we're bringing it t
 
 ## Who can join
 
-Everyone in the [workspace](./workspaces.md) the project is in can work in it with you, so to bring your team in, [move the project into a workspace](./workspaces.md#switch-workspaces-and-move-projects). A project in **Personal** is only yours, but you can still open it in two windows, and each one shows up in the other like another person.
+Everyone in the workspace the project is in can work in it with you. To bring your team in, [invite them to a workspace](./workspaces.md#invite-people) and [move the project into it](./workspaces.md#switch-workspaces-and-move-projects). A project in **Personal** is only yours, but you can still open it in two windows, and each one shows up in the other like another person.
 
 **View Only** members join too. They show up like everyone else, see every change and can follow others, but they can't change anything.
 
@@ -37,9 +37,9 @@ What someone types and drags on the board changes on yours while they do it, and
 
 ## Saving at the same time
 
-When two people save the same file at once, Nowa keeps both changes if they touch different parts of it. When they can't both stay, like two edits to the same line, the first save wins and the other window says whose it was: "Lina saved home_page.dart first, so your unsaved change to it was replaced with theirs."
+When two people save the same file at once, Nowa keeps both changes if they touch different parts of it. When they can't both stay, like two edits to the same line, the first save wins, and the other person sees whose it was: "Lina saved home_page.dart first, so your unsaved change to it was replaced with theirs."
 
-That's why it's best to keep **Auto save** on while you work together (click the save icon in the status bar to check). With someone else in the project, it saves each change right after you make it. Other people's saves to a file you've changed wait until you save yours, so the longer you wait, the likelier your change is replaced.
+That's why it's best to keep **Auto save** on while you work together (click the save icon in the status bar to check). With someone else in the project, it saves each change right after you make it. Other people's saves to a file you've changed wait until you save yours, so the longer you wait, the more likely your change is to be replaced.
 
 ## Follow someone {#follow}
 

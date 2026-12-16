@@ -1,6 +1,6 @@
 ---
 title: Workspaces and team members
-description: Group cloud projects in a workspace, invite teammates as Owner, Editor or View Only to work on them together, manage who belongs to it, and switch to your team's organization.
+description: Group cloud projects in a workspace, invite teammates as Editor or View Only to work on them together, manage who belongs to it, and switch to your team's organization.
 sidebar_label: Workspaces
 keywords: [workspace, organization, seats, admin, team, members, invite, invitation, roles, owner, editor, view only, collaboration, live collaboration, work together, share project, client access, leave workspace, delete workspace, move to workspace, Personal]
 ---

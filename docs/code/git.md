@@ -59,7 +59,7 @@ Rather ask? In **Agent** mode, Nowa AI can use Git for you: try "commit my chang
 
 ## Review or discard changes
 
-- **Review.** Click a changed file to open its diff, a view of the lines that changed, in a tab. The diff opens on the first change and shows each line's old and new line number, while unchanged code folds away behind **Show N unchanged lines**. **Previous change** and **Next change** step through the edits, the tab and a badge say whether it's the **Staged** or **Unstaged** version, and **Open file** opens the file at the change you're reading. Another file you click opens in the same tab.
+- **Review.** Click a changed file to open its diff, a view of the lines that changed, in a tab. The diff opens on the first change and shows each line's old and new line number, while unchanged code folds away behind **Show N unchanged lines**. **Previous change** and **Next change** step through the edits, and the tab and a badge say whether it's the **Staged** or **Unstaged** version. **Open file** opens the file at the change you're reading, and another file you click opens in the same tab.
 - **Discard.** Hover a file and click **Discard file changes**, or hover **Changes** (or **Staged Changes**) and click **Discard all changes**. Confirm with **Continue**.
 
 {/* CAPTURE: git diff */}
@@ -92,7 +92,7 @@ If a **Pull** brings in changes that clash with yours, **Resolve Conflicts** ope
 
 A branch keeps one piece of work apart from the rest. Create one for each feature or fix, such as `booking-screen`, and your main branch keeps the working version of your app while you experiment. When the feature is ready, merge it back. Switching branches updates your files, so the board shows that branch's version of your app. When a switch, pull or merge changes many Dart files or Nowa's project settings, Nowa reloads the whole project instead ("Switched to booking-screen, reloading project").
 
-Click the branch name at the top of the panel. The menu opens below it, with a **Search branches** field and your branches. A check mark marks the current branch. When the remote has branches you don't have locally yet, they're listed too, and the menu splits into **Local** and **Remote**. The branches you committed to most recently come first, and every branch but the current one shows how long ago (such as `2d`).
+Click the branch name at the top of the panel. The menu opens below it, with a **Search branches** field and your branches. A check mark marks the current branch. When the remote has branches you don't have locally yet, they're listed too, and the menu splits into **Local** and **Remote**. Branches with the newest commits come first, and every branch but the current one shows how long ago its last commit was (such as `2d`).
 
 | To | Do this |
 |---|---|
@@ -132,7 +132,7 @@ Both are greyed out when they can't run. Neither works on a repository's first c
 
 ## Work with a team {#work-with-a-team}
 
-A Nowa [workspace](../account/workspaces.md) shares cloud projects with your teammates, so you can [work on a project together](../account/work-together.md) at the same time. You share its Git too, so when one of you switches branches, the project switches for everyone. Git and GitHub are for working apart: several people change the same app, each in their own project or branch, and bring the work together. Your project is a normal Flutter repository, so teammates can work in Nowa or in their own editor, and Nowa needs no extra branches of its own.
+A Nowa [workspace](../account/workspaces.md) shares cloud projects with your teammates, so you can [work on a project together](../account/work-together.md) at the same time. You share its Git too, so when one of you switches branches, the project switches for everyone. Git and GitHub are for working apart: several people change the same app, each in their own project, and bring the work together. Your project is a normal Flutter repository, so teammates can work in Nowa or in their own editor, and Nowa needs no extra branches of its own.
 
 1. One person connects the project to a GitHub repository: [create or connect a repository](github.md#connect-a-repository).
 2. On GitHub, they invite the others. For a repository in their personal account: open the repository, click **Settings**, then **Collaborators** in the "Access" section of the sidebar. Click **Add people**, pick a teammate and confirm. Each teammate accepts the invitation GitHub sends them by email.

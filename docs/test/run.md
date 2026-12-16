@@ -83,7 +83,7 @@ It runs in the chat's current mode, so switch to **Agent** mode to let the AI ch
 
 Everything your app prints, wherever it runs, plus Nowa's own messages, goes to the **Logs** tab of the **Console**. When something goes wrong while you tap through the app, this is where the error shows up.
 
-When you play your app on the board or in Instant play, errors your app handles itself, like a refused Supabase call it shows its own message for, show up in **Logs** too, as a warning with the code it came from. **Run** and runs on a device don't show those yet.
+When you play your app on the board or in Instant play, **Logs** also shows errors your app handles itself, such as a failed Supabase call that your app answers with its own message. Each one shows up as a warning, with the code it came from. **Run** and runs on a device don't show these yet.
 
 Messages from a `print` step, which writes a message of your choice to the logs, show up here too, both when you run your app and when you test with **Play** or Instant play. See [Write to the logs](../logic/actions.md#write-to-the-logs).
 

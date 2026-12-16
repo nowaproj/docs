@@ -94,7 +94,7 @@ Click **Search** (the magnifier) in the left sidebar, or press <kbd>Ctrl</kbd>/<
 
 The search covers the whole project, including edits you haven't saved. It reads lines one at a time, so a pattern can't span two lines.
 
-It skips images, fonts and other binary files, `.g.dart` files, folders such as `build` and, in a local project, whatever your `.gitignore` ignores. It stops at 2,000 matches, and a count with a `+` means there are more.
+It skips images, fonts and other binary files, `.g.dart` files, folders such as `build` and whatever your `.gitignore` ignores. It stops at 2,000 matches, and a count with a `+` means there are more.
 
 ### Replace in many files
 

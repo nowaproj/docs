@@ -83,6 +83,8 @@ It runs in the chat's current mode, so switch to **Agent** mode to let the AI ch
 
 Everything your app prints, wherever it runs, plus Nowa's own messages, goes to the **Logs** tab of the **Console**. When something goes wrong while you tap through the app, this is where the error shows up.
 
+When you play your app on the board or in Instant play, errors your app handles itself, like a refused Supabase call it shows its own message for, show up in **Logs** too, as a warning with the code it came from. **Run** and runs on a device don't show those yet.
+
 Messages from a `print` step, which writes a message of your choice to the logs, show up here too, both when you run your app and when you test with **Play** or Instant play. See [Write to the logs](../logic/actions.md#write-to-the-logs).
 
 1. Click the last log line in the status bar at the bottom. It reads **Ready** when nothing has been logged. The **Console** opens on its **Logs** tab.
@@ -92,7 +94,7 @@ Messages from a `print` step, which writes a message of your choice to the logs,
 The filter's sources are **App in Nowa** (the board, **Play** and Instant play), **Nowa Run** (the **Embedded preview**), **Local run** (a device, an emulator or your computer), **Web publish** and **Nowa** (Nowa's own messages). When a run on a device can't start, a separate **Log** panel opens by itself, with the same filter. The **Problems** tab is covered in [Find and fix problems](problems.md).
 
 :::tip
-You don't have to read the logs yourself. Run the app, then ask Nowa AI in **Agent** mode: "Why does the app show an error when I tap Sign in? Check the logs and fix it." The agent can read your app's logs once you have run the app.
+You don't have to read the logs yourself. Play or run the app, then ask Nowa AI in **Agent** mode: "Why does the app show an error when I tap Sign in? Check the logs and fix it." The agent can read your app's logs once you have played or run the app.
 :::
 
 ## Next steps

@@ -29,6 +29,7 @@ The editor is where your app comes together. It's made of a handful of areas tha
 | **Back** and **Forward** | Two arrows before the **Boards** chip. They step through the editors you opened, like a browser: <kbd>Ctrl</kbd> + <kbd>-</kbd> goes back and <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>-</kbd> goes forward (the Control key, also on a Mac). An arrow is greyed out when there is nowhere to go. While your app plays in place of the board, **Back** returns to the board and **Forward** takes you back to your app. They aren't shown in code mode, but the keys still work. |
 | **Boards** chip | Shows the current board's name, or **Boards** when you're not on a board. Click it, or press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>B</kbd>, to open the list of boards with a **Search boards** field. Pick one, hover a row for **Rename** and **Delete**, or click **Create new board**. To leave a screen you opened on its own, click **Back** or pick a board. See [Work with boards](../design/boards.md). |
 | Screen or component chip | Appears after the **Boards** chip when a screen or component is open on its own, and names it. If its file holds several views, click it to switch between them. |
+| Avatars | Show who else has the project open. Click one to follow them. See [Work on a project together](../account/work-together.md). |
 | **Upgrade** | Shown when your account is on the free plan. See [Plans, billing and AI usage](../account/plans-and-usage.md). |
 | `<>` | Switches code mode on and off. You don't need it to build your app. See [Edit code in Nowa](../code/code-mode.md). |
 | **Run** and **Deploy** | **Run** runs your real app in the editor ([Run your app](../test/run.md)). The arrow next to it opens the **Run on** menu, where you can pick a device (desktop app) or [Instant play](../test/instant-play.md#instant-play), which plays your whole app with no build. **Deploy** publishes a cloud project ([Get ready to publish](../publish/index.md)). In the playground and for guests, **Run** opens Instant play and **Save** replaces **Deploy**. |
@@ -104,7 +105,7 @@ From left to right, the status bar shows:
 - Counts of errors, warnings and info messages. Click them to open the **Console** on **Problems**.
 - The latest log line, or **Ready**. Click it to open the **Console** on **Logs**.
 - Loading progress while files load, and the Git branch with its ahead and behind counts, for projects with Git version history (new projects have it from the start).
-- The Save button. Click it for **Save options**: **Auto save**, **Save every** (**10 seconds**, **20 seconds**, **30 seconds**, **1 minute** or **5 minutes**) and **Save now**.
+- The Save button. Click it for **Save options**: turn **Auto save** on or off, or click **Save now**.
 
 **Problems** lists issues Nowa finds in your project, with a **Fix** button for some, so it's the first place to look when something doesn't work. **Logs** shows messages from Nowa and from your running app, and its filter button shows one source at a time, such as **App in Nowa** or **Local run**. See [Find and fix problems](../test/problems.md).
 

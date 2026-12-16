@@ -52,10 +52,10 @@ Nowa watches your project folder, so you never copy anything between the two too
 | Save in Nowa (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>S</kbd>, or autosave) | Nowa writes your changes to the files in the folder, so VS Code sees them. In code mode, the edits you typed are compiled into the design on save. |
 | Save a file in VS Code | Nowa notices a moment later and reloads the file. The board updates, and a new file in `lib/` shows up too. A new file in the `lib/` or `boards/` folder of a package in a workspace shows up as well. |
 | Edit a file right after Nowa saves it | Your edit counts, however soon it comes after Nowa saves. |
-| Switch branches or pull in VS Code or a terminal | Nowa loads the changed files. When many Dart files or Nowa's project settings change at once, it reloads the whole project instead ("Files changed outside Nowa, reloading project"), unless you have unsaved edits. A changed `pubspec.yaml` or `pubspec.lock` loads the packages you added, removed or changed there, without a reload. |
+| Switch branches or pull in VS Code or a terminal | Nowa loads the changed files. When many Dart files or Nowa's project settings change at once, it reloads the whole project instead ("The project changed, reloading it"), unless you have unsaved edits. A changed `pubspec.yaml` or `pubspec.lock` loads the packages you added, removed or changed there, without a reload. |
 | Change a file in both places before saving | If you have unsaved edits in Nowa's code editor when the file changes on disk, a banner says "This file changed while you were editing it". Click **Keep mine** or **Reload**. |
 
-Autosave is on by default. To change how often it runs, click the save icon in the status bar (tooltip **Save options**) and use **Auto save** and **Save every**. Nowa ignores `.git/`, `build/` and `.DS_Store`.
+Autosave is on by default. To turn it off, click the save icon in the status bar (tooltip **Save options**) and switch off **Auto save**. Nowa ignores `.git/`, `build/` and `.DS_Store`.
 
 ## What to expect from your code
 

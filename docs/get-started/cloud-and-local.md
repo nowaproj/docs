@@ -19,7 +19,7 @@ Editing, Nowa AI and **Run** work in both. If you don't write code, a cloud proj
 | How you create it | **New project**, the prompt box, or **Clone from GitHub**. In the desktop app, **Import project** can upload a folder as a cloud project. | In the desktop app: **New project** → **Advanced** → **Local-only project**. **Import project** and **Clone from GitHub** can also keep a project local. |
 | Deploy to web, Android and iOS | Yes, from **Deploy**, on paid plans. | No. Link a cloud copy with **Project Sync** first. |
 | **Share preview** and **Public project** | Yes. | No. |
-| Workspaces and teammates | Yes. | No. Local projects appear only under **Personal**. |
+| Workspaces and teammates | Yes, and teammates can [work in the project with you at the same time](../account/work-together.md). | No. Local projects appear only under **Personal**, and you can't work on them together yet. |
 | Getting your code | Download a zip from code mode (depends on your plan). | It's already on your disk. |
 | Git (version history) | **Git** panel. Git runs on Nowa's servers. | **Git** panel. Git runs on your computer. |
 | VS Code (a code editor) | Not available. | **Open in VS Code** opens the same folder, and Nowa picks up changes you make there. |
@@ -28,7 +28,7 @@ Editing, Nowa AI and **Run** work in both. If you don't write code, a cloud proj
 
 ## Which should you pick?
 
-- **Pick a cloud project** to open your work from any device, share previews, deploy from Nowa, or invite teammates. It's the default, and the right choice for most people.
+- **Pick a cloud project** to open your work from any device, share previews, deploy from Nowa, or invite teammates and build with them at the same time. It's the default, and the right choice for most people.
 - **Pick a local project** when you want the files stored only on your computer, or want to work on the same files in VS Code or another code editor. You need the desktop app.
 
 Either way, Nowa needs an internet connection, even in the desktop app and for local projects: it checks your account with Nowa's servers when you open the dashboard or a project.

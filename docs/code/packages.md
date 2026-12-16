@@ -91,7 +91,7 @@ An older project can rely on things that older versions of `nowa_runtime` came w
 
 `pubspec.yaml` is a normal file in [code mode](code-mode.md): right-click a package in the Library and choose **Show in pubspec** to jump to its line. To have Nowa load a new package right away, add it in the Library instead. After you change `pubspec.yaml` by hand, click **Pub get** (the terminal icon) in the **Logs** tab of the **Console** to fetch the packages. See [Run your app](../test/run.md#read-the-logs).
 
-When `pubspec.yaml` or `pubspec.lock` changes another way, such as a Git pull, an edit by Nowa AI or, in a local project, an edit in another editor, Nowa applies the added, removed and changed packages without reopening the project. If that fails, **Logs** says "Could not apply the packages changed outside Nowa:" followed by the error.
+When `pubspec.yaml` or `pubspec.lock` changes another way, such as a Git pull, an edit by Nowa AI, a save by someone else in the project or, in a local project, an edit in another editor, Nowa applies the added, removed and changed packages without reopening the project. If that fails, **Logs** says "Could not apply the packages changed outside Nowa:" followed by the error.
 
 Nowa also keeps the `assets` and `fonts` lists in `pubspec.yaml` in step with your `assets/` folder. See [Images, videos and other files](../design/assets.md).
 

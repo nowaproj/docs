@@ -40,7 +40,7 @@ You can start on the free plan. **Deploy** is for cloud projects, and publishing
 ## Who Nowa is for
 
 - **People with an idea.** Founders, shop owners, teachers, designers and hobbyists. You describe your app, watch it take shape and change what you don't like, without writing code or learning Flutter. Every page in these docs outside [Work with code](../code/index.md) is written for you.
-- **Teams.** [Workspaces](../account/workspaces.md) let you share projects with the people you build with.
+- **Teams.** [Workspaces](../account/workspaces.md) let you share projects with the people you build with, and [build them together, live](../account/work-together.md).
 - **People who also code.** The same project is real Flutter code, so you can use [Git](../code/git.md), add [packages](../code/packages.md) and write [your own custom code](../code/custom-code.md). Already have a Flutter app? [Import it](../code/import.md) in the desktop app as a [local project](../code/local-projects.md), and keep Nowa and [VS Code](../code/vs-code.md) open on the same folder. You'll find all of this in [Work with code](../code/index.md), and you can skip it if you don't code.
 
 ## Where Nowa runs

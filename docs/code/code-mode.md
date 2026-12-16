@@ -59,7 +59,7 @@ To bring in a snippet or a `.dart` file instead of typing it, leave code mode an
 
 ## Save your edits
 
-Your edits reach the board when you save, not on every keystroke. Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>S</kbd>, or let auto save run. Auto save is on by default and runs every 20 seconds. To change it, click the save icon in the status bar (**Save options**). Saving also refreshes the preview.
+Your edits reach the board when you save, not on every keystroke. Press <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>S</kbd>, or let auto save run. Auto save is on by default and runs every 20 seconds. With someone else in the project, it saves within a moment of each edit. To change it, click the save icon in the status bar (**Save options**). Saving also refreshes the preview.
 
 Nowa AI always works from your latest code. It applies your unsaved edits before it starts.
 

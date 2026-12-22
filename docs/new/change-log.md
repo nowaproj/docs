@@ -40,7 +40,7 @@ sidebar_position: 2
 📰 See the highlights of this release in [What's new](/new/whats-new/3-19-4).
 
 #### **Improved ⚙️**
-- **Deep Thinking is now Max**: it's the same level, with a warning sign because it takes much more usage than **Thinking**. The line under the slider says what the level you picked is for. Switching to **Max** in a chat that already has messages asks first ("Switch to Max?"), because Nowa AI reads the whole chat again on your next message. After a chat on **Max**, new chats and chats you open from **Chat history** start on **Thinking**. Nowa still remembers **Instant**.
+- **Deep Thinking is now Max**. We recommend **Thinking** for all types of tasks, and **Max** only when it's absolutely necessary, because it takes much more usage. When you switch to **Max** in the middle of a chat, a pop-up tells you that Nowa AI will read the whole chat again, which increases your usage. After a chat on **Max**, new chats start on **Thinking**.
 - **More room in the desktop app**: Nowa's top bar is now the window's title bar on macOS, Windows and Linux. Drag it to move the window, and double-click it to maximize.
 
 #### **Fixed 🩹**

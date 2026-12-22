@@ -7,6 +7,52 @@ sidebar_position: 2
 
 ---
 
+## **3.19.4 (21 December 2026)**
+
+📰 See the highlights of this release in [What's new](/new/whats-new/3-19-4).
+
+#### **Improved ⚙️**
+- **iOS cloud builds use Xcode 27.2**, with the iOS 27 SDK that App Store Connect requires from April 2027. A project switches to it once you open it in this version.
+- **Supabase tables**: with your Supabase account connected, Nowa loads your tables through it. If you connected with API keys only, **Tables** explains that Supabase lists tables only for a connected account, and **Connect account** lets you sign in. A Supabase project whose legacy anon key is gone now connects with its publishable key.
+
+#### **Fixed 🩹**
+- Fixed **connecting Supabase** ending with an "Invalid API key" error in **Logs**, though the key was right and the connection worked.
+- Fixed **App Store Connect** showing as set up when its private key was empty, which made every iOS build fail. The form now asks for the key before it saves.
+- Fixed **running a local project on an iPhone** from the Mac app when CocoaPods was installed with Homebrew, which had stopped working in 3.19.0.
+- Fixed **Nowa AI getting stuck on a step**: writing your app's brief to `README.md` after a first design, repeating a search that had failed, and saying "Branch not found" when it looked at your latest commits.
+
+---
+
+## **3.19.3 (18 December 2026)**
+
+📰 See the highlights of this release in [What's new](/new/whats-new/3-19-4).
+
+#### **Fixed 🩹**
+- Fixed **cloud builds** failing to start while your app's **Run** preview was open.
+- Fixed **downloading your code** failing while your app's **Run** preview was open.
+- Fixed **local projects on Windows** not opening without Developer Mode, with "A required privilege is not held by the client".
+- Fixed **the Run page on your phone** showing an error when your preview had only closed because nobody was using it. It now says "Your preview session timed out", and **Start** opens it again.
+
+---
+
+## **3.19.1 (16 December 2026)**
+
+📰 See the highlights of this release in [What's new](/new/whats-new/3-19-4).
+
+#### **Improved ⚙️**
+- **Deep Thinking is now Max**. We recommend **Thinking** for all types of tasks, and **Max** only when it's absolutely necessary, because it takes much more usage. When you switch to **Max** in the middle of a chat, a pop-up tells you that Nowa AI will read the whole chat again, which increases your usage. After a chat on **Max**, new chats start on **Thinking**.
+- **More room in the desktop app**: Nowa's top bar is now the window's title bar on macOS, Windows and Linux. Drag it to move the window, and double-click it to maximize.
+
+#### **Fixed 🩹**
+- Fixed **ChatGPT, VS Code Insiders, Cursor's cloud agents, Antigravity and Grok** being refused when you connected them to Nowa MCP. When one of Nowa's tools fails, your agent now also gets the real reason instead of a general error.
+- Fixed **Start on your phone's Run page** doing nothing for an app that hadn't run yet.
+- Fixed **Nowa AI adding packages in the playground** failing with "Unrecognized Guid format". It now adds them and asks you to save your project to finish.
+- Fixed **Geolocator** showing a "Fine Location" permission error in apps that only use approximate location.
+- Fixed **support replies** with a screenshot attached showing as an empty gray box.
+- Fixed **shorthand defaults in a constructor**, like `this.variant = .primary`, failing on the board with "[primary] is not found".
+
+---
+
 ## **3.19.0 (14 December 2026)**
 
 📰 See the highlights of this release in [What's new](/new/whats-new/3-19).

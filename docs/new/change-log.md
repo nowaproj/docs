@@ -46,7 +46,7 @@ These are the fixes you're most likely to notice:
 - Fixed **new files ending up empty** when the same project was open in two windows.
 - Fixed **deleting a widget** inside a condition or a loop breaking the file.
 - Fixed **packages added while your app runs** not working until you stopped and started the preview.
-- Fixed **Android builds** failing in older projects after the update to Flutter 3.50.
+- Fixed **Android builds** failing in older projects after the update to Flutter 3.50. Before your next build, Nowa asks to update your Android files, so click **Update** when it does.
 - Fixed **iOS builds** using an old Bundle Identifier after it was changed in the Xcode project.
 - Fixed **builds that never started** counting against your plan.
 - Fixed **false errors** in correct code, such as "No Home screen Selected" and import conflicts between two packages.

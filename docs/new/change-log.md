@@ -7,6 +7,35 @@ sidebar_position: 2
 
 ---
 
+## **3.19.5 (24 December 2026)**
+
+📰 See the highlights of this release in [What's new](/new/whats-new/3-19-5).
+
+#### **Added 🌟**
+- **Your own branch in cloud projects**: each person can be on a different Git branch at the same time. The branch menu shows who is on each branch, and clicking a branch, or someone's avatar in the top bar, takes you there. Uncommitted changes stay on the branch they were made on, and a new branch takes yours along. The app runs from one branch at a time, and Nowa tells you who is using it.
+- **Open Pull Request** in the **Git** panel's **...** menu pushes your branch and opens GitHub's page for the pull request.
+- **Rate Nowa AI's answers** with a thumbs up or down under the newest answer, and tell us what went wrong.
+
+#### **Improved ⚙️**
+- **Nowa AI is faster and uses fewer credits**: in our tests, the same everyday changes took about 30% less time, 25% fewer steps and 15% fewer credits.
+- **Nowa AI checks its work** before it says it's done, fixes what its change broke, and tells you if a problem is still open.
+- **Nowa AI in another browser tab** keeps its full speed while you do something else. If you leave the project while it works, Nowa asks you first.
+- **Publishing to the web** uses the branch you're on, and the **Deploy** menu shows its name. When your code stops a publish, you see the file and line to fix.
+- **Larger files**: cloud projects save files of up to 64 MB.
+- **One workspace menu** on the dashboard lists your own workspaces and those of your organizations. The workspace you open decides which plan is used.
+
+#### **Fixed 🩹**
+- Fixed **Nowa AI undoing changes** that a teammate or another chat had made.
+- Fixed **undoing a Nowa AI request** after you reopened a project, which could be missing or undo more than you asked for.
+- Fixed **past chats** opening blank until you scrolled.
+- Fixed **saves failing** when your connection dropped for a moment.
+- Fixed **new files ending up empty** when the same project was open in two windows.
+- Fixed **packages added while your app runs** not working until you stopped and started the preview.
+- Fixed **Android builds** failing in older projects after the update to Flutter 3.50.
+- Fixed **iOS builds** using an old Bundle Identifier after it was changed in the Xcode project.
+
+---
+
 ## **3.19.4 (21 December 2026)**
 
 📰 See the highlights of this release in [What's new](/new/whats-new/3-19-4).

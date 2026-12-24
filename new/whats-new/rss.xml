@@ -4,11 +4,54 @@
         <title>Nowa: What's new</title>
         <link>https://docs.nowa.dev/new/whats-new</link>
         <description>New features and enhancements in each version of Nowa.</description>
-        <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Copyright © 2026 Nowa. All rights reserved</copyright>
+        <item>
+            <title><![CDATA[Nowa 3.19.5: A Faster, Smarter Nowa AI]]></title>
+            <link>https://docs.nowa.dev/new/whats-new/3-19-5</link>
+            <guid>https://docs.nowa.dev/new/whats-new/3-19-5</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Nowa AI gets you to better results in about 30% less time and with about 15% fewer credits, and everyone on your team can work on their own branch of a cloud project.]]></description>
+            <content:encoded><![CDATA[<p>Nowa AI just took a big step forward. It's faster, it uses fewer credits and it gets you to better results with less back and forth. And everyone on your team can now work on their own branch at the same time. 🚀</p>
+<p>This update brings <strong>3 new features</strong>, <strong>8 improvements</strong> and about <strong>50 fixes</strong>, and more than half of those fixes went into Nowa AI.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-nowa-ai-is-faster-smarter-and-uses-fewer-credits">⚡ Nowa AI is faster, smarter and uses fewer credits<a href="https://docs.nowa.dev/new/whats-new/3-19-5#-nowa-ai-is-faster-smarter-and-uses-fewer-credits" class="hash-link" aria-label="Direct link to ⚡ Nowa AI is faster, smarter and uses fewer credits" title="Direct link to ⚡ Nowa AI is faster, smarter and uses fewer credits" translate="no">​</a></h2>
+<p>We gave Nowa AI the same everyday tasks before and after this update, like renaming a field, restyling a screen and building new widgets. On average, it now needs about:</p>
+<ul>
+<li class=""><strong>30% less time</strong> from your prompt to the finished change</li>
+<li class=""><strong>25% fewer steps</strong> to get there</li>
+<li class=""><strong>15% fewer credits</strong></li>
+</ul>
+<p>It also got a lot better at building your app:</p>
+<ul>
+<li class="">It needs <strong>way less feedback to get you impressive results</strong>. The code it writes is more complete and the packages it picks fit your project, so you spend less time asking for fixes and more time making your app look great.</li>
+<li class="">It <strong>works much better with Supabase</strong>. It sets up your tables together with the permissions your app needs, so you can go from an idea to an app with real data faster.</li>
+<li class="">It <strong>reviews its own work</strong>. Before it tells you it's done, it checks what it changed and fixes what isn't right, so what you get back is ready to try.</li>
+<li class="">It <strong>sees when your running app crashes</strong>. Just write "fix the crash", and it reads the error itself and knows where to look.</li>
+<li class="">It <strong>works side by side with your teammates and your other chats</strong>, so you can have several chats building different parts of your app at once. And you can undo a request at any time, even after you reopen your project.</li>
+<li class="">It <strong>runs at full speed in the background</strong>. Send a prompt, switch to another browser tab and come back to the finished work.</li>
+<li class="">It <strong>makes the most of your credits</strong>. Even if they run out in the middle of a task, the last answer is still applied to your app.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-everyone-can-work-on-their-own-branch">🌿 Everyone can work on their own branch<a href="https://docs.nowa.dev/new/whats-new/3-19-5#-everyone-can-work-on-their-own-branch" class="hash-link" aria-label="Direct link to 🌿 Everyone can work on their own branch" title="Direct link to 🌿 Everyone can work on their own branch" translate="no">​</a></h2>
+<p>Each of you can now be on a different branch of the same cloud project at the same time. So you can try a bold new design while a teammate keeps working on the current version of your app, and nobody has to switch when you do.</p>
+<p>Click the branch name in the <strong>Git</strong> panel to see who is on each branch, and click a branch to go there. When you publish to the web, Nowa publishes the branch you're on, and the <strong>Deploy</strong> menu shows its name.</p>
+<p><img decoding="async" loading="lazy" alt="The branch menu open under main in the Git panel: the loyalty-card branch with a teammate&amp;#39;s avatar next to it, highlighted and labeled &amp;quot;Lina is on this branch&amp;quot;, then main, and New branch at the bottom" src="https://docs.nowa.dev/assets/images/3.19.5-branches-c6beb80d05fee5c309bb6f915fa5ccc2.png" width="1000" height="346" class="img_ev3q"></p>
+<p>Branches need a plan with GitHub. See <a class="" href="https://docs.nowa.dev/account/plans-and-usage#what-your-plan-includes">what your plan includes</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="️-smoother-publishing-and-bigger-files">🛠️ Smoother publishing and bigger files<a href="https://docs.nowa.dev/new/whats-new/3-19-5#%EF%B8%8F-smoother-publishing-and-bigger-files" class="hash-link" aria-label="Direct link to 🛠️ Smoother publishing and bigger files" title="Direct link to 🛠️ Smoother publishing and bigger files" translate="no">​</a></h2>
+<ul>
+<li class="">Your Android builds <strong>start sooner</strong>, because they no longer need a Mac.</li>
+<li class="">If an error in your code stops a web publish, Nowa shows you <strong>the exact file and line</strong>, and you can click <strong>Fix with AI</strong> to solve it.</li>
+<li class="">You can add files of up to <strong>64 MB</strong> to a cloud project, twice as large as before, so there's more room for things like videos.</li>
+</ul>
+<hr>
+<p>That's the big stuff! 📋 For the other improvements and fixes, see the <a class="" href="https://docs.nowa.dev/new/change-log#3195-24-december-2026">3.19.5 changelog</a>.</p>
+<p>➡️ We'd love to hear what you build with the new Nowa AI. Click <strong>?</strong> at the bottom of the left sidebar and choose <strong>Support</strong> to message us, or email us at <code>team@nowa.dev</code>. Happy building!</p>]]></content:encoded>
+            <category>Nowa AI</category>
+            <category>Code and Git</category>
+            <category>Publish</category>
+        </item>
         <item>
             <title><![CDATA[Nowa 3.19.4: Ready for Apple's Next App Store Rule]]></title>
             <link>https://docs.nowa.dev/new/whats-new/3-19-4</link>
@@ -1021,59 +1064,6 @@ We've done significant work under the hood across the entire platform, so everyt
 <p>➡️ We'd love to hear what you think of Nowa 3.10! Click the <strong>? icon</strong> to chat with us directly, or email us at <code>team@nowa.dev</code>. Happy building as always!</p>]]></content:encoded>
             <category>Preview and test</category>
             <category>Publish</category>
-        </item>
-        <item>
-            <title><![CDATA[Nowa 3.9: A fully rebuilt AI system]]></title>
-            <link>https://docs.nowa.dev/new/whats-new/3-9</link>
-            <guid>https://docs.nowa.dev/new/whats-new/3-9</guid>
-            <pubDate>Sat, 13 Jun 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Nowa 3.9 is our most powerful release yet. It's the first version where building complex, top-tier apps with AI feels genuinely easy and efficient — powered by a fully rebuilt AI system and real in-app compiling with App Run.]]></description>
-            <content:encoded><![CDATA[<p>Nowa 3.9 is our most powerful release yet. 🚀 It's the first version where building complex, top-tier apps with AI feels genuinely easy and efficient — powered by a <strong>fully rebuilt AI system</strong> and real in-app compiling with <strong>App Run</strong>. Together with a refreshed layout and a long list of improvements, this is where you can confidently build world-class apps, no matter the complexity, faster and easier than ever.</p>
-<p>📋 Check all the details of this release in the <a class="" href="https://docs.nowa.dev/new/change-log#39-13-june-2026">changelog</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-in-this-version-"><strong>New in This Version ✨</strong><a href="https://docs.nowa.dev/new/whats-new/3-9#new-in-this-version-" class="hash-link" aria-label="Direct link to new-in-this-version-" title="Direct link to new-in-this-version-" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>🤖 <strong>A Fully Rebuilt AI System</strong>
-We rebuilt our AI from the ground up into a <strong>multi-agent system</strong>, where several subagents work on your project in parallel — coordinating to plan, build, and refine your app at the same time. The result is <strong>exceptional UI/UX</strong> out of the box, <strong>complex logic built reliably</strong> even across large projects, smooth handling of <strong>external pub.dev packages</strong> (including any platform-file setup), and <strong>smart context fetching</strong> that reads exactly what's needed without over- or under-reading. Because it's so efficient, you get far more done <strong>per credit</strong> than ever before. This is the first version of our AI you can fully rely on for any use case.</p>
-</li>
-<li class="">
-<p>🗺️ <strong>Smarter Planning Mode</strong>
-Planning mode now presents a clear, readable plan that anyone can follow — no technical skills required — and it's much better at matching what you actually want to build before any work begins.</p>
-</li>
-<li class="">
-<p>▶️ <strong>App Run — Compile &amp; Run Inside Nowa</strong>
-You can now <strong>compile and build your app directly inside Nowa</strong>. When you play your app, Nowa compiles and runs it for real — exactly as it'll behave on deployment, including every pub.dev package, custom code block, and native part. In other words: what you see in App Run is what you'll ship.</p>
-</li>
-<li class="">
-<p>🎬 <strong>App Preview Is Back — Now on the Board</strong>
-Many of you loved the instant play experience, so we brought it back and made it even more convenient. Just <strong>hover over any screen on the board</strong> and hit the play button to run your app right where you're working — no extra steps, no switching views.</p>
-</li>
-<li class="">
-<p>🎨 <strong>A Fresh, More Intuitive Layout</strong>
-We reworked the interface to make building more enjoyable and easier to navigate:</p>
-<ul>
-<li class=""><strong>New Assets panel</strong> for uploading and managing your assets.</li>
-<li class=""><strong>Outline moved to the left side</strong>, giving you a cleaner workspace.</li>
-<li class=""><strong>A dedicated code editor</strong> — click the <code>&lt;&gt;</code> icon in the top right to open the full code panel, and every change compiles automatically.</li>
-<li class=""><strong>Files merged into code editing</strong> — the separate Files panel is gone; everything now lives in one place alongside your code.</li>
-<li class=""><strong>New deployment UI</strong> with more detail and easier management.</li>
-<li class=""><strong>New settings page</strong> — a cleaner, more organized home for your project settings.</li>
-<li class=""><strong>Smarter logs</strong> that cover both App Run and preview, for full visibility into what's happening.</li>
-</ul>
-</li>
-<li class="">
-<p>🎁 <strong>Invite a Friend, Get 15 Credits Each</strong>
-You can now <strong>refer a friend</strong> to Nowa. When they sign up, you both receive <strong>15 free credits</strong> — and with the new AI system, those credits go a long way.</p>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="more-updates-"><strong>More Updates 📢</strong><a href="https://docs.nowa.dev/new/whats-new/3-9#more-updates-" class="hash-link" aria-label="Direct link to more-updates-" title="Direct link to more-updates-" translate="no">​</a></h2>
-<ul>
-<li class="">🆓 <strong>Nowa Free Weekend</strong> — this coming <strong>Saturday and Sunday</strong>, Nowa is <strong>completely free</strong> to use. If there's something you've been waiting to build, now's the perfect time to dive in.</li>
-</ul>
-<p>➡️ We'd love to hear what you think once you've taken Nowa 3.9 for a spin — your feedback shapes where we go next. Click the <strong>? icon</strong> to chat with us directly, or email us at <code>team@nowa.dev</code>. Happy building!</p>]]></content:encoded>
-            <category>Nowa AI</category>
-            <category>Preview and test</category>
-            <category>Design</category>
         </item>
     </channel>
 </rss>

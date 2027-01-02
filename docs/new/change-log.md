@@ -7,6 +7,47 @@ sidebar_position: 2
 
 ---
 
+## **3.19.6 (30 December 2026)**
+
+📰 See the highlights of this release in [What's new](/new/whats-new/3-19-6).
+
+In total, this release has **8 improvements** and **more than 20 fixes**.
+
+#### **Improved ⚙️**
+- **Run starts sooner in cloud projects**: in our tests, the first run of a new app builds and starts in about 8 seconds instead of 31, and a larger app in about 21 seconds instead of 32.
+- **A smoother desktop app**: on Mac, Windows and Linux, your project runs separately from the editor around it, so Nowa stays smooth while your project loads or does heavy work.
+- **Projects open faster in the browser**: the first screen shows up about twice as fast, and the pauses while a project loads are shorter. You'll notice it most on phones.
+- **Shorter pauses while Nowa AI writes code** in the browser, about half as long as before.
+- **Run Code Check** is almost instant after an edit, in cloud and local projects. In a very large local project, the first check still takes a while, and the next ones take about half a second instead of 15.
+- **Nowa AI needs fewer steps and credits**: in our tests on 94 requests, about 25% fewer steps and 10% fewer credits. It can now write several files at once.
+- **Nowa AI catches more problems before it's done**, such as a theme or provider that would leave your app blank, and a bottom bar that covers the whole page.
+- **Nowa AI stops when it's stuck**: when the same step fails 8 times in a row, Nowa ends the request to save your credits and tells you why. **Retry** picks up from there.
+
+**Good to know:** free accounts used on the same computer now share the daily free AI credits. Paid plans and organizations aren't affected.
+
+#### **Fixed 🩹**
+- Fixed **widgets that repeat inside themselves**, like a comment with its replies or a folder tree, freezing the editor.
+- Fixed **widgets that change their state while they build** freezing Nowa for good. You now see an error that says what to change.
+- Fixed **the Library** freezing Nowa for a minute or more in projects with deeply nested screens.
+- Fixed **some widgets not showing on the board** when their content comes from a getter with a condition.
+- Fixed **your running app starting over** when you opened its preview again or switched to code mode with nothing changed.
+- Fixed **the web preview** showing old code after a restart, when you use Nowa in the browser.
+- Fixed **dragging a widget again right after you let go of it**, which could move something inside it instead.
+- Fixed **the arrow keys** not moving a widget you picked on the board.
+- Fixed **a drag that ended over the web preview** still following the mouse on a Mac.
+- Fixed **false errors in projects with several packages**. Nowa now gets the packages each one needs, and tells you which it couldn't check and why.
+- Fixed **code checks, Git pulls and pushes** failing in the web app when they took longer than 30 seconds.
+- Fixed **false errors** for `.m4a` audio files, and when two packages have a class with the same name.
+- Fixed **pasting or dropping a widget** adding an import that could break the screen's code.
+- Fixed **Firestore collections** with a space in their name, like `user orders`, breaking your app's code. This applies to collections you add from now on.
+- Fixed **undoing a Nowa AI change** to a file Nowa can't read, such as a JSON file with a comment, leaving the file empty.
+- Fixed **Nowa AI taking a large shadow or blur for an error** and changing your design to get rid of it.
+- Fixed **Nowa AI not being able to repair** a broken `pubspec.yaml`.
+- Fixed **canceling your first web deploy**, which could block new deploys of that project for up to an hour.
+- Fixed **deleted projects** staying online at their web address.
+
+---
+
 ## **3.19.5 (24 December 2026)**
 
 📰 See the highlights of this release in [What's new](/new/whats-new/3-19-5).

@@ -4,11 +4,51 @@
         <title>Nowa: What's new</title>
         <link>https://docs.nowa.dev/new/whats-new</link>
         <description>New features and enhancements in each version of Nowa.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
-        <copyright>Copyright © 2026 Nowa. All rights reserved</copyright>
+        <copyright>Copyright © 2027 Nowa. All rights reserved</copyright>
+        <item>
+            <title><![CDATA[Nowa 3.19.6: A Faster, Smoother Nowa]]></title>
+            <link>https://docs.nowa.dev/new/whats-new/3-19-6</link>
+            <guid>https://docs.nowa.dev/new/whats-new/3-19-6</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Your new app starts about 4x faster, projects open about twice as fast in the browser, and the desktop app stays smooth while your project loads or does heavy work.]]></description>
+            <content:encoded><![CDATA[<p>This release is all about speed, so that you spend less time waiting and more time building. Your new app starts about 4x faster, projects open about twice as fast in the browser, and the desktop app stays smooth even while your project is busy. 🚀</p>
+<p>This update brings <strong>8 improvements</strong> and <strong>more than 20 fixes</strong>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-less-waiting-from-opening-your-project-to-running-it">⚡ Less waiting, from opening your project to running it<a href="https://docs.nowa.dev/new/whats-new/3-19-6#-less-waiting-from-opening-your-project-to-running-it" class="hash-link" aria-label="Direct link to ⚡ Less waiting, from opening your project to running it" title="Direct link to ⚡ Less waiting, from opening your project to running it" translate="no">​</a></h2>
+<p>We timed the same everyday steps before and after this update:</p>
+<p><img decoding="async" loading="lazy" alt="Bar chart of times before and now. First Run of a new app: 31 seconds before, 8 seconds now. Opening a project in the browser on a slow phone-size screen: 4 seconds before, 1.9 seconds now. Checking your code after an edit: 1.3 seconds before, 0.1 seconds now." src="https://docs.nowa.dev/assets/images/3.19.6-speed-0533001a5045001b90cc5eb8de872b48.png" width="1520" height="1164" class="img_ev3q"></p>
+<ul>
+<li class=""><strong>See your app sooner.</strong> The first time you click <strong>Run</strong> in a new cloud project, Nowa now builds and starts your app in about 8 seconds instead of 31, so you can try an idea while it's still fresh. Bigger apps start sooner too.</li>
+<li class=""><strong>Get to your board faster.</strong> When you open a project in the browser, your first screen shows up about twice as fast. You'll notice it most on a phone or an older computer.</li>
+<li class=""><strong>Check your code as often as you like.</strong> Click <strong>Run Code Check</strong> after an edit and you get the answer almost instantly, in cloud and local projects. See <a class="" href="https://docs.nowa.dev/test/problems">Find and fix problems</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="️-the-desktop-app-stays-smooth-while-your-project-works">🖥️ The desktop app stays smooth while your project works<a href="https://docs.nowa.dev/new/whats-new/3-19-6#%EF%B8%8F-the-desktop-app-stays-smooth-while-your-project-works" class="hash-link" aria-label="Direct link to 🖥️ The desktop app stays smooth while your project works" title="Direct link to 🖥️ The desktop app stays smooth while your project works" translate="no">​</a></h2>
+<p>On Mac, Windows and Linux, Nowa now runs your project separately from the editor around it. So while your project loads or runs heavy code, you can keep moving around the board, dragging widgets and writing your next prompt to Nowa AI.</p>
+<p>You get this with the 3.19.6 update, so install it when the desktop app offers it.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-stay-in-your-flow">🎨 Stay in your flow<a href="https://docs.nowa.dev/new/whats-new/3-19-6#-stay-in-your-flow" class="hash-link" aria-label="Direct link to 🎨 Stay in your flow" title="Direct link to 🎨 Stay in your flow" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Design comment threads and folder trees on the board.</strong> Widgets that repeat inside themselves, like a comment with its replies, now show up with your content, and you can select and edit them like any other widget.</li>
+<li class=""><strong>Keep your place in the running app.</strong> Close the preview and open it again, or switch to code mode for a look, and if you didn't change anything, your app is still on the screen you left.</li>
+<li class=""><strong>Keep working while Nowa AI writes.</strong> In the browser, the short pauses while it adds code to your project are now about half as long.</li>
+<li class=""><strong>Keep the editor when a widget gets stuck.</strong> If a widget keeps updating itself without end, Nowa shows you the error and what to change, and everything else stays usable.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-nowa-ai-gets-there-in-fewer-steps">🤖 Nowa AI gets there in fewer steps<a href="https://docs.nowa.dev/new/whats-new/3-19-6#-nowa-ai-gets-there-in-fewer-steps" class="hash-link" aria-label="Direct link to 🤖 Nowa AI gets there in fewer steps" title="Direct link to 🤖 Nowa AI gets there in fewer steps" translate="no">​</a></h2>
+<p>We gave Nowa AI 94 requests based on what people really ask for, before and after this update. On average, it now needs about <strong>25% fewer steps</strong> and <strong>10% fewer credits</strong>, and what it builds is a little closer to what was asked.</p>
+<ul>
+<li class="">It <strong>catches more before it tells you it's done</strong>, like an app that would open to a blank screen or a bottom bar that covers the whole page.</li>
+<li class="">It <strong>looks after your credits</strong>. If it keeps making the same mistake, Nowa stops it and tells you, so you can ask for a smaller step or try another model.</li>
+</ul>
+<hr>
+<p>That's the big stuff! 📋 For the other improvements and fixes, see the <a class="" href="https://docs.nowa.dev/new/change-log#3196-30-december-2026">3.19.6 changelog</a>.</p>
+<p>➡️ We'd love to hear how the new speed feels, and where you still have to wait. Click <strong>?</strong> at the bottom of the left sidebar and choose <strong>Support</strong> to message us, or email us at <code>team@nowa.dev</code>. Happy building!</p>]]></content:encoded>
+            <category>Preview and test</category>
+            <category>Design</category>
+            <category>Nowa AI</category>
+            <category>Code and Git</category>
+        </item>
         <item>
             <title><![CDATA[Nowa 3.19.5: A Faster, Smarter Nowa AI]]></title>
             <link>https://docs.nowa.dev/new/whats-new/3-19-5</link>
@@ -240,7 +280,7 @@
             <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Nowa 3.16.4 makes Nowa AI faster and lighter on your credits, and lets you translate your app right on the board.]]></description>
             <content:encoded><![CDATA[<p>With Nowa 3.16.4, Nowa AI gets your requests done faster and with fewer credits, and you can translate your app right on the board. 🚀</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-nowa-ai-faster-and-lighter-on-your-credits">⚡ Nowa AI: faster, and lighter on your credits<a href="https://docs.nowa.dev/new/whats-new/3-16-4#-nowa-ai-faster-and-lighter-on-your-credits" class="hash-link" aria-label="Direct link to ⚡ Nowa AI: faster, and lighter on your credits" title="Direct link to ⚡ Nowa AI: faster, and lighter on your credits" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="-nowa-ai-faster-and-lighter-on-your-credits">⚡ Nowa AI: faster, and lighter on your credits<a href="https://docs.nowa.dev/new/whats-new/3-16-4#-nowa-ai-faster-and-lighter-on-your-credits" class="hash-link" aria-label="Direct link to ⚡ Nowa AI: faster, and lighter on your credits" title="Direct link to �⚡ Nowa AI: faster, and lighter on your credits" translate="no">​</a></h2>
 <p>Nowa AI now gets to the answer in fewer steps. It spends less time looking around your project and more time building, so your changes land sooner and each request uses fewer credits. Here's what changed:</p>
 <ul>
 <li class=""><strong>Fewer trips back and forth.</strong> Nowa AI reads several files at once and gets small files whole. When a search finds just a few places, it gets the code around each one right away, instead of going back for more.</li>
@@ -1017,52 +1057,6 @@ Fixed an issue that affected some Windows users when working with Git in Nowa. G
 </ul>
 <p>➡️ We'd love to hear what you think of building with Nowa from your phone! Click the <strong>? icon</strong> to chat with us directly, or email us at <code>team@nowa.dev</code>. Happy building!</p>]]></content:encoded>
             <category>Account and teams</category>
-            <category>Publish</category>
-        </item>
-        <item>
-            <title><![CDATA[Nowa 3.10: Local run for cloud projects]]></title>
-            <link>https://docs.nowa.dev/new/whats-new/3-10</link>
-            <guid>https://docs.nowa.dev/new/whats-new/3-10</guid>
-            <pubDate>Thu, 02 Jul 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Nowa 3.10 transforms how you test and deploy your apps. You can now run cloud projects directly on a local simulator or physical device — no cloning, no switching to local projects, with hot reload included.]]></description>
-            <content:encoded><![CDATA[<p>Nowa 3.10 transforms how you test and deploy your apps. You can now run cloud projects directly on a <strong>local simulator or physical device</strong> — no cloning, no switching to local projects, with hot reload included. Combined with a brand-new <strong>Run &amp; Deploy UI</strong> and major stability work, testing and shipping your apps has never been this simple.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new-in-this-version-"><strong>New in This Version ✨</strong><a href="https://docs.nowa.dev/new/whats-new/3-10#new-in-this-version-" class="hash-link" aria-label="Direct link to new-in-this-version-" title="Direct link to new-in-this-version-" translate="no">​</a></h2>
-<ul>
-<li class="">
-<p>📱 <strong>Local Run for Cloud Projects</strong>
-This is the big one! You no longer need to create a local project or clone your cloud project just to test on a simulator or physical device. Nowa now <strong>generates temporary local files behind the scenes</strong>, so any cloud project can run locally — and <strong>hot reload works too</strong>. Every change you make in Nowa shows up on your device instantly.</p>
-</li>
-<li class="">
-<p>🚀 <strong>New Run &amp; Deploy UI</strong>
-Every project now has <strong>Run and Deploy buttons</strong> in the top right, putting the whole flow in one place:</p>
-<ul>
-<li class=""><strong>Run</strong> launches your app anywhere — inside Nowa, on a local simulator, or on your physical device.</li>
-<li class=""><strong>Deploy</strong> ships your app to any platform, all from the same UI.</li>
-</ul>
-</li>
-<li class="">
-<p>☁️ <strong>Redesigned Deployment</strong>
-All deployment options now live in one place. Once your setup is done, you can deploy to any platform from the main window with a <strong>single click</strong> — no more hunting through menus.</p>
-</li>
-<li class="">
-<p>🎨 <strong>A Cleaner Layout</strong>
-Two refinements to give you more room to build:</p>
-<ul>
-<li class=""><strong>Boards moved to the top right</strong>, making it easier to jump between boards and keeping the workspace cleaner.</li>
-<li class=""><strong>Toolbar moved to the bottom</strong>, freeing up more space above for your work.</li>
-</ul>
-</li>
-<li class="">
-<p>🛠️ <strong>Major Stability Improvements</strong>
-We've done significant work under the hood across the entire platform, so everything should feel smoother and more reliable.</p>
-</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="more-updates-"><strong>More Updates 📢</strong><a href="https://docs.nowa.dev/new/whats-new/3-10#more-updates-" class="hash-link" aria-label="Direct link to more-updates-" title="Direct link to more-updates-" translate="no">​</a></h2>
-<ul>
-<li class="">🙏 <strong>Thank you for the Free Weekend!</strong> We loved seeing what you built — some of you created genuinely impressive apps that simply weren't possible before, and your feedback is already shaping what comes next. There are big things on the way. 🔜</li>
-</ul>
-<p>➡️ We'd love to hear what you think of Nowa 3.10! Click the <strong>? icon</strong> to chat with us directly, or email us at <code>team@nowa.dev</code>. Happy building as always!</p>]]></content:encoded>
-            <category>Preview and test</category>
             <category>Publish</category>
         </item>
     </channel>
